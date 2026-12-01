@@ -1,0 +1,118 @@
+{
+  "id": "gi-first-reel-lethal-pairing",
+  "account": "geck-inspect",
+  "lane": "didnt-know-that",
+  "ask": "site:/calculator",
+  "voice": "eve",
+  "tail": 1.2,
+  "cover": {
+    "words": "NEVER PAIR *THESE TWO*",
+    "kicker": "Crested gecko breeders",
+    "bg": "assets/critical-frame.jpg",
+    "focus": [
+      50,
+      30
+    ],
+    "blur": 5
+  },
+  "shots": [
+    {
+      "lines": [
+        1
+      ],
+      "type": "cover"
+    },
+    {
+      "lines": [
+        2
+      ],
+      "type": "clip",
+      "src": "assets/calculator.mp4",
+      "start": 0.4
+    },
+    {
+      "lines": [
+        3
+      ],
+      "type": "clip",
+      "src": "assets/calculator.mp4",
+      "start": 8.3
+    },
+    {
+      "lines": [
+        4
+      ],
+      "type": "clip",
+      "src": "assets/calculator.mp4",
+      "start": 16.3
+    },
+    {
+      "lines": [
+        5
+      ],
+      "type": "card",
+      "template": "number",
+      "data": {
+        "label": "Predicted lost in one season",
+        "value": "4 of 16",
+        "sub": "eggs, from the lethal super form"
+      }
+    },
+    {
+      "lines": [
+        6
+      ],
+      "type": "card",
+      "template": "versus",
+      "cues": [
+        "instead."
+      ],
+      "data": {
+        "kicker": "The safe way",
+        "a": {
+          "title": "Lilly White"
+        },
+        "b": {
+          "title": "No Lilly White"
+        },
+        "result": {
+          "tone": "good",
+          "title": "No lethal eggs"
+        }
+      }
+    },
+    {
+      "lines": [
+        7
+      ],
+      "type": "card",
+      "template": "bars",
+      "data": {
+        "title": "What hatches",
+        "bars": [
+          {
+            "label": "Lilly White",
+            "pct": 50
+          },
+          {
+            "label": "No Lilly White",
+            "pct": 50
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        8
+      ],
+      "type": "card",
+      "template": "end",
+      "captions": false,
+      "data": {
+        "ask": "Check your pairing",
+        "address": "geckinspect.com/calculator",
+        "sub": "Free. No account needed."
+      }
+    }
+  ]
+}

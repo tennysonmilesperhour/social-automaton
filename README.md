@@ -1,0 +1,69 @@
+# Social automaton: setup state
+
+Built 2026-12-01 from the "Short-video social media system" write-up, for one account: Geck Inspect. `CLAUDE.md` is the map for agents. This file is for the owner.
+
+## What exists and was run
+
+| Part | State |
+|---|---|
+| `video-script` skill (rules, hook and shape guides, scorer) | Written here from the write-up's description. Scorer tested on a good and a bad script. |
+| `reel-editor` skill (voice, screen recording, cards, captions, cover, compose, contact sheets, plan check) | Written here. Run end to end on one reel with a placeholder voice. |
+| Rules, content plan, Geck Inspect notes file, brand file | Written. The plan and notes are drafts with OWNER questions in them. |
+| Five standing prompts | Written for this layout. Not scheduled. |
+| Day scripts (`new_day`, `queue_check`, `posts`, `archive_days`) | Tested with a rehearsal day. The queue check refuses a placeholder voice, a held row and a file changed after checking. |
+| First reel, `_review/geck-inspect/first-reel/` | A draft. Real calculator screens, real numbers read 2026-12-01. Placeholder voice (ticks, estimated timing). Not for posting. |
+
+## What is not verified
+
+- **The real voice.** `voice.py` was written from xAI's current docs and tested against a simulated reply and a rejected key. It has not run with a valid key. Shot lengths will shift when it does.
+- **`imagine.py`** (optional generated clips). Untested. Most reels do not need it.
+- **The two skills are our own builds**, not the original zips. If you get the zips, compare their "Known traps" and scorer with ours.
+- **Posting.** Nothing has been posted, and no browser steps have been run. The posting rules come from the write-up; Business Suite's screens may have changed.
+- **Whether any of this gets views.** The lanes are a reasoned first guess for a crested gecko audience.
+
+## Before the schedule can run (owner steps)
+
+1. **Pick a home for this project.** A private GitHub repo, or a folder on the computer that will run it. This build lived in a temporary cloud container.
+2. **xAI key.** Put `XAI_API_KEY=...` in `.env` at the project root (see `.env.example`), or in the environment. Then rebuild the first reel's voice and listen to it.
+3. **Choose the voice by ear.** Make the first reel's script in a few voices (`voice.py --voice <id>`), listen, set `"voice"` in `brands/geck-inspect.json`.
+4. **Answer the OWNER lines** in `businesses/geck-inspect.md` (followers, accounts, limits) and `plan/content-plan.md` (reels a day, hours).
+5. **Photo library.** Put your own gecko photos in `assets/geck-inspect/photos/` and list each in `credits.md` (file, gecko, morph, whose photo). Covers need them.
+6. **Accounts.** Confirm or create the Facebook Page, Instagram, TikTok business account, YouTube channel (phone-verify it) and X account.
+7. **Browser.** On the computer that will post: one Chrome profile for Geck Inspect, signed in to Meta Business Suite, TikTok Studio, YouTube Studio and X, with the Claude in Chrome extension.
+8. **Read the platforms' rules on live animals once**, so price content is never taken for selling.
+9. **Watch the first real reel** with sound before anything is queued.
+10. **Arm the schedule**: `prompts/arm-schedule.md`. First week with you reading the end-of-day report.
+
+## Install on a new machine
+
+```bash
+python3 -m pip install Pillow
+```
+
+```bash
+npm install -g playwright
+```
+
+```bash
+npx playwright install chromium
+```
+
+ffmpeg must be on the path. Then, from the project root:
+
+```bash
+python3 .claude/skills/reel-editor/scripts/plan_check.py --reel _review/geck-inspect/first-reel/work
+```
+
+## Rebuild the first reel with a real voice
+
+```bash
+python3 .claude/skills/reel-editor/scripts/voice.py --script _review/geck-inspect/first-reel/work/script.txt --out _review/geck-inspect/first-reel/work/build --voice eve --pron _review/geck-inspect/first-reel/work/pron.json
+```
+
+```bash
+python3 .claude/skills/reel-editor/scripts/compose.py --reel _review/geck-inspect/first-reel/work --out _review/geck-inspect/first-reel
+```
+
+## Costs
+
+About 1 cent of voice per reel at the write-up's rates. The real cost is agent usage: when it runs out, nothing posts until it is back.

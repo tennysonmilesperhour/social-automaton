@@ -1,0 +1,50 @@
+{
+  "account": "geck-inspect",
+  "name": "Geck Inspect",
+  "address": "geckinspect.com",
+  "logo": "geck-inspect-logo.png",
+  "voice": "eve",
+  "voice_note": "Not chosen yet. The owner picks the voice by ear once the xAI key is in.",
+  "colors": {
+    "bg": "#090c11",
+    "bg2": "#121a26",
+    "accent": "#a8d8ff",
+    "accent2": "#9ff0c8"
+  },
+  "pronunciations": {
+    "geckinspect.com": "geck inspect dot com",
+    "geckinspect.com/calculator": "geck inspect dot com slash calculator",
+    "het": "het",
+    "hets": "hets"
+  },
+  "data_sources": [
+    "MorphMarket",
+    "Morph Market"
+  ],
+  "competitors": [],
+  "banned_words": [
+    "LM Reptiles",
+    "Lilly Exotics"
+  ],
+  "paid_terms": [
+    "Keeper plan",
+    "Breeder plan",
+    "lifetime",
+    "unlimited geckos",
+    "MorphMarket sync"
+  ],
+  "banned_patterns": [
+    {
+      "pattern": "\\b(sells?|sold|selling) for\\b",
+      "why": "our prices are asking prices from listings, not sale prices. Say \"listed for\" or \"asking\"."
+    },
+    {
+      "pattern": "\\bis worth \\$",
+      "why": "say what geckos like it are listed for, not what one is worth."
+    },
+    {
+      "pattern": "\\b\\d+ (keepers|users|signups|sign ups|customers)\\b",
+      "why": "no company stats in public posts."
+    }
+  ]
+}

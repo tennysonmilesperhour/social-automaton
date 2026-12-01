@@ -1,0 +1,38 @@
+# Measuring
+
+Judge a reel by site visits, follows and watch time, not by views alone. A reel with 142,000 views and only a watermark sent 0 visits.
+
+## Daily signals read (10:20 AM)
+
+Read the last 3 days for every account on every platform, plus site visits from social by landing page (UTM campaign = the row id).
+
+- **Breakout:** any post at 3 times its account's median views. Add the link comment if it is missing, and put one follow-up on the same subject shape into tonight's build. One follow-up, not a flood.
+- **Stuck:** any upload at 0 views after 12 hours. Re-upload once.
+- **Drop:** any account whose views halved.
+- **Any follow or link click** is worth a line.
+
+Append one dated block of numbers to `stats/stats.md`. Tell the human only if there is a signal. Otherwise: "no signals today".
+
+## Weekly review (Mondays)
+
+Group 14 days by lane and by ask: posts, median views, 3-second views, follows, site visits.
+
+- Treat every pattern as a guess. Say how many posts it rests on and what else could explain it (post age, one breakout, a holiday week).
+- Move at most one slot per lane. No lane goes to zero on numbers alone. No lane takes more than 40% of the week. The "didn't know that" lane is never removed.
+- New formats get at least 3 editions before they are kept, reshaped or dropped.
+- Update the lane counts in `plan/content-plan.md` with one line of reason each, save the report in `stats/weekly/<date>.md`, and send the human a short memo with the numbers table.
+
+## Critique pass (every 3 days)
+
+Watch our own posts as a viewer sees them on each platform: the grid tile, the first two seconds, the whole reel, the end card, and where the platform's buttons cover the picture.
+
+- Write Keep, Weak, and at most three Changes, each with the reel it came from.
+- If something is good, leave it alone.
+- The agent cannot hear audio. It measures loudness and voice pace from the files and says that limit plainly.
+- Write each change where the next build reads it: the account's notes file or `rules/`, and tomorrow's `carryover.md`.
+- Do not rebuild queued reels unless something in them is wrong.
+- Check each account's status page.
+
+## What the numbers are for
+
+They tune the plan one slot at a time. They do not choose subjects. Almost every breakout in the system we copied came from trying something different, not from the regular lanes, which is why 1 slot in 5 is kept for new formats.

@@ -1,0 +1,11 @@
+.env
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.zip
+build/
+node_modules/
+__pycache__/
+_archive/
+_daily/*/upload/

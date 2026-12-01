@@ -1,0 +1,87 @@
+# Social automaton
+
+One agent makes and posts short vertical videos for our accounts, on a schedule, with no human approval step once the trial week is over. Right now there is one account: **Geck Inspect** (geckinspect.com).
+
+This file is the map. The rules live in `rules/`. Read the rule files named for a job before doing that job.
+
+## Status (update this when it changes)
+
+- Built and tested here: both skills, the folder layout, the rules, the plan, the five standing prompts, one draft reel.
+- Not done yet: xAI key (voice is a placeholder), the owner's choice of voice, real gecko photos, social accounts confirmed, browser profiles signed in, the schedule armed. See `README.md` for the list.
+- Nothing has been posted. No reel with a placeholder voice may ever post.
+
+## The daily loop
+
+| When (local time) | Job | Prompt |
+|---|---|---|
+| 8:13 PM | Nightly build of tomorrow's reels | `prompts/01-nightly-build.md` |
+| every 3 hours at :07 | Posting run. Comment replies at the 9 AM and 6 PM runs | `prompts/02-posting-run.md` |
+| 10:20 AM | Daily signals read | `prompts/03-daily-signals.md` |
+| Mondays 10:40 AM | Weekly review | `prompts/04-weekly-review.md` |
+| every 3 days, 2:40 PM | Critique pass | `prompts/05-critique-pass.md` |
+
+`prompts/arm-schedule.md` says how to create these jobs and what to do when they expire.
+
+## Where things are
+
+```
+CLAUDE.md                     this map
+README.md                     setup state and what the human still has to do
+rules/                        truth, cover, production, posting, measuring. Every builder reads these.
+plan/content-plan.md          who follows each account, its lanes, slots per lane per week
+businesses/<account>.md       notes file: followers, words, free and paid, pages, limits, site problems
+brands/<account>.json         name, short address, colours, voice, pronunciations, banned words (machine-read)
+prompts/                      the five standing prompts and how to arm them
+scripts/                      new_day.py, queue_check.py, posts.py, archive_days.py
+data/posts.jsonl              the posts table: one row per reel, status and links
+stats/stats.md                dated blocks from the daily signals read
+stats/weekly/                 weekly review reports
+assets/<account>/             photos (with credits.md), music the owner made, reusable recordings
+_daily/<YYYY-MM-DD>/          one posting day (layout below)
+_review/<account>/            things the human must watch. Keep it readable at a glance.
+_archive/                     old days, moved here nightly
+.claude/skills/video-script/  writes the script
+.claude/skills/reel-editor/   builds the reel
+```
+
+A posting day, word for word (give builder agents this block):
+
+```
+_daily/<YYYY-MM-DD>/
+  brief.md          the day's rules and reel list, written by the nightly build
+  queue.md          one block per reel: time, id, file, md5, cover, caption, link, platform texts, status
+  replies.md        every comment reply made that day
+  carryover.md      notes for tomorrow's build (from the critique pass or a held reel)
+  report.md         end-of-day report
+  <id>.mp4          finished reels
+  <id>-cover.png    their covers
+  <id>-sheet-N.jpg  contact sheets
+  <id>-strip.jpg
+  <id>.report.json
+  upload/<id>.mp4   copies under 9 MB
+  plans/<id>.md     script beside visual, copied from each reel's build/plan.md
+  reels/<id>/       the working folder: script.txt, visual.txt, shots.json, facts.md, caption.txt, assets/, build/
+```
+
+## Rules that hold everywhere
+
+1. Every number comes from our own data or a named source, read that day, and is written in the reel's `facts.md`. A number that fails a sanity check stops the reel: hold it, tell the human the bad value, build a replacement in the same sitting.
+2. The product is shown only as real photos, real footage and real screens. Nothing generated ever stands in for a gecko or the app.
+3. Never name a data source, a competitor or another brand. Never put internal business data in a post.
+4. An AI voice never says or implies the product worked for it. Captions end with "AI voiceover".
+5. One ask per reel. The voice and end card give a short address; the caption has the deep link; the Page's first comment has the tagged link.
+6. Read every script line as it will be heard, and every contact sheet, before a reel goes in the queue.
+7. Start from the follower, not from yesterday's numbers. Numbers tune the plan; they do not steer it.
+8. Ideas are experiments. Write "idea to try" and name the first test. Do not turn an idea into a rule.
+9. Never post from the wrong account. One browser profile per brand group; check "Post to" every time.
+10. Never read or print secrets. Keys stay in the environment or `.env`.
+
+Full text: `rules/truth-rules.md`, `rules/cover-rules.md`, `rules/production-rules.md`, `rules/posting-rules.md`, `rules/measuring.md`.
+
+## Building a reel
+
+`video-script` writes `script.txt`, `visual.txt`, `facts.md`, `caption.txt`. `reel-editor` records screens, checks the plan, makes the voice, composes, and writes contact sheets. Both SKILL.md files have the exact commands. The first reel is in `_review/geck-inspect/first-reel/` as a worked example.
+
+## Writing in this repo
+
+Plain words. Short sentences. No dashes used as punctuation. Say what was checked and what was not. When reporting to the human: one line if nothing needs them, the specifics if something does.

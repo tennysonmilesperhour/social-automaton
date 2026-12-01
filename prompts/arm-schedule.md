@@ -1,0 +1,31 @@
+# Arming the schedule
+
+Do this only when `README.md` shows every item under "Before the schedule can run" as done. Until then nothing is scheduled, on purpose.
+
+## Where the jobs run
+
+- **Posting, signals and critique need the owner's signed-in Chrome.** They run in Claude Code on the owner's computer with the Claude in Chrome extension, in the brand's Chrome profile. They cannot run from a cloud container.
+- **The nightly build and the weekly review need no browser sign-in.** They can run in the same local session, or as cloud scheduled tasks once this project is in a GitHub repo and the xAI key is saved on the cloud environment.
+
+## Session jobs (Claude Code on the owner's computer)
+
+In one long-lived session opened at the project root, ask Claude to create these with `CronCreate`, each with the text below the line in its prompt file:
+
+| Job | Cron (local time) | Prompt file |
+|---|---|---|
+| Nightly build | `13 20 * * *` | `prompts/01-nightly-build.md` |
+| Posting run | `7 6,9,12,15,18,21 * * *` | `prompts/02-posting-run.md` |
+| Daily signals | `20 10 * * *` | `prompts/03-daily-signals.md` |
+| Weekly review | `40 10 * * 1` | `prompts/04-weekly-review.md` |
+| Critique pass | `40 14 */3 * *` | `prompts/05-critique-pass.md` |
+
+What to know about session jobs:
+
+- They die when the session closes. Never restart the session that holds them without creating them again.
+- They expire after 30 days. The weekly review re-creates them on the first Monday of each month.
+- They fire only while the session is idle, and can run a little late.
+- If agent usage runs out, nothing posts until it is back. The queue keeps its rows; the next posting run spreads the overdue ones out.
+
+## First week
+
+Run with the human reading the end-of-day report every day. After a week with no rule broken, let it run on its own.

@@ -1,0 +1,46 @@
+{
+  "url": "https://geckinspect.com/calculator",
+  "viewport": [
+    360,
+    640
+  ],
+  "steps": [
+    {
+      "do": "scroll",
+      "to": 210,
+      "s": 0.5
+    },
+    {
+      "do": "type",
+      "selector": "input[aria-label=\"Type a pairing in breeder shorthand\"]",
+      "text": "Lilly White x Lilly White",
+      "s": 1.6
+    },
+    {
+      "do": "tap",
+      "selector": "button:has-text(\"Fill parents\")",
+      "s": 5.0,
+      "settle": 900
+    },
+    {
+      "do": "scroll",
+      "to": "text=non-viable",
+      "offset": -250,
+      "s": 1.0
+    },
+    {
+      "do": "hold",
+      "s": 7.0
+    },
+    {
+      "do": "scroll",
+      "to": "text=CRITICAL",
+      "offset": -150,
+      "s": 1.0
+    },
+    {
+      "do": "hold",
+      "s": 7.0
+    }
+  ]
+}
