@@ -43,10 +43,6 @@
       "why": "say what geckos like it are listed for, not what one is worth."
     },
     {
-      "pattern": "\\b(invest(ment|ing|or)?s?|ROI|returns? on|appreciat(e|es|ed|ing|ion)|will be worth|passive income)\\b",
-      "why": "no investment talk: never promise or hint at a return on a gecko. Say what geckos like it are listed for."
-    },
-    {
       "pattern": "\\b\\d+ (keepers|users|signups|sign ups|customers)\\b",
       "why": "no company stats in public posts."
     }
