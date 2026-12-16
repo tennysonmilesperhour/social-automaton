@@ -19,7 +19,6 @@ Never break these. A reel that cannot be made without breaking one is not made.
 ## Geck Inspect additions
 
 - Our prices are **asking prices from public listings, not sale prices**. Say "listed for", "asking", "median asking price". Never "sells for", "sold for" or "is worth".
-- **No investment talk.** Never promise or hint at a return, never compare geckos to stocks, crypto or property, never say a gecko or a morph "will be worth" more or is "a good investment". "See what geckos like yours are listed for" is fine. (From the owner's growth playbook, May 2026, hard floor 3.)
 - A trait label on a listing is the seller's and does not prove genotype. Do not state that a pictured gecko has a gene unless the owner of that gecko says so.
 - Polygenic looks (Harlequin, Pinstripe, Dalmatian, Tiger, base colours) never get a percentage. Only single-gene traits get odds.
 - A price row needs at least 30 listings on our price page to be used, and a row under 100 listings is a thin sample: say "from a small sample" or pick another row.
