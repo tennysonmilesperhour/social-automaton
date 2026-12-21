@@ -117,50 +117,57 @@
     },
     {
       "day": "2026-12-24",
-      "id": "gi-half-a-name",
-      "photo": 4,
+      "id": "gi-four-looks",
+      "photo": 15,
       "focus": [
-        0.48,
-        0.36
+        0.5,
+        0.4
       ],
-      "key": 2,
-      "route": "MyGeckos",
-      "caption": "Remember half the name? Type the part you know into Search geckos in My Geckos. Try “ember” for a record named September. Check the photo before opening the record.\n\ngeckinspect.com/MyGeckos\n\nIllustrative photo and fictional name. #CrestedGecko #GeckInspect",
+      "key": 1,
+      "route": "Recognition?first_gecko=1",
+      "caption": "Same species, four very different looks. Cream and dark markings, gold patterning, black spots and deep red tones. Which one caught your eye? Explore what visible traits might suggest in Geck Inspect’s Morph ID, and keep the photos you want to remember. A photo cannot confirm genetics.\n\nhttps://geckinspect.com/Recognition?first_gecko=1&utm_source=instagram&utm_medium=organic_social&utm_campaign=gi-four-looks\n\nFour distinct owner-authorized crested gecko photos. No genetic labels inferred. #CrestedGecko #GeckoMorphs #GeckInspect",
       "scenes": [
         [
-          "MY GECKOS",
-          "Forgot the",
-          "first letters?",
-          "SEARCH TIP",
-          "Remember how the",
-          "name ended?"
+          "CRESTED GECKOS",
+          "Same species.",
+          "Four incredible looks.",
+          "01",
+          "Cream & dark",
+          "Bold contrast."
         ],
         [
-          "EXAMPLE",
-          "Try typing",
-          "ember",
-          "MY GECKOS",
-          "Use Search geckos",
-          "in your collection."
+          "CRESTED GECKOS",
+          "Gold & black",
+          "patterning.",
+          "02",
+          "Gold and black",
+          "Dark markings."
         ],
         [
-          "NAME MATCH",
-          "September",
-          "matches.",
-          "EXAMPLE",
-          "The letters can be",
-          "inside the name."
+          "CRESTED GECKOS",
+          "A splash",
+          "of spots.",
+          "03",
+          "Pale & speckled",
+          "Dark spots."
         ],
         [
-          "MY GECKOS",
-          "Check the",
-          "photo.",
-          "OPEN RECORD",
-          "Pick the gecko",
-          "you recognize."
+          "CRESTED GECKOS",
+          "Deep red",
+          "tones.",
+          "04",
+          "Curious about morphs?",
+          "Explore at geckinspect.com."
         ]
       ],
-      "facts": "At geck-inspect 3e978dc, src/hooks/useGeckoFilters.js uses lowercase name.includes(term) and src/pages/MyGeckos.jsx has Search geckos. Example assumes a saved September record within the loaded collection and matching active filters. No animal identity claim."
+      "facts": "Four distinct adult crested gecko photos (15, 08, 10, 11) in owner manifest at 071eee4ae7f83a528b9365c7f116508152127d34; visible colors and patterns only, verified visually Dec 21. No ranking, genotype, rarity, sale or identity claims. Morph ID gives a suggested identification; a photo cannot confirm genetics. Existing verified route Recognition?first_gecko=1; no production submission. The numerals 01–04 count the four displayed animals, not a ranking.",
+      "format": "showcase",
+      "scene_photos": [
+        15,
+        8,
+        10,
+        11
+      ]
     },
     {
       "day": "2026-12-25",

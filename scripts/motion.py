@@ -22,7 +22,13 @@ def run(*args):
 def config(day):
     catalog=json.loads((ROOT/'plan/motion.json').read_text())
     entries=catalog['posts']
-    require(len({r['id'] for r in entries})==len(entries)==len({r['day'] for r in entries})==len({r['photo'] for r in entries}), 'Duplicate day, ID or photo')
+    photos=[]
+    for row in entries:
+        seq=row.get('scene_photos', [row['photo']])
+        require(isinstance(seq,list) and len(seq)==(4 if row.get('format')=='showcase' else 1), 'Wrong number of photos')
+        require(seq[0]==row['photo'] and all(isinstance(n,int) and str(n) in catalog['hashes'] for n in seq), 'Unknown or mismatched photo')
+        photos.extend(seq)
+    require(len({r['id'] for r in entries})==len(entries)==len({r['day'] for r in entries}) and len(set(photos))==len(photos), 'Duplicate day, ID or photo')
     matches=[r for r in entries if r['day']==day]
     require(len(matches)==1,'No approved brief for '+day+'. Add one unique entry to plan/motion.json first.')
     item=matches[0]
@@ -51,13 +57,18 @@ def build(day,item,photo_hash):
     require(not dest.exists(),'Keep existing day intact. Review the existing build.')
     photo=ROOT/'motion'/f"{item['photo']}.webp"
     require(photo.is_file() and sha(photo)==photo_hash,'Supply the authorized, hash-matched owner photo')
+    if item.get('format')=='showcase':
+        catalog=json.loads((ROOT/'plan/motion.json').read_text())
+        for photo_id in item['scene_photos']:
+            path=ROOT/'motion'/f'{photo_id}.webp'
+            require(path.is_file() and sha(path)==catalog['hashes'][str(photo_id)], 'Supply all hash-matched owner photos')
     source=ROOT/'scripts/Motion.swift'
     binary=ROOT/'motion-render'
-    if sys.platform == 'darwin':
+    if sys.platform == 'darwin' and item.get('format')!='showcase':
         if not binary.exists() or binary.stat().st_mtime < source.stat().st_mtime:
             run('swiftc','-swift-version','5','-O','-suppress-warnings','-module-cache-path',ROOT/'module-cache',source,'-o',binary)
         renderer=[str(binary)]
-    elif sys.platform.startswith('linux'):
+    elif sys.platform.startswith('linux') or (sys.platform=='darwin' and item.get('format')=='showcase'):
         try:
             import PIL
         except ImportError:
@@ -72,7 +83,8 @@ def build(day,item,photo_hash):
         work.mkdir(parents=True)
         (d/'upload').mkdir()
         write_json(work/'shots.json',item)
-        (work/'facts.md').write_text(item['facts']+'\nIllustrative owner photo SHA-256 '+photo_hash+'\n')
+        photo_hashes=[sha(ROOT/'motion'/f'{n}.webp') for n in item.get('scene_photos',[item['photo']])]
+        (work/'facts.md').write_text(item['facts']+'\nIllustrative owner photo SHA-256 '+', '.join(photo_hashes)+'\n')
         (work/'caption.txt').write_text(item['caption']+'\n')
         (d/'brief.md').write_text('\n'.join(' | '.join(row) for row in item['scenes'])+'\n')
         score(work/'score.wav',item['key'])
@@ -103,7 +115,7 @@ def build(day,item,photo_hash):
         md5=hashlib.md5(master.read_bytes()).hexdigest()
         report=dict(id=name,day=day,account='geck-inspect',seconds=12,md5=md5,sha256=sha(master),
                     cover_sha256=sha(cover),brief_sha256=sha(work/'shots.json'),voice='none',audio='original instrumental',
-                    lane='Use the tool',ask='site',ok_to_post=False)
+                    lane='Gecko showcase' if item.get('format')=='showcase' else 'Use the tool',ask='site',ok_to_post=False)
         write_json(d/(name+'.report.json'),report)
         link='https://geckinspect.com/'+item['route']+('&' if '?' in item['route'] else '?')+'utm_source=instagram&utm_medium=organic_social&utm_campaign='+name
         (d/'queue.md').write_text(f"## 09:07 {name}\n- file: {master.name}\n- md5: {md5}\n- status: built\n- held: awaiting review\n- cover: {cover.name}\n- caption: reels/{name}/caption.txt\n- link: {link}\n")

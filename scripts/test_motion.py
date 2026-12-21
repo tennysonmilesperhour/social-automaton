@@ -44,6 +44,31 @@ class MotionTest(unittest.TestCase):
             self.assertEqual(im.mode, 'RGB')
             self.assertGreater(len(im.getcolors(1080*1920)), 10)
 
+    def test_showcase_distinct_images(self):
+        from unittest.mock import patch
+        import sys
+        item,_=motion.config('2026-12-24')
+        self.assertEqual(item['format'],'showcase')
+        self.assertEqual(len(set(item['scene_photos'])),4)
+        if sys.platform.startswith('linux'):
+            from PIL import Image
+            from motion_portable import showcase
+            photos=[Image.new('RGB',(500,400),c) for c in ['red','blue','green','yellow']]
+            for n,photo in enumerate(photos):
+                frame=showcase(item,photos,n*90+45)
+                self.assertEqual(frame.size,(1080,1920))
+                self.assertEqual(frame.getpixel((540,945)),photo.getpixel((0,0)))
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp)
+            (root/'plan').mkdir()
+            catalog=json.loads((motion.ROOT/'plan/motion.json').read_text())
+            target=next(p for p in catalog['posts'] if p['day']=='2026-12-24')
+            target['scene_photos'][1]=target['scene_photos'][0]
+            (root/'plan/motion.json').write_text(json.dumps(catalog))
+            with patch.object(motion,'ROOT',root):
+                with self.assertRaisesRegex(SystemExit,'Duplicate'):
+                    motion.config('2026-12-24')
+
     def test_tamper_detection(self):
         with tempfile.TemporaryDirectory() as tmp:
             d=Path(tmp)

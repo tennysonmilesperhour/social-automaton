@@ -19,7 +19,10 @@ def ease(t):
 
 @lru_cache(maxsize=256)
 def font(kind, size):
-    return ImageFont.truetype(str(FONT_DIR / FONT_FILES[kind]), size)
+    path=FONT_DIR / FONT_FILES[kind]
+    if not path.is_file() and sys.platform == 'darwin':
+        path=Path('/System/Library/Fonts/Supplemental') / ('Arial Bold.ttf','Courier New Bold.ttf','Arial.ttf')[kind]
+    return ImageFont.truetype(str(path), size)
 
 
 @lru_cache(maxsize=64)
@@ -121,18 +124,53 @@ def paint(plan, photo, i):
     return image
 
 
+def showcase(plan, photos, i):
+    n=i//90
+    u=(i%90)/30
+    row=plan['scenes'][n]
+    im=photos[n]
+    # The whole animal remains in view, including landscape photos. A subdued
+    # background crop fills the vertical canvas without fabricating detail.
+    from PIL import ImageFilter
+    image=Image.new('RGB',(W,H),NAVY)
+    d=ImageDraw.Draw(image)
+    sky='#c8e6cf'
+    text(d, 'CRESTED GECKOS', (70,230), 30, 840, MINT,1)
+    text(d,row[1],(70,284),91,850,WHITE)
+    text(d,row[2],(70,385),82,850,sky)
+    # Fit rather than overcrop. Keep the foreground framed and warm;
+    # zoom gently within 1–5% over each three-second scene.
+    backdrop=frame_photo(im, 960, 830,1.04,.5,.5).filter(ImageFilter.GaussianBlur(38))
+    backdrop=Image.blend(backdrop,Image.new('RGB',backdrop.size,NAVY),.38)
+    image.paste(backdrop,(60,530))
+    scale=1+.04*ease(u/3)
+    picture=ImageOps.contain(im,(int(915*scale),int(790*scale)),Image.Resampling.LANCZOS)
+    image.paste(picture,((W-picture.width)//2,530+(830-picture.height)//2))
+    d=ImageDraw.Draw(image)
+    text(d,row[3]+' / 04',(70,1402),35,700,MINT,1)
+    if n==3:
+        text(d,'Explore visible clues in Morph ID.',(70,1460),43,846,WHITE,2)
+        text(d,'Photos cannot confirm genetics.',(70,1517),40,846,sky,2)
+        text(d,'geckinspect.com',(70,1582),43,846,MINT,1)
+    else:
+        text(d,row[4],(70,1460),56,846,WHITE)
+    return image
+
+
 def main():
     # Swift positional protocol has a flag before the output path.
     if len(sys.argv) != 5 or sys.argv[3] not in ('--raw','--preview'):
         raise SystemExit('Usage: motion_portable.py PLAN PHOTO --raw|--preview OUTPUT.mp4')
     plan = json.loads(Path(sys.argv[1]).read_text())
-    photo = ImageOps.exif_transpose(Image.open(sys.argv[2])).convert('RGB')
+    source=Path(sys.argv[2])
+    photo = ImageOps.exif_transpose(Image.open(source)).convert('RGB')
+    photos=[ImageOps.exif_transpose(Image.open(source.parent/f'{n}.webp')).convert('RGB') for n in plan.get('scene_photos',[])]
     preview, root = sys.argv[3] == '--preview', Path(sys.argv[4]).with_suffix('')
     for i in range(360):
         sample = i == 0 or i%90 == 45
         if preview and not sample:
             continue
-        image = paint(plan, photo, i)
+        image = showcase(plan, photos, i) if plan.get('format')=='showcase' else paint(plan, photo, i)
         if sample:
             path = Path(str(root) + ('-cover.png' if i == 0 else f'-shot-{i//90}.jpg'))
             image.save(path, quality=94)

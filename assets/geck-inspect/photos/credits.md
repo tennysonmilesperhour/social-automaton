@@ -8,3 +8,7 @@ Every photo used in a reel is listed here first. Own photos only, or written per
 | motion/1.webp | Illustrative adult crested gecko | No morph claim | Founder | owner-photo-01.webp in the same manifest, verified against SHA-256 in plan/motion.json |
 | motion/4.webp | Illustrative adult crested gecko | No morph claim | Founder | owner-photo-04.webp, same manifest. SHA-256 verified December 21. |
 | motion/5.webp | Illustrative adult crested gecko | No morph claim | Founder | owner-photo-05.webp, same manifest. SHA-256 verified December 21. |
+| motion/15.webp | Illustrative adult crested gecko | No morph claim | Founder | owner-photo-15.webp, same manifest; visual review and SHA-256 verified December 21. |
+| motion/8.webp | Illustrative adult crested gecko | No morph claim | Founder | owner-photo-08.webp, same manifest; visual review and SHA-256 verified December 21. |
+| motion/10.webp | Illustrative adult crested gecko | No morph claim | Founder | owner-photo-10.webp, same manifest; visual review and SHA-256 verified December 21. |
+| motion/11.webp | Illustrative adult crested gecko | No morph claim | Founder | owner-photo-11.webp, same manifest; visual review and SHA-256 verified December 21. |
