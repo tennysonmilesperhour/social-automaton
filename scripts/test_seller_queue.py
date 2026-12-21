@@ -27,7 +27,7 @@ class QueueTests(unittest.TestCase):
             self.assertRaises(ValueError, reserve, *args, live=True)
 
     def test_holds(self):
-        for who, when in [("different", self.now), (HANDLE, self.now.replace(minute=30)),
+        for who, when in [("different", self.now), (HANDLE, self.now.replace(hour=16, minute=59)),
                           (HANDLE, self.now.replace(hour=23)), (HANDLE, self.now + dt.timedelta(days=20))]:
             self.assertRaises(ValueError, reserve, self.rows, self.root, who, when)
         for key in ("caption", "sha256", "handle", "status"):

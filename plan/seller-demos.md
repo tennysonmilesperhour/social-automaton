@@ -4,7 +4,7 @@ Two organic feed images for @the.gecko.garden only. No cross-posting, paid promo
 
 ## Posting run
 
-Use a single persistent local checkout and one operator. Read plan/seller-demos.json for dates, captions and fingerprints. The two slots are December 21 and 23, 2026 at 6 PM in America/Denver. Each slot closes at 6:30 PM. No catch-up. Ready means the file and caption passed editorial review. Check current owner instructions before posting.
+Use a single persistent local checkout and one operator. Read plan/seller-demos.json for dates, captions and fingerprints. The two slots are December 21 and 23, 2026 around 6 PM in America/Denver. The scheduler may run early or late. Only post from 5 PM to 7:59 PM Mountain. No catch-up. Ready means the file and caption passed editorial review. Check current owner instructions before posting.
 
 1. Verify the active Instagram handle in the signed-in browser. Check the profile and any scheduled posts for either the corresponding image or caption. Stop on duplicates, a conflict with an owner post, another scheduled demo in the same slot, a different handle, a pending receipt or uncertainty.
 2. Check the short URL in the caption opens the editor, with the corresponding campaign in the URL. Never submit a real record.

@@ -18,8 +18,8 @@ def reserve(rows, root, actor, now, live=False):
     if actor != HANDLE:
         raise ValueError("Wrong Instagram handle")
     today = now.astimezone(ZONE)
-    if today.hour != 18 or today.minute >= 30:
-        raise ValueError("Outside 6:00 to 6:29 PM Mountain")
+    if not 17 <= today.hour <= 19:
+        raise ValueError("Outside 5:00 to 7:59 PM Mountain")
     due = [r for r in rows if r["date"] == today.date().isoformat()]
     if len(due) != 1 or due[0]["status"] != "ready":
         raise ValueError("No single released post today")
