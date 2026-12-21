@@ -6,12 +6,16 @@ Judge a reel by site visits, follows and watch time, not by views alone. A reel 
 
 @the.gecko.garden carries the owner's own posts too. Count only the reels in `data/posts.jsonl`; medians and breakouts use those alone. Read the last 3 days for every account on every platform, plus site visits from social by landing page (UTM campaign = the row id).
 
-- **Breakout:** any post at 3 times its account's median views. Add the link comment if it is missing, and put one follow-up on the same subject shape into tonight's build. One follow-up, not a flood.
-- **Stuck:** any upload at 0 views after 12 hours. Re-upload once.
+- **Breakout:** any post at 3 times its account's median views. Propose one follow-up on the same subject shape. One follow-up, not a flood.
+- **Stuck:** any upload at 0 views after 12 hours. Note it for the publisher.
+
+While Codex is the only publisher, the reads never comment, re-upload or post. They run in the cloud through Supermetrics (Instagram) and PostHog (site visits): `prompts/03-daily-signals.md`.
 - **Drop:** any account whose views halved.
 - **Any follow or link click** is worth a line.
 
 Append one dated block of numbers to `stats/stats.md`. Tell the human only if there is a signal. Otherwise: "no signals today".
+
+TikTok, YouTube and the Facebook Page are read through Supermetrics once the owner connects them; until then the read says "not connected". Instagram's reel views include Facebook views of reels shared to both (`media_crossposted_views`).
 
 ## Weekly review (Mondays)
 

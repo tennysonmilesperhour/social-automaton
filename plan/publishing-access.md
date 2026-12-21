@@ -47,6 +47,15 @@ pass, leave YouTube publishing disabled, no private test uploads either.
 Do not build a private TikTok direct-post utility: use an approved provider or
 native Studio under [TikTok's guidelines](https://developers.tiktok.com/docs/en/content-sharing-guidelines).
 
+## Owner decision, December 21: TikTok and YouTube in Buffer
+
+Tennyson asked for TikTok and YouTube to be connected to Buffer. This replaces "leave YouTube on its own direct path" above. Still staging only: connecting a channel publishes nothing, and Codex's Meta routine stays the only publisher.
+
+- Buffer Free holds three channels. Checked through the Buffer connector on December 21: organization "My organization", TikTok **geckinspect** and Facebook Page **Geck Inspect** connected, YouTube not yet. YouTube **@Geckinspect** takes the third slot.
+- Instagram stays on the native Meta path. No upgrade or trial without the owner.
+- `publisher_gate.py` still expects Instagram through Buffer and YouTube direct. Codex updates its table and `plan/publisher.json` only when planning a cutover, after its own read of the channel IDs.
+- Numbers come from Supermetrics (TikTok Organic, YouTube, Facebook Insights), not Buffer: Buffer's metrics cover only posts sent through Buffer.
+
 ## State and checks
 
 - `plan/publisher.json` records expected handles and verified stable IDs.

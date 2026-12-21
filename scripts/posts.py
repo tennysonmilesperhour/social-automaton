@@ -3,6 +3,7 @@
 
   python3 scripts/posts.py add --report _daily/<day>/<id>.report.json --date <day> --time 09:07
   python3 scripts/posts.py set <id> --status posted --link facebook=<url> --link instagram=<url>
+  python3 scripts/posts.py set <id> --result tiktok=pending --result youtube=skipped
   python3 scripts/posts.py stat <id> --platform instagram --views 812 --follows 2 --clicks 5
   python3 scripts/posts.py list [--days 3]
   python3 scripts/posts.py summary [--days 14]      grouped by lane and by ask
@@ -17,6 +18,7 @@ import json
 import statistics
 import sys
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent.parent
 TABLE = ROOT / "data" / "posts.jsonl"
@@ -46,6 +48,7 @@ def views(r):
 
 INT_STATS = ("views", "views3s", "reach", "likes", "comments", "shares", "follows", "clicks", "visits")
 SKIP_STATUS = {"held", "dropped", "failed", "skipped"}
+RESULTS = {"posted", "pending", "failed", "skipped"}
 
 
 def voice_test(account):
@@ -87,10 +90,13 @@ def main():
     p = sub.add_parser("add"); p.add_argument("--report", required=True); p.add_argument("--date", required=True); p.add_argument("--time", required=True)
     p.add_argument("--subject", default=""); p.add_argument("--hook", default="")
     p = sub.add_parser("set"); p.add_argument("id"); p.add_argument("--status"); p.add_argument("--link", action="append", default=[]); p.add_argument("--note")
+    p.add_argument("--result", action="append", default=[], metavar="PLATFORM=RESULT", help="posted, pending, failed or skipped, one per platform")
+    p.add_argument("--posted-at", help="time with UTC offset; set to now (Mountain) the first time --status posted is given")
     p = sub.add_parser("stat"); p.add_argument("id"); p.add_argument("--platform", required=True)
     for k in INT_STATS:
         p.add_argument("--" + k, type=int)
     p.add_argument("--avgwatch", type=float, help="average watch time in seconds")
+    p.add_argument("--skiprate", type=float, help="skip rate in percent, as Instagram reports it")
     p = sub.add_parser("list"); p.add_argument("--days", type=int, default=0)
     p = sub.add_parser("summary"); p.add_argument("--days", type=int, default=14)
     p = sub.add_parser("export"); p.add_argument("path")
@@ -118,14 +124,30 @@ def main():
         if a.cmd == "set":
             if a.status:
                 row["status"] = a.status
+                if a.status == "posted" and not row.get("posted_at") and not a.posted_at:
+                    row["posted_at"] = dt.datetime.now(ZoneInfo("America/Denver")).isoformat(timespec="minutes")
+            if a.posted_at:
+                t = dt.datetime.fromisoformat(a.posted_at)
+                if t.tzinfo is None:
+                    sys.exit("--posted-at needs a UTC offset, e.g. 2026-12-26T09:12-07:00")
+                row["posted_at"] = t.isoformat(timespec="minutes")
+            given = {}
+            for r in a.result:
+                k, v = r.split("=", 1)
+                if v not in RESULTS:
+                    sys.exit(f"--result {k}={v}: use one of {', '.join(sorted(RESULTS))}")
+                given[k] = v
             for l in a.link:
                 k, v = l.split("=", 1)
                 row.setdefault("links", {})[k] = v
+                given.setdefault(k, "posted")  # a live link means that platform is out
+            if given:
+                row.setdefault("platforms", {}).update(given)
             if a.note:
                 row["note"] = a.note
         else:
             s = row.setdefault("stats", {}).setdefault(a.platform, {})
-            for k in INT_STATS + ("avgwatch",):
+            for k in INT_STATS + ("avgwatch", "skiprate"):
                 if getattr(a, k) is not None:
                     s[k] = getattr(a, k)
             s["read"] = dt.date.today().isoformat()
@@ -178,7 +200,10 @@ def main():
             for r in pair:
                 st = r.get("stats", {}).get(a.platform, {})
                 watched = ratio(st.get("avgwatch"), r.get("seconds"))
-                skip = None if not st.get("views") or st.get("views3s") is None else 1 - st["views3s"] / st["views"]
+                if st.get("skiprate") is not None:
+                    skip = st["skiprate"] / 100
+                else:
+                    skip = None if not st.get("views") or st.get("views3s") is None else 1 - st["views3s"] / st["views"]
                 sends = ratio(st.get("shares"), st.get("reach"))
                 per[r["voice"]].append((watched, skip, sends))
                 scores.append(watched)

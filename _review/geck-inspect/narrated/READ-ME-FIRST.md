@@ -9,12 +9,13 @@ The owner cleared narrated reels for the daily run on December 21, 2026. Claude 
 - Every number was read again from the live calculator on 2026-12-21 and matches `gi-lethal-pairing/facts.md`. The screens were recorded signed out the same day.
 - Voice: atlas, from `posts.py voice-next`. Real xAI voice, `ok_to_post` true, md5 in the report.
 - Read in full: all 8 lines against their frames, the cover at full and grid size, the end card. No picture repeats, every on-screen number is one the voice says.
+- Cover: "NEVER PAIR THESE TWO" over two real Lilly Whites from the owner's own collection (top: an iPhone photo on a cork branch; bottom: the owner's Instagram photo). Straight photos, names not shown, neither for sale. The cover does not say they were ever paired. Sources in `facts.md`.
+- Current file md5 `10dc9226b5dd1c890deb7e9644a71a91` (rebuilt December 21 for the new cover).
 
 Open points for the reviewer:
-- The cover is a blurred calculator screen, not a gecko. A real Lilly White photo from the owner would fit the gecko-first direction better.
 - Line 3 shows the calculator's public "guide price $300 to $900" on the Lilly White row. It is the site's own text, not an offer of an animal. Crop it if you want no price on screen.
 - Captions are burned in. Turn off automatic captions at upload.
 
 ## Files
 
-The video, upload copy and voice are not in Git. To post this exact file, the owner moves it from this session. To rebuild on the Mac: put `XAI_API_KEY` in `.env`, then follow `.claude/skills/reel-editor/SKILL.md` with `gi-lethal-pairing/` as the reel and `--voice atlas`. A rebuild is a new file with a new md5: review it again.
+The video, upload copy and voice are not in Git. Videos are stored on the Mac: to post this exact file, the owner moves it to the Mac from this session before it ends. To rebuild on the Mac: put `XAI_API_KEY` in `.env`, then follow `.claude/skills/reel-editor/SKILL.md` with `gi-lethal-pairing/` as the reel and `--voice atlas`. A rebuild is a new file with a new md5: review it again.
