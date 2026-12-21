@@ -1,8 +1,8 @@
 # Photo credits: Geck Inspect
 
-Every photo used in a reel is listed here first. Own photos only, or written permission.
+Every photo used in a reel is listed here first. Own photos, or photos the original poster published publicly, used with a visible credit to that poster. Public photos need the link to the original post in the last column.
 
-| File | Gecko | Morph (as the owner states it) | Whose photo | Permission |
+| File | Gecko | Morph (as the owner states it) | Whose photo | Permission or original post link |
 |---|---|---|---|---|
 | motion/2.webp | Illustrative adult crested gecko | No morph claim | Founder | owner-photo-02.webp in the [owner manifest](https://github.com/tennysonmilesperhour/geck-inspect/blob/071eee4ae7f83a528b9365c7f116508152127d34/public/demo/geckos/OWNER_PHOTO_MANIFEST.md), verified against SHA-256 in plan/motion.json |
 | motion/1.webp | Illustrative adult crested gecko | No morph claim | Founder | owner-photo-01.webp in the same manifest, verified against SHA-256 in plan/motion.json |

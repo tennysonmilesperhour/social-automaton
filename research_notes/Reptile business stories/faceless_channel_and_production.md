@@ -29,7 +29,7 @@ Note on style: this repo bans dashes as punctuation.
 - **Unsplash** worked through its connector: search, `download_asset` to record the download, then fetch from `images.unsplash.com`. Ball python photos used: banana "Venus" (Timothy Dykes), piebald and leucistic (Fidias Cervantes), normal (Mary Hinton). Unsplash has **no** albino ball python.
 - **Wikimedia Commons** has one: `File:Albino_ball_python.png` by WingedWolfPsion, CC BY-SA 3.0 (needs a credit line and share-alike). `upload.wikimedia.org` answered 429 (too many requests) to the shared cloud workspace every time. Thumbnails live on `thumb.wikimedia.org`, and Firecrawl returns files on `storage.googleapis.com`; both must be on the allowed list for the workspace to fetch them.
 - **Google Images is not a source.** Its results are mostly breeders' photos without permission.
-- **Rule conflict to settle (OWNER):** `assets/geck-inspect/photos/credits.md` allows own photos or written permission only. Stock photos under Unsplash's license or CC BY-SA are neither. Decide whether licensed stock is allowed for non-gecko story content before any reel uses it.
+- **Rule (settled 2026-12-21):** publicly posted photos may be used with a visible credit to the original poster and a row in `assets/geck-inspect/photos/credits.md` linking the post. CC BY-SA photos also need the license named in the credit.
 
 ## Voice
 

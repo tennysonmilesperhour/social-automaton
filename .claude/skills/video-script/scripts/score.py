@@ -86,9 +86,12 @@ def main():
     # ---------- hard fails ----------
     for w in brand.get("banned_words", []) + brand.get("competitors", []) + brand.get("data_sources", []):
         if re.search(r"\b" + re.escape(w.lower()) + r"\b", low):
-            fail(f"banned word: {w!r} (data sources, competitors and other brands are never named)")
+            fail(f"banned word: {w!r} (listed in the brand file)")
     for bp in brand.get("banned_patterns", []):
         m = re.search(bp["pattern"], text, re.I)
+        allowed = bp.get("unless_facts_contains")
+        if m and allowed and facts is not None and allowed.lower() in facts.lower():
+            continue
         if m:
             fail(f"{m.group(0)!r}: {bp['why']}")
     if facts is not None:

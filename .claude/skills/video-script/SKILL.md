@@ -30,7 +30,8 @@ Before writing, read: the account's notes file (`businesses/<account>.md`), `rul
 ## Hard rules (the scorer fails these)
 
 - Every number is in the facts sheet.
-- Never name a data source, a competitor or another brand. The account's `brands/<account>.json` lists the words.
+- Other businesses, marketplaces and data sources may be named, with every claim about them in the facts sheet. Never knock them. Words still banned are in `brands/<account>.json`.
+- "Sold for" only for a recorded sale, with a `Sale source:` line in the facts sheet.
 - No first person. An AI voice never says or implies the product worked for it. First person is only for POV skits, which show "POV:" on screen from frame one and are plainly fiction.
 - No health claims. No promises about money or results.
 - Never "free" on the same line as a paid feature.

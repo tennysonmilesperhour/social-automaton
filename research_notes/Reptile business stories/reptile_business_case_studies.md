@@ -2,7 +2,7 @@
 
 Scope: short, sourced profiles of US reptile businesses, gathered 2026-12-14 to 2026-12-16 as story candidates for a faceless mini-doc channel. Each profile ends with what a crested gecko audience could take from it. Grades as in `ball_python_market_cycle.md`.
 
-**Rule fit for Geck Inspect:** our truth rules ban naming other businesses, breeders, marketplaces or data sources in posts. These profiles are background and pattern sources only. A Geck Inspect reel can use a lesson from them, never the names.
+**Rule fit for Geck Inspect:** since 2026-12-21 posts may name these businesses, as long as every claim is sourced in `facts.md` and we never knock them.
 
 Note on style: this repo bans dashes as punctuation, so sources are given in parentheses after each finding.
 

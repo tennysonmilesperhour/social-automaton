@@ -1,6 +1,6 @@
 # Morph prices fall when a gene stops being rare, and that is a Geck Inspect story
 
-Research done 2026-12-14 to 2026-12-16 for a planned faceless channel about US reptile businesses, filed here for Geck Inspect posts. The notes are in `research_notes/Reptile business stories/`. Research only: no rules, prompts or plan files changed.
+Research done 2026-12-14 to 2026-12-16 for a planned faceless channel about US reptile businesses, filed here for Geck Inspect posts. The notes are in `research_notes/Reptile business stories/`. The naming, sale and photo rules were updated in the same change on 2026-12-21.
 
 ## What the research found
 
@@ -10,14 +10,14 @@ Research done 2026-12-14 to 2026-12-16 for a planned faceless channel about US r
 
 ## How Geck Inspect posts can use it
 
-Our rules ban naming other businesses, breeders, marketplaces and data sources, and ban "sold for". So the stories give lessons and shapes, not names.
+Since 2026-12-21 our rules allow naming other businesses, marketplaces and data sources when every claim is sourced, allow "sold for" for a recorded sale with a `Sale source:` line in `facts.md`, and allow publicly posted photos with a visible credit to the original poster.
 
 | Use | Fits the rules? | What to change |
 |---|---|---|
-| "Rare, hyped, bred, cheap": why a new trait's asking price falls over time | Yes, as a lesson | Show our own price index for a crested gecko trait. Use ball python history only as one unnamed comparison line, worded "was priced at" and "is listed for about" |
-| Ball python figures ($7,500, $25,000+, $125,000) | Partly | Each number goes in `facts.md` with its source. $125,000 only with "reportedly". Never as a crested gecko price |
-| Business case studies (named companies) | No, not by name | Use the pattern only: care and records last longer than the sale |
-| Stock photos of ball pythons | Not yet | `credits.md` allows own photos or written permission only. OWNER decision needed |
+| "Rare, hyped, bred, cheap": why a new trait's asking price falls over time | Yes | Show our own price index for a crested gecko trait beside the ball python history |
+| Ball python figures ($7,500, $25,000+, $125,000) | Yes, with care | Each number goes in `facts.md` with its source. "Sold for" needs a `Sale source:` line; $125,000 only with "reportedly". Never as a crested gecko price |
+| Business case studies (named companies) | Yes | Name them, source every claim, never knock them |
+| Public ball python photos (Unsplash, Wikimedia) | Yes | Visible credit to the poster, a row in `credits.md` with the post link, and a species and morph check |
 | Sticker photo layout with a morph label | Yes | Use the owner's gecko photos from `assets/geck-inspect/photos/` |
 
 ## Ideas to try (each names its first test)

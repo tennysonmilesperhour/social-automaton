@@ -17,15 +17,9 @@
     "het": "het",
     "hets": "hets"
   },
-  "data_sources": [
-    "MorphMarket",
-    "Morph Market"
-  ],
+  "data_sources": [],
   "competitors": [],
-  "banned_words": [
-    "LM Reptiles",
-    "Lilly Exotics"
-  ],
+  "banned_words": [],
   "paid_terms": [
     "Keeper plan",
     "Breeder plan",
@@ -36,7 +30,8 @@
   "banned_patterns": [
     {
       "pattern": "\\b(sells?|sold|selling) for\\b",
-      "why": "our prices are asking prices from listings, not sale prices. Say \"listed for\" or \"asking\"."
+      "why": "index numbers are asking prices. \"Sold for\" needs a recorded sale and a \"Sale source:\" line in facts.md.",
+      "unless_facts_contains": "Sale source:"
     },
     {
       "pattern": "\\bis worth \\$",

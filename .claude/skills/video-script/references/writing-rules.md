@@ -30,11 +30,11 @@ The voice is a machine. Read every line the way it will come out.
 
 ## Honest lines
 
-- "The calculator predicts", "listed for", "asking". Not "you will", "sells for", "is worth".
+- "The calculator predicts", "listed for", "asking". Not "you will" or "is worth". "Sold for" only for a recorded sale with a `Sale source:` line in facts.md.
 - A prediction from our tool is a prediction. Something a simulator did is not something we did.
 - No "we" in the hook. No company stats anywhere.
-- Never name where the data came from. "Real listings" is enough.
-- Never knock or name another business.
+- Naming where the data came from, or another business, is allowed when the claim is sourced.
+- Never knock another business.
 
 ## The caption
 

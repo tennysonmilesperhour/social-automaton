@@ -97,7 +97,7 @@ No study ranks named formats against each other. The formats below are container
 | Relatable POV | "POV: you just..." text over real footage | Sends to one named friend | Moderate: Mosseri on sends | Insider jokes limit non-follower reach |
 | List of three | Three signs, three mistakes, ending on one card | Saves | Weak to moderate: three arguments beat twelve ([Debunking Handbook](https://skepticalscience.com/Debunking-Handbook-Part-2-Familiarity-Backfire-Effect.html)) | Generic lists look templated |
 | Ranking, top pick last | Three to five items, best last | Comments; watch time | Weak | "Comment 1, 2 or 3" is bait |
-| A against B | Side-by-side real photos or screens | Saves; "which would you pick?" comments | Weak | Compare things, never other brands |
+| A against B | Side-by-side real photos or screens | Saves; "which would you pick?" comments | Weak | Brands may be compared if every claim is sourced; never knock them |
 | Numbered series | Same opening card, new substance each time | Follows; returning viewers | Weak: no series data found ([Deloitte](https://www.deloitte.com/us/en/insights/industry/technology/technology-media-and-telecom-predictions/2026/short-form-video-series.html)) | Same template every time edges toward "inauthentic" |
 | Satisfying process | One continuous real process, little text | Watch time; rewatches | Weak | Low send value unless paired with a surprising fact |
 
