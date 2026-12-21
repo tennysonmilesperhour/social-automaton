@@ -59,6 +59,10 @@ def main():
         if not (a.all or is_due):
             continue
         problems = []
+        if status not in ("posted", "built"):
+            problems.append("slot is " + status)
+        if (d / "claim.json").exists() or (ROOT / "data" / "reel-days" / (a.day + ".json")).exists():
+            problems.append("reserved slot")
         if r.get("held"):
             problems.append("held: " + r["held"])
         f = d / r.get("file", r["id"] + ".mp4")
@@ -68,8 +72,11 @@ def main():
             problems.append("md5 does not match the queue: the file changed after it was checked")
         elif not r.get("md5"):
             problems.append("no md5 on the row")
-        if not (d / "upload" / f.name).is_file():
+        upload = d / "upload" / f.name
+        if not upload.is_file():
             problems.append("upload copy missing")
+        elif f.is_file() and hashlib.sha256(upload.read_bytes()).digest() != hashlib.sha256(f.read_bytes()).digest():
+            problems.append("upload differs from reviewed master")
         rep = d / (r["id"] + ".report.json")
         if rep.is_file():
             rj = json.loads(rep.read_text(encoding="utf-8"))
@@ -88,8 +95,9 @@ def main():
         else:
             print(f"LATER    {r['time']} {r['id']}")
     print(f"{a.day} at {now}: {due} due, {refused} refused, {len(rows)} rows in the queue")
-    if due > 1:
-        print("More than one is due: post one now and leave the rest for the next runs.")
+    if refused or due > 1:
+        sys.exit("Do not publish. Resolve held or conflicting rows first.")
+
 
 
 if __name__ == "__main__":

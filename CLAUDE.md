@@ -1,5 +1,7 @@
 # Social automaton
 
+**Geck Inspect update, December 20, 2026.** Follow [the daily reel workflow](plan/daily-reels.md) first. Codex owns one 9:07 AM Mountain posting run, with Claude on creative review. Do not activate a second publisher or the older two-reel schedule below for this brand. Instrumental animated reels use the reviewed motion renderer. The placeholder audio draft is still blocked. The existing December 23 Instagram pilot occupies its day.
+
 One agent makes and posts short vertical videos for our accounts, on a schedule, with no human approval step once the trial week is over. Right now there is one brand: **Geck Inspect** (geckinspect.com), posted from Instagram **@the.gecko.garden** and the **Geck Inspect** Facebook Page linked to it.
 
 This file is the map. The rules live in `rules/`. Read the rule files named for a job before doing that job.
@@ -7,8 +9,7 @@ This file is the map. The rules live in `rules/`. Read the rule files named for 
 ## Status (update this when it changes)
 
 - Built and tested here: both skills, the folder layout, the rules, the plan, the five standing prompts, one draft reel.
-- Not done yet: xAI key (voice is a placeholder), the owner's choice of voice, real gecko photos, social accounts confirmed, browser profiles signed in, the schedule armed. See `README.md` for the list.
-- Nothing has been posted. No reel with a placeholder voice may ever post.
+- Original narrator workflow remains in draft. The linked Meta pair was verified in Business Suite. The seller pilots and motion series use separate ledgers.
 
 ## The daily loop
 

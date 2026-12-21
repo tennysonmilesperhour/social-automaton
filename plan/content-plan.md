@@ -1,5 +1,7 @@
 # Content plan
 
+**Geck Inspect update, December 20, 2026.** Follow [the daily reel workflow](../plan/daily-reels.md) first. Codex owns one 9:07 AM Mountain posting run, with Claude on creative review. Do not activate a second publisher or the older two-reel schedule below for this brand. Instrumental animated reels use the reviewed motion renderer. The placeholder audio draft is still blocked. The existing December 23 Instagram pilot occupies its day.
+
 The source for subjects. The nightly build fills tomorrow's slots from here.
 
 ## How subjects are chosen

@@ -1,6 +1,8 @@
 # Arming the schedule
 
-Do this only when `README.md` shows every item under "Before the schedule can run" as done. Until then nothing is scheduled, on purpose.
+**Geck Inspect update, December 20, 2026.** Follow [the daily reel workflow](../plan/daily-reels.md) first. Codex owns one 9:07 AM Mountain posting run, with Claude on creative review. Do not activate a second publisher or the older two-reel schedule below for this brand. Instrumental animated reels use the reviewed motion renderer. The placeholder audio draft is still blocked. The existing December 23 Instagram pilot occupies its day.
+
+Do this only when `README.md` shows every item under "Before the schedule can run" as done. This archived schedule is disabled for Geck Inspect.
 
 ## Where the jobs run
 

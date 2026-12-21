@@ -1,0 +1,119 @@
+{
+  "source": "071eee4ae7f83a528b9365c7f116508152127d34",
+  "hashes": {
+    "1": "3959068719f633ace934127e353c1a61d0b7724484f312eaef0638d73c2434e5",
+    "2": "42ca2b90d668a8c94e7c9815f912dc5c824df75bf23b468b7c8284b37e864b9e",
+    "3": "630f710006ea817ffb5a6d8705c7f345dff440bdf7629fed8f0ae69c2919e29a",
+    "4": "ff04df85a9153fd651e25f5033c57d79bbb85f5ef8cd9688b17db126d0e9901f",
+    "5": "0f14c0db93a1beceb42c11217e60a53a3de0c1af35c05091fda464bd50bdd1da",
+    "6": "7c86cc875e8ec815a11d3f3aff8ec69d9503ed1dba58f5d34808446db81988b6",
+    "7": "cd290328281bcc50e3831dee501702d2ccba1e1430bcf4badf08b803ce9294ea",
+    "8": "a1b2f298dc2d366b48bdf49046dfcd93e7466d0a722dce577fb26ed18e281cdd",
+    "9": "116cf847bc27af2ffef0bf94ac000937e25eb9ac27b032daf86fd3e33833ebae",
+    "10": "4823eb04b55c1c0ab7259e0cc360433f54c77485b0e86f764e5500dc0dcd7547",
+    "11": "6cf34972dad113762a8e008eff819e67c01cf948b77319083fc756b824f36a0b",
+    "12": "3040d8bb6ed256ca5101d018012fa42357ae60dd0b03d8f1383ee4299c507802",
+    "13": "7d9ee73a19a80dbda24c4e3ec13d236959322108e7c2c83117d86671c2e07005",
+    "14": "48d64180abf499e352f6ff0e686547bf403bf94b4572d4741f6586d1a1eafda7",
+    "15": "6d2f92d6178bac8e137de33d12532888905b570da26f2bb0720cb3303a21d504",
+    "16": "78ec9d1a32371c51ca8dbb44b496b5256128e990a75df84af30c94841e035e6e",
+    "17": "e2f29155f13b752d0ce8bdea64b193bc4791db8043a16b2c026c7aa8f281df55",
+    "18": "42ca8b4ebf288c912421bb215736abeb47fd481964247aa25edd8a33550e521a"
+  },
+  "posts": [
+    {
+      "day": "2026-12-21",
+      "id": "gi-tub-name",
+      "photo": 2,
+      "focus": [
+        0.66,
+        0.45
+      ],
+      "key": 0,
+      "route": "Recognition?first_gecko=1",
+      "caption": "When the camera roll gets crowded, use the ID on the tub as the gecko’s name. In Morph ID, review the suggestion, tap Add to my collection, then name the gecko and save. A photo can’t confirm genetics.\n\ngeckinspect.com/Recognition\n\nIllustrative photo and example ID. #CrestedGecko #GeckInspect #GeckoBreeder",
+      "scenes": [
+        [
+          "CRESTED GECKOS",
+          "Which tub",
+          "was this?",
+          "PHOTO TIP",
+          "Give the photo an ID",
+          "you can find again."
+        ],
+        [
+          "MORPH ID",
+          "Check the",
+          "suggestion.",
+          "PHOTO CLUES",
+          "A photo alone can’t",
+          "confirm genetics."
+        ],
+        [
+          "MY GECKOS",
+          "Add to my",
+          "collection",
+          "NEXT STEP",
+          "Tap to open a draft",
+          "with your photos."
+        ],
+        [
+          "EXAMPLE",
+          "Use the",
+          "tub ID.",
+          "CG-07",
+          "Enter it as the name.",
+          "Save and continue."
+        ]
+      ],
+      "facts": "Geck Inspect Recognition.jsx and QuickAddGecko.jsx, verified 2026-12-20. Add opens a draft. The user confirms the name. CG-07 is an example, unrelated to this illustrative photograph."
+    },
+    {
+      "day": "2026-12-22",
+      "id": "gi-missing-parent",
+      "photo": 1,
+      "focus": [
+        0.49,
+        0.49
+      ],
+      "key": 3,
+      "route": "MyGeckos",
+      "caption": "Only know one parent? Record the name you have and leave the other blank. If you find the breeder’s notes later, update the record in My Geckos.\n\ngeckinspect.com/MyGeckos\n\nIllustrative photo and fictional lineage example. #CrestedGeckos #GeckoBreeder #GeckInspect",
+      "scenes": [
+        [
+          "LINEAGE",
+          "Missing a",
+          "parent?",
+          "BREEDER TIP",
+          "Record what you know.",
+          "Leave guesses out."
+        ],
+        [
+          "FAMILY TREE",
+          "Start with",
+          "one name.",
+          "EXAMPLE",
+          "If the breeder named",
+          "the dam, enter it."
+        ],
+        [
+          "EXAMPLE",
+          "Sire",
+          "unknown?",
+          "LEAVE BLANK",
+          "Skip that field until",
+          "you have the details."
+        ],
+        [
+          "MY GECKOS",
+          "Keep the",
+          "lineage.",
+          "GECK INSPECT",
+          "Add the parents you",
+          "can verify."
+        ]
+      ],
+      "facts": "FirstGeckoFlow.jsx and FirstGeckoStarter.jsx, reviewed 2026-12-20. Parent names may be entered or skipped. The photo is illustrative and makes no lineage claim."
+    }
+  ]
+}

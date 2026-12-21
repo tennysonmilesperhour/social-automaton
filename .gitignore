@@ -9,3 +9,7 @@ node_modules/
 __pycache__/
 _archive/
 _daily/*/upload/
+
+/motion/
+/module-cache/
+/motion-render

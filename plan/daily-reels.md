@@ -1,0 +1,36 @@
+# Daily animated reels for Geck Inspect
+
+**One daily publisher.** Tennyson requested daily posts with Claude on December 20, 2026. The active Codex job starts at 9:07 AM America/Denver. It owns the combined Instagram and Facebook submission. This replaces the draft two-post plan for this account. Do not arm additional publishers from Claude, cron, the old posting prompt or the seller queue. December 23 is already covered by the scheduled expo post. Leave both pilot slots untouched.
+
+## Responsibilities
+
+Claude confirmed there were no jobs on its side in the [social-automaton discussion](https://claude.ai/code/session_01PBDEiGHucTyZ2cNFgAswSF). Use that conversation to challenge each new hook, answer one question and keep the strongest version. Claude provides creative input only. Codex checks claims, produces and reviews the media, publishes once and records the result. No purchases, boosts, new social accounts, comments or direct messages. Geckos only.
+
+The opening experiment pairs an adult crested gecko photo with a practical question. Claude proposed opening with an actual rack and a missing tub label. A real photo is available now, so use the photo and name example first. Compare early viewing to an actual screen opening when a permission-cleared recording exists. Do not depict a tub search or saved identification that the app cannot perform. Review the morph suggestion before saving. Measure first saves and later activity separately from reach.
+
+## Local setup
+
+Run from the social-automaton root on macOS with Xcode Command Line Tools (Swift and AppKit), Python 3.10+ and FFmpeg with libx264 and AAC. Use ffmpeg on PATH or install a local binary on Apple Silicon. The current Mac already has the local binary.
+
+```sh
+npm install --ignore-scripts --no-audit --no-fund --prefix motion/tools @ffmpeg-installer/darwin-arm64@4.1.5
+chmod +x motion/tools/node_modules/@ffmpeg-installer/darwin-arm64/ffmpeg
+python3 scripts/test_motion.py
+```
+
+Keep the local motion directory, compiled files and rendered media out of Git. For each new cleared image beyond the numbered library, give the WebP a fresh numeric ID, add its SHA-256 to the catalog and document its source and permission in the credits. Check the content against past visuals even if a file has a different hash.
+
+## Preparation
+
+1. Use current private main. Check the last 14 days of briefs, data/reel-days, posts and Meta receipts. Pick a single useful action tied to the weekly review. Rotate first records, optional parent names, a second animal, weight history, and verified app demonstrations. Test a different opening or visual each time. No transactions involving animals, false certainty, internal metrics or medical claims.
+2. Add one new, unique dated brief to plan/motion.json following the existing four-scene format. Give captions a real destination. Six fields per scene are the kicker, two headline lines, the short label and two supporting lines. Allow three seconds per scene. Each photo must be unique across the catalog. Never recycle a finished video.
+3. For a numbered source n, get public/demo/geckos/owner-photos/owner-photo-NN.webp at the source revision in that file from the private geck-inspect repo. Use GitHub fetch_file with base64 encoding and decode to motion/n.webp. The renderer verifies the image against the app manifest. Record the credit. The founder’s photographs are illustrative. Example names, parentage and weights are fictional. Never attribute them to a real animal. When the initial library runs out, extend it using cleared original photos or fresh real app captures. Never generate animals.
+4. Build with `python3 scripts/motion.py build YYYY-MM-DD`. A build starts held. Read the caption, all four shots, the cover, audio and source notes. Check for clipped labels, private fields, fake app UI, missing sound or unverifiable claims. Use only reviewed frames. Original music with kinetic type is a complete format without voiceover. The old draft with placeholder audio remains prohibited.
+5. Once reviewed, run `python3 scripts/motion.py review YYYY-MM-DD --reviewed`, then `python3 scripts/motion.py check YYYY-MM-DD`. The script checks the upload copy, cover, brief, caption and original video. Preserve the local day, media and logs. Keep videos out of Git. Save new briefs and credit lines to main without overwriting concurrent changes.
+
+## Delivery
+
+- Read [Planner](https://business.facebook.com/latest/content_calendar?business_id=1178683587743095&asset_id=1475454022324582), Instagram scheduled content and both live feeds. Search under Grower of Gecks. Require the exact pair **Geck Inspect** and **@the.gecko.garden** in Post to. Never trust the default business. Stop on any competing post, scheduled content, ambiguous attempt or wrong identity. No catch-up bursts.
+- Use the date in America/Denver. Run `python3 scripts/motion.py claim YYYY-MM-DD` only in the posting window after checking the destinations. Before uploading, reserve data/reel-days/YYYY-MM-DD.json with date, id, SHA-256 and status claimed on current main. Use a non-forced expected-head update and check the remote row. If anything conflicts, reread and stop if occupied. A local claim without a remote row requires reconciliation before release. No claiming on a future date.
+- Use one Meta reel submission to both destinations. Check upload preview, exact caption and cover. Disable automatic speech captions for instrumental reels. Never enable boosts. Mark published only after verifying both public links. Record each platform separately, using pending if uncertain. Amend the same private claim with results, include permalinks and Mountain timestamp and update scripts/posts.py. Never resubmit a pending or partial delivery.
+- On a blocked or reserved day still prepare the next free brief. Share only verified links and unresolved issues with Tennyson. Review the first three seconds watched, saves and qualified product activity with the weekly review. Never infer account conversions from unlinked views.

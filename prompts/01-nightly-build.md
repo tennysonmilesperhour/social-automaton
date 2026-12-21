@@ -1,8 +1,12 @@
 # Nightly build (8:13 PM)
 
+**Geck Inspect update, December 20, 2026.** Follow [the daily reel workflow](../plan/daily-reels.md) first. Codex owns one 9:07 AM Mountain posting run, with Claude on creative review. Do not activate a second publisher or the older two-reel schedule below for this brand. Instrumental animated reels use the reviewed motion renderer. The placeholder audio draft is still blocked. The existing December 23 Instagram pilot occupies its day.
+
 Paste everything below the line as the job's prompt.
 
 ---
+
+STOP for Geck Inspect. The daily job in plan/daily-reels.md owns this account. Exit without building, scheduling or publishing for it.
 
 Nightly reel build for TOMORROW. Get the date from plain `date` in local time. Run `python3 scripts/new_day.py --date <tomorrow>`; tomorrow's files all go in `_daily/<tomorrow>/` (brief.md, queue.md, the finished videos and their contact sheets, `upload/` for copies under 9 MB, `plans/`, `reels/<id>/` for working folders).
 

@@ -1,5 +1,7 @@
 # Social automaton: setup state
 
+**Geck Inspect update, December 20, 2026.** Follow [the daily reel workflow](plan/daily-reels.md) first. Codex owns one 9:07 AM Mountain posting run, with Claude on creative review. Do not activate a second publisher or the older two-reel schedule below for this brand. Instrumental animated reels use the reviewed motion renderer. The placeholder audio draft is still blocked. The existing December 23 Instagram pilot occupies its day.
+
 Built 2026-12-01 from the "Short-video social media system" write-up, for one account: Geck Inspect. `CLAUDE.md` is the map for agents. This file is for the owner.
 
 ## What exists and was run
@@ -18,10 +20,10 @@ Built 2026-12-01 from the "Short-video social media system" write-up, for one ac
 - **The real voice.** `voice.py` was written from xAI's current docs and tested against a simulated reply and a rejected key. It has not run with a valid key. Shot lengths will shift when it does.
 - **`imagine.py`** (optional generated clips). Untested. Most reels do not need it.
 - **The two skills are our own builds**, not the original zips. If you get the zips, compare their "Known traps" and scorer with ours.
-- **Posting.** Nothing has been posted, and no browser steps have been run. The posting rules come from the write-up; Business Suite's screens may have changed.
+- **Posting.** The Geck Inspect Page and @the.gecko.garden were verified together in Business Suite on December 20. The daily automation must check both before every submission.
 - **Whether any of this gets views.** The lanes are a reasoned first guess for a crested gecko audience.
 
-## Before the schedule can run (owner steps)
+## Archived voiceover and two-post setup (disabled for Geck Inspect)
 
 1. **Pick a home for this project.** A private GitHub repo, or a folder on the computer that will run it. This build lived in a temporary cloud container.
 2. **xAI key.** Put `XAI_API_KEY=...` in `.env` at the project root (see `.env.example`), or in the environment. Then rebuild the first reel's voice and listen to it.
@@ -32,7 +34,7 @@ Built 2026-12-01 from the "Short-video social media system" write-up, for one ac
 7. **Browser.** On the computer that will post: one Chrome profile for Gecko Garden, signed in to Meta Business Suite, TikTok Studio, YouTube Studio and X, with the Claude in Chrome extension.
 8. **Read the platforms' rules on live animals once**, so price content is never taken for selling.
 9. **Watch the first real reel** with sound before anything is queued.
-10. **Arm the schedule**: `prompts/arm-schedule.md`. First week with you reading the end-of-day report.
+10. Leave the original posting prompts disabled for Geck Inspect.
 
 ## Install on a new machine
 
