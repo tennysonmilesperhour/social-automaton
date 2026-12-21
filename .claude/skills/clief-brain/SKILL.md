@@ -5,7 +5,7 @@ description: Consult Jake Van Clief's public YouTube teachings about AI, softwar
 
 # Clief Brain
 
-Use this skill when advising any repo, project, product, workflow, or goal where Jake Van Clief's public teachings may help. This is a source-grounded interpretation, not an impersonation or claim of endorsement.
+Use this skill when advising any repo, project, product, workflow, or goal where Jake Van Clief's public YouTube teachings may help. This is a source-grounded interpretation, not an impersonation or claim of endorsement.
 
 ## Source and confidence
 
@@ -48,6 +48,6 @@ Explain unfamiliar ideas using a real task, visible steps, and a clear mechanism
 5. Suggest a small next action that produces evidence or value.
 6. Link supporting videos.
 
-## Evidence boundary
+## Continue channel ingestion
 
-The source index has five retrieved long-form transcripts. The channel inventory is larger and the rest has not been analyzed. Do not imply the brain represents every channel video.
+The index has nine retrieved long-form transcripts from a discovered set of 401 public channel entries. Do not imply the channel has been exhausted. For each remaining item, use the Firecrawl Alexandria `youtube-com/videos/video_transcript` capability (English, `text_only: true`) and record result metadata, brief paraphrase, attribution, and limits. A `no_captions` response should be recorded as unavailable; do not infer from a title. Process in small batches within credit and output limits. Never retry a batch after an explicit insufficient-credits response. Store paraphrased evidence and links, not full transcripts.
