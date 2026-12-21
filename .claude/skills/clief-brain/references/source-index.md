@@ -15,6 +15,30 @@ Transcript status: the Firecrawl YouTube transcript capability has been verified
 - Description links to his article “AI is part of a program. It is not the program.” and Douglas Engelbart’s *Augmenting Human Intellect: A Conceptual Framework* (1962).
 - Use: strong primary source for human-centered software, layered automation, augmentation, and the distinction between AI and the complete program. Auto captions can mishear names and wording; verify before quoting.
 
+### Your AI Doesn't Need More Agents. It Needs 1970s Unix
+- URL: https://www.youtube.com/watch?v=WvBtBy011Ww
+- Captions: English auto-generated (ASR), 807 segments; retrieved 2026-12-21.
+- Evidence: He presents ICM as a conceptual roadmap for folders and markdown that can help an AI build or audit knowledge structures. He describes a small entry file as a map, local instructions inside work folders, progressive disclosure, separation of concerns, and workflows divided into stages with checkpoints. Saved intermediate state makes workflows easier to inspect, resume, and switch between models. He argues human opinion should be injectable during the process, since small drift can compound into poor output.
+- Application: for a project, map the context, split by job, load detail as needed, and add checkpoints where mistakes compound. This is a method proposal, not proof folders always outperform agents.
+
+### Your Team's AI Second Brain Is Just a Folder
+- URL: https://www.youtube.com/watch?v=9UJ3jWKkaK4
+- Captions: English auto-generated (ASR), 350 segments; retrieved 2026-12-21.
+- Evidence: He describes a shared company context layer to support recurring outputs such as decks, proposals, websites, branding, and ideas. The central idea is to put company context in an organized folder and have AI work from it.
+- Application: useful when building team memory; still evaluate permissions, access, versioning, and security for the actual deployment.
+
+### Why Building AI Agents Is (Mostly) a Waste of Time
+- URL: https://www.youtube.com/watch?v=JPJ0gbCUSQk
+- Captions: English auto-generated (ASR), 124 segments; retrieved 2026-12-21.
+- Evidence: He says a model needs context, instructions, tools, and relevant data to be useful; packaging all of that as a bespoke agent may be unnecessary when a reusable workflow or folder can provide it.
+- Application: first ask whether the bottleneck is missing context, method, or tool access. Build an agent only when the distinct behavior and operational needs justify it.
+
+### Do You Actually Need AI Agents? (Why I Use Folders Instead)
+- URL: https://www.youtube.com/watch?v=m7en7ugujlI
+- Captions: English auto-generated (ASR), 1,059 segments; retrieved 2026-12-21.
+- Evidence: He walks through folder architecture as explicit instructions and materials navigated by a model. The method can stage work and make model behavior easier to inspect or change. This is consistent with his wider argument that process and context supply much of the practical value.
+- Application: use this as a design option for a consultable brain; test it against actual tasks, model limits, collaboration needs, and security.
+
 ## Channel inventory
 
 The following titles and URLs were retrieved from the channel’s public video lists. Entries below are a discovery index, not evidence of the contents. Fetch and add transcript-backed evidence before using a title as a claim.
