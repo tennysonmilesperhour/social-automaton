@@ -17,6 +17,8 @@ Everything below the lane table is an idea to try, not a rule.
 
 ## Geck Inspect
 
+**December 20 priority for the next creative review.** Start with [the first-record demo and its measured baseline](first-record.md). Follow a photo result through saving one gecko and returning to its weight history. The [two seller demo slots](seller-demos.md) remain closed. This priority changes no publishing permissions or schedules.
+
 **Draft. The owner sets the count and the hours.** Starting point: 2 reels a day, 14 a week, at the 9:07 AM and 6:07 PM posting runs. This is the main brand, so the bar is above "fine": fewer good reels beat filler.
 
 Account: Gecko Garden (@the.gecko.garden and its Facebook Page). Platforms: Facebook and Instagram together for every reel. TikTok 1 a day (the morning reel). YouTube Shorts and X once those accounts are confirmed.
