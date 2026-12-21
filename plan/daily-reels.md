@@ -15,11 +15,14 @@ Tennyson asked in the Claude discussion for the daily run to also post to TikTok
 
 ## Owner request, December 21, 2026: atlas vs eve voice test
 
-Tennyson wants to alternate the xAI voices atlas and eve over 20 narrated posts, then keep the one that holds viewers noticeably better if the voice explains it. The current daily format is instrumental, so this starts only when narrated reels are cleared to post in the daily run. Codex decides how and when.
+Tennyson wants to alternate the xAI voices atlas and eve over 20 narrated posts, then keep the one that holds viewers noticeably better if the voice explains it.
+
+**Owner decision, December 21: narrated reels join the daily run.** Still one reel a day and one publisher. Narrated and instrumental reels take turns on open days, starting with the first open day after December 25. Claude prepares each narrated candidate with the real voice, checks every fact that day, reads every sheet and leaves it in `_review/geck-inspect/narrated/` with a read-me. Codex reviews it like any reel, claims the day and publishes. A candidate Codex holds goes back to Claude with the reason. The first candidate is `gi-lethal-pairing` (atlas).
 
 - Each narrated reel uses the voice `python3 scripts/posts.py voice-next geck-inspect` prints. Add the row with `posts.py add` as soon as it is built so the next pick sees it.
 - Only the voice differs between the two. Same speed, script style, music level, captions, and "AI voiceover" at the end of the caption. No placeholder voice ever posts.
-- Building narrated reels on the Mac needs `XAI_API_KEY` in its own `.env`. Cloud sessions already have it through the network proxy.
+- Building narrated reels on the Mac needs `XAI_API_KEY` in its own `.env`. Cloud sessions already have it through the network proxy. Video files stay out of Git, so a Mac rebuild is a new file: review it again before claiming.
+- Narrated reels have burned-in captions. Turn off automatic captions at upload, as for instrumental reels.
 - Record Instagram reach, 3-second views, shares and average watch time per reel (`posts.py stat --reach --views3s --shares --avgwatch`). `posts.py voices` gives the readout. The rule of thumb is in `brands/geck-inspect.json` and `rules/measuring.md`.
 
 ## Responsibilities

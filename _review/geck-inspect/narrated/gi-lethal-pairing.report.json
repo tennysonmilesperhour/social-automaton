@@ -1,0 +1,95 @@
+{
+  "id": "gi-lethal-pairing",
+  "account": "geck-inspect",
+  "lane": "didnt-know-that",
+  "ask": "site:/calculator",
+  "file": "gi-lethal-pairing.mp4",
+  "md5": "b2f4e102dc405cc00857c00c278a04a5",
+  "upload_md5": "b2f4e102dc405cc00857c00c278a04a5",
+  "cover": "gi-lethal-pairing-cover.png",
+  "seconds": 29.03,
+  "size_mb": 2.72,
+  "upload_mb": 2.72,
+  "voice": "atlas",
+  "placeholder_voice": false,
+  "ok_to_post": true,
+  "loudness_lufs": -16.2,
+  "true_peak_db": -1.4,
+  "words_per_second": 2.84,
+  "frame0_is_cover": true,
+  "music": null,
+  "timeline": [
+    {
+      "shot": 1,
+      "lines": [
+        1
+      ],
+      "type": "cover",
+      "start": 0.0,
+      "end": 2.7
+    },
+    {
+      "shot": 2,
+      "lines": [
+        2
+      ],
+      "type": "clip",
+      "start": 2.7,
+      "end": 5.833
+    },
+    {
+      "shot": 3,
+      "lines": [
+        3
+      ],
+      "type": "clip",
+      "start": 5.833,
+      "end": 9.367
+    },
+    {
+      "shot": 4,
+      "lines": [
+        4
+      ],
+      "type": "clip",
+      "start": 9.367,
+      "end": 12.533
+    },
+    {
+      "shot": 5,
+      "lines": [
+        5
+      ],
+      "type": "card",
+      "start": 12.533,
+      "end": 17.333
+    },
+    {
+      "shot": 6,
+      "lines": [
+        6
+      ],
+      "type": "card",
+      "start": 17.333,
+      "end": 21.0
+    },
+    {
+      "shot": 7,
+      "lines": [
+        7
+      ],
+      "type": "card",
+      "start": 21.0,
+      "end": 23.833
+    },
+    {
+      "shot": 8,
+      "lines": [
+        8
+      ],
+      "type": "card",
+      "start": 23.833,
+      "end": 29.033
+    }
+  ]
+}
