@@ -30,7 +30,7 @@ Built 2026-12-01 from the "Short-video social media system" write-up, for one ac
 3. **Choose the voice by ear.** Make the first reel's script in a few voices (`voice.py --voice <id>`), listen, set `"voice"` in `brands/geck-inspect.json`.
 4. **Answer the OWNER lines** in `businesses/geck-inspect.md` (followers, accounts, limits) and `plan/content-plan.md` (reels a day, hours).
 5. **Photo library.** Put your own gecko photos in `assets/geck-inspect/photos/` and list each in `credits.md` (file, gecko, morph, whose photo). Covers need them.
-6. **Accounts.** Reels post from Gecko Garden (@the.gecko.garden). The Facebook Page, named Geck Inspect, is created and linked (2026-12-21). TikTok is set up as @geckinspect (2026-12-21). Still to say: whether Gecko Garden has YouTube (phone-verify it) and X. Fill the table in `businesses/geck-inspect.md`.
+6. **Accounts.** Reels post from Gecko Garden (@the.gecko.garden). The Facebook Page, named Geck Inspect, is created and linked (2026-12-21). TikTok is set up as @geckinspect (2026-12-21). YouTube is @Geckinspect (2026-12-21); phone-verify it if not done. Still to say: whether there is an X account. Fill the table in `businesses/geck-inspect.md`.
 7. **Browser.** On the computer that will post: one Chrome profile for Gecko Garden, signed in to Meta Business Suite, TikTok Studio, YouTube Studio and X, with the Claude in Chrome extension.
 8. **Read the platforms' rules on live animals once**, so price content is never taken for selling.
 9. **Watch the first real reel** with sound before anything is queued.

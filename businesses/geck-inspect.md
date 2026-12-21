@@ -80,7 +80,7 @@ Owner's choice, 2026-12-21: Geck Inspect reels post from **Gecko Garden**, the a
 | Instagram | @the.gecko.garden | linked to the Page (owner, 2026-12-21) |
 | Facebook Page | **Geck Inspect**, created 2026-12-21 and linked to @the.gecko.garden | linked (owner, 2026-12-21). Not yet seen in Business Suite's "Post to" by the agent |
 | TikTok | **@geckinspect**, set up by the owner 2026-12-21 | set up (owner, 2026-12-21). Not yet seen in TikTok Studio by the agent |
-| YouTube | Gecko Garden, if it has one | OWNER to confirm |
+| YouTube | **@Geckinspect** (youtube.com/@Geckinspect), given by the owner 2026-12-21 | set up (owner, 2026-12-21). OWNER: phone-verify it for custom thumbnails. Not yet seen in YouTube Studio by the agent |
 | X | Gecko Garden, if it has one | OWNER to confirm |
 
 Gecko Garden also keeps geckos and has its own followers and posts. So:
