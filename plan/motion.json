@@ -114,6 +114,53 @@
         ]
       ],
       "facts": "FirstGeckoFlow.jsx and FirstGeckoStarter.jsx, reviewed 2026-12-20. Parent names may be entered or skipped. The photo is illustrative and makes no lineage claim."
+    },
+    {
+      "day": "2026-12-24",
+      "id": "gi-half-a-name",
+      "photo": 4,
+      "focus": [
+        0.48,
+        0.36
+      ],
+      "key": 2,
+      "route": "MyGeckos",
+      "caption": "Remember half the name? Type the part you know into Search geckos in My Geckos. Try “ember” for a record named September. Check the photo before opening the record.\n\ngeckinspect.com/MyGeckos\n\nIllustrative photo and fictional name. #CrestedGecko #GeckInspect",
+      "scenes": [
+        [
+          "MY GECKOS",
+          "Forgot the",
+          "first letters?",
+          "SEARCH TIP",
+          "Remember how the",
+          "name ended?"
+        ],
+        [
+          "EXAMPLE",
+          "Try typing",
+          "ember",
+          "MY GECKOS",
+          "Use Search geckos",
+          "in your collection."
+        ],
+        [
+          "NAME MATCH",
+          "September",
+          "matches.",
+          "EXAMPLE",
+          "The letters can be",
+          "inside the name."
+        ],
+        [
+          "MY GECKOS",
+          "Check the",
+          "photo.",
+          "OPEN RECORD",
+          "Pick the gecko",
+          "you recognize."
+        ]
+      ],
+      "facts": "At geck-inspect 3e978dc, src/hooks/useGeckoFilters.js uses lowercase name.includes(term) and src/pages/MyGeckos.jsx has Search geckos. Example assumes a saved September record within the loaded collection and matching active filters. No animal identity claim."
     }
   ]
 }
