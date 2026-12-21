@@ -3,7 +3,15 @@
 Source: Greg Isenberg, “How to go viral (without getting lucky),” featuring Victor Guo, Composio Head of Growth, published December 7, 2026.
 https://www.youtube.com/watch?v=_EoL9DN3Bx8
 
-This is a working playbook derived from the interview. The speakers describe a high-volume company program; its reported results and scale are their claims, not forecasts for this account. Apply the mechanisms as experiments and keep this repo's truth, quality, safety, and publishing rules in force.
+Additional transcripts reviewed:
+
+- Greg Isenberg, “Grok Bot is scary good at marketing,” featuring the creator of Trog: https://www.youtube.com/watch?v=d-M1mV0rUmc
+- Greg Isenberg, “Build a 1 Person Media Machine With Grok Bot”: https://www.youtube.com/watch?v=vKobP6DkC1E
+- Greg Isenberg, “Use Grok Bot Better Than 99% of People (Full Course)”: https://www.youtube.com/watch?v=1cWZ7Ekff6E
+- Greg Isenberg, “AI Agents are too good at marketing now”: https://www.youtube.com/watch?v=uJuxenfe-NU
+- Greg Isenberg, “Build a 1-Person Business with AI Agents”: https://www.youtube.com/watch?v=oYPrhYiPaMY
+
+These are working principles distilled from the transcripts, not guaranteed outcomes. Some videos are tool demonstrations and promotional in nature. Apply the ideas as experiments and keep this repo's truth, quality, safety, and publishing rules in force.
 
 ## Core model
 
@@ -47,6 +55,7 @@ Good uses:
 - Turn approved footage, screens, and facts into a first edit, captions, title variants, and platform-specific copy.
 - Review transcripts or rough cuts for pacing, repeated ideas, unclear claims, mismatched visuals, and weak payoff.
 - Summarize performance by format, audience fit, and conversion signals; identify the next smallest useful experiment.
+- Use tools and skills that solve a specific job, with least-privilege access. Tool aggregation can simplify setup, but verify data sources, costs, permissions, and outputs. A convenient connector is not itself proof of correctness.
 
 Human checks remain required:
 
@@ -55,8 +64,26 @@ Human checks remain required:
 - Make sure AI has not copied distinctive wording, fabricated a creator quote, changed the product screen, or made a real animal appear synthetic.
 - Keep private business data and credentials out of prompts and public content.
 - Follow the existing rule that generated media never stands in for a real gecko or the real app.
+- Keep publishing permissions and actions within the current authorized workflow. AI autonomy does not imply authority to publish or message.
 
 AI should return evidence and options, not declare a format viral or force an idea into the queue.
+
+## Growth memory and evaluation loop
+
+The transcripts emphasize that an agent should learn from what it made and what happened, instead of relying on vague “that felt good” judgments. This repo already has a post ledger, stats, weekly review, and content plan. Use those as the durable growth memory rather than creating a competing source of truth.
+
+For each meaningful content test, preserve:
+
+- the brief and the intended audience/action;
+- the actual creative asset or its stable path and post URL;
+- format and hook descriptors, platform, post age, and primary objective;
+- observed performance signals and source/date for each;
+- a short interpretation with sample size and plausible alternative explanations;
+- what to change, hold, or test next.
+
+Use a repeatable evaluation rubric for drafts: audience relevance, factual accuracy, opening clarity, payoff, visual match, rights/safety, and objective fit. Score against evidence where possible. A second agent can critique a draft, but its score is a review signal, not an objective truth.
+
+Change one meaningful variable at a time where practical. Keep a proposed change only when the evidence improves against the chosen objective. Do not treat one breakout as a new law. Record confidence and sample size, and keep the underlying data linked so future agents can re-check it. Feed durable learnings back into the appropriate plan or rule only after the existing review threshold is met.
 
 ## Reach and depth
 
@@ -102,9 +129,11 @@ For an approved test, add to the plan or reel notes:
 
 ## Limits and cautions
 
-The interview presents a high-scale growth case study and a supply-demand framing. It does not establish that a particular format will work for Geck Inspect, that volume guarantees hits, or that reported views translate into durable users. Copying becomes less valuable as a format saturates. Optimize for relevant attention and real user value, and retire tactics that stop earning either.
+The videos present growth case studies, demonstrations, and a supply-demand framing. They do not establish that a particular format will work for Geck Inspect, that volume guarantees hits, or that reported views translate into durable users. Copying becomes less valuable as a format saturates. Optimize for relevant attention and real user value, and retire tactics that stop earning either.
 
 ## Video outline
+
+From “How to go viral (without getting lucky)”:
 
 - 04:41: Virality as supply and demand
 - 06:01: Audience and ideal customer fit
@@ -118,3 +147,4 @@ The interview presents a high-scale growth case study and a supply-demand framin
 - 36:48: Reach versus depth
 - 38:59: Daily growth dashboard
 
+Additional transcript-derived lessons are in “Growth memory and evaluation loop” and “AI's job,” sourced from the five videos listed above.
