@@ -6,7 +6,7 @@
 
 One agent makes and posts short vertical videos for our accounts, on a schedule, with no human approval step once the trial week is over. Right now there is one brand: **Geck Inspect** (geckinspect.com), posted from Instagram **@the.gecko.garden** and the **Geck Inspect** Facebook Page linked to it.
 
-This file is the map. The rules live in `rules/`. Read the rule files named for a job before doing that job. For format research, AI use, viral-content hypotheses, and reach-versus-depth choices, also read [the outlier-led content and AI playbook](research_notes/outlier-content-ai-playbook.md) and the [Greg Isenberg channel transcript scan](research_notes/greg-isenberg-channel-scan.md). The channel scan states its coverage and remaining archive scope; do not claim the whole channel has been exhausted. Treat both files as experiment guidance, not permission to change publishing gates or override the truth and production rules.
+This file is the map. The rules live in `rules/`. Read the rule files named for a job before doing that job. For format research, AI use, viral-content hypotheses, and reach-versus-depth choices, also read [the outlier-led content and AI playbook](research_notes/outlier-content-ai-playbook.md) and the [Greg Isenberg full-channel screening](research_notes/greg-isenberg-full-channel-screen.md). The channel upload listing has been fully screened; transcript coverage is still incomplete because the caption provider ran out of credits. Treat both files as experiment guidance, not permission to change publishing gates or override the truth and production rules.
 
 ## Status (update this when it changes)
 
