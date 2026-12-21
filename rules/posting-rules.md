@@ -2,13 +2,13 @@
 
 All posting goes through the real web apps in Claude in Chrome, signed in as the business. One Chrome profile per brand group, so the wrong account can never post. Posting cannot run from a cloud container: it needs the owner's signed-in browser.
 
-**Which account.** Geck Inspect reels post from Gecko Garden: @the.gecko.garden on Instagram and the Gecko Garden Page linked to it. Not @the.reptile.garden, never a personal profile. The other platforms are listed in `businesses/geck-inspect.md`; a platform marked "OWNER to confirm" gets nothing.
+**Which account.** Geck Inspect reels post from Gecko Garden: @the.gecko.garden on Instagram and the Facebook Page linked to it, which is named **Geck Inspect**. Not @the.reptile.garden, never a personal profile. The other platforms are listed in `businesses/geck-inspect.md`; a platform marked "OWNER to confirm" gets nothing.
 
 Before any posting run: `python3 scripts/queue_check.py --day <today>`. It lists what is due, checks each file's md5, and refuses rows that are held or built with a placeholder voice.
 
 ## Facebook and Instagram (Meta Business Suite, reels composer)
 
-1. Check that "Post to" shows the Gecko Garden Page and @the.gecko.garden.
+1. Check that "Post to" shows the Geck Inspect Page and @the.gecko.garden.
 2. Paste the caption. Close the hashtag suggestion list before Next, or the caption does not stick.
 3. Turn auto captions off.
 4. Upload the cover under Thumbnail > Upload image.
