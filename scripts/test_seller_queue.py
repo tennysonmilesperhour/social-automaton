@@ -13,6 +13,8 @@ class QueueTests(unittest.TestCase):
         self.root = Path(self.folder.name)
         self.rows = json.loads((ROOT / "plan/seller-demos.json").read_text())
         for row in self.rows:
+            # Simulate pending rows only in this private in-memory fixture.
+            row["status"] = "ready"
             rel = Path("assets/geck-inspect") / ("gi-" + row["id"] + "-v4.jpg")
             (self.root / rel).parent.mkdir(parents=True, exist_ok=True)
             (self.root / rel).write_bytes((ROOT / rel).read_bytes())
@@ -25,6 +27,12 @@ class QueueTests(unittest.TestCase):
             self.assertFalse(reserve(*args)["reserved"])
             self.assertTrue(reserve(*args, live=True)["reserved"])
             self.assertRaises(ValueError, reserve, *args, live=True)
+
+    def test_completed_pilot_cannot_publish(self):
+        rows = json.loads((ROOT / "plan/seller-demos.json").read_text())
+        for row in rows:
+            when = dt.datetime.fromisoformat(row["date"]).replace(hour=18, tzinfo=ZONE)
+            self.assertRaises(ValueError, reserve, rows, self.root, HANDLE, when, True)
 
     def test_holds(self):
         for who, when in [("different", self.now), (HANDLE, self.now.replace(hour=16, minute=59)),

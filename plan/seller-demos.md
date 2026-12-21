@@ -2,15 +2,13 @@
 
 Two organic feed images for @the.gecko.garden only. No cross-posting, paid promotion or replies. This is separate from the draft reels. All twelve original December designs are held because their species badge is obsolete. Skip the superseded drafts even if their filenames appear elsewhere.
 
-## Posting run
+## Delivery log
 
-Use a single persistent local checkout and one operator. Read plan/seller-demos.json for dates, captions and fingerprints. The two slots are December 21 and 23, 2026 around 6 PM in America/Denver. The scheduler may run early or late. Only post from 5 PM to 7:59 PM Mountain. No catch-up. Ready means the file and caption passed editorial review. Check current owner instructions before posting.
+Both slots are closed to automation. Verify only. The first was brought forward at Tennyson’s request. No Facebook sharing for either demo.
 
-1. Verify the active Instagram handle in the signed-in browser. Check the profile and any scheduled posts for either the corresponding image or caption. Stop on duplicates, a conflict with an owner post, another scheduled demo in the same slot, a different handle, a pending receipt or uncertainty.
-2. Check the short URL in the caption opens the editor, with the corresponding campaign in the URL. Never submit a real record.
-3. Run python3 scripts/seller_queue.py --account the.gecko.garden to check the asset. Use the same command with --reserve immediately before uploading. A dry run never reserves. A nonzero exit always stops the run.
-4. Use only the returned file and caption. Keep the original 4:5 layout. Check the entire image and caption in the Instagram feed preview. Confirm the handle and turn off cross-posting. If anything differs, stop. Share once within the slot and verify the post and caption on the profile.
-5. Append the verified permalink and time to the local receipt as JSON fields and change its state to published. On uncertainty leave the reservation in place, report privately and never retry automatically. Never transfer the receipt store to another checkout mid-pilot.
+- Reply was published on December 20 Mountain. The live caption and [Instagram post](https://www.instagram.com/the.gecko.garden/p/DhMo8ISMrN6/) were verified on the profile. Skip the previous December 21 slot.
+- Expo was scheduled directly in [Instagram](https://www.instagram.com/scheduled_content/) on the Gecko Garden account for Wednesday, December 23, 2026 at 5 PM Pacific (6 PM Mountain). Verify a public permalink after the scheduled time. Do not publish a duplicate if it fails to appear.
+- Keep phone and browser sessions free of duplicate posting jobs. Check the local receipts in the original checkout before any intervention.
 
 ## Readout
 
