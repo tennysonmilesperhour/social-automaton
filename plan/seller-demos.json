@@ -1,0 +1,20 @@
+[
+  {
+    "id": "reply",
+    "date": "2026-12-21",
+    "handle": "the.gecko.garden",
+    "status": "ready",
+    "caption": "“How much does she weigh? Who are her parents?”\n\nEnter the details once, tap Copy reply and paste them into your next message. Leave out anything you want to keep private.\n\nTry it free at geckinspect.com/reply\n\nFictional example. #GeckInspect #GargoyleGecko #GeckoBreeder",
+    "sha256": "2dc5af61a15c1309c790db684887132b596ba5098399b551f955eba684fd6de4",
+    "caption_sha256": "d62b6f0e95f09c35aadf76209691dcbccfcf3f1662d1ff8ed723a2c8b68ae1ea"
+  },
+  {
+    "id": "expo",
+    "date": "2026-12-23",
+    "handle": "the.gecko.garden",
+    "status": "ready",
+    "caption": "Packing for an expo? Give each gecko a card with its ID, weight and parents. Enter the details, download the PNG and print it before you pack the table.\n\nMake a card free at geckinspect.com/expo\n\nFictional example. #GeckInspect #ReptileExpo #GeckoBreeder",
+    "sha256": "b12485717049a594ebd45c71588a7d74b6d77dccc12cfeb906110bc7cce8f49c",
+    "caption_sha256": "cd38a9933b78785648b9d38eab38d53eee6818448a1e59385a6370fa2087b78b"
+  }
+]
