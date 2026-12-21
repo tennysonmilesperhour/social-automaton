@@ -4,7 +4,7 @@ Judge a reel by site visits, follows and watch time, not by views alone. A reel 
 
 ## Daily signals read (10:20 AM)
 
-Read the last 3 days for every account on every platform, plus site visits from social by landing page (UTM campaign = the row id).
+Gecko Garden carries the owner's own posts too. Count only the reels in `data/posts.jsonl`; medians and breakouts use those alone. Read the last 3 days for every account on every platform, plus site visits from social by landing page (UTM campaign = the row id).
 
 - **Breakout:** any post at 3 times its account's median views. Add the link comment if it is missing, and put one follow-up on the same subject shape into tonight's build. One follow-up, not a flood.
 - **Stuck:** any upload at 0 views after 12 hours. Re-upload once.
