@@ -1,6 +1,6 @@
 # Social automaton
 
-One agent makes and posts short vertical videos for our accounts, on a schedule, with no human approval step once the trial week is over. Right now there is one account: **Geck Inspect** (geckinspect.com).
+One agent makes and posts short vertical videos for our accounts, on a schedule, with no human approval step once the trial week is over. Right now there is one brand: **Geck Inspect** (geckinspect.com), posted from the **Gecko Garden** account (@the.gecko.garden).
 
 This file is the map. The rules live in `rules/`. Read the rule files named for a job before doing that job.
 

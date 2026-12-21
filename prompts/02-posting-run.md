@@ -8,7 +8,7 @@ Reel posting run. Run plain `date`. Read `rules/posting-rules.md`. Run `python3 
 
 Post Facebook and Instagram together through Business Suite's reels composer, using `upload/<id>.mp4`:
 
-- "Post to" shows the Geck Inspect Page and its Instagram;
+- "Post to" shows the Gecko Garden Page and @the.gecko.garden;
 - close the hashtag list before Next;
 - auto captions off;
 - upload the cover file;

@@ -2,11 +2,13 @@
 
 All posting goes through the real web apps in Claude in Chrome, signed in as the business. One Chrome profile per brand group, so the wrong account can never post. Posting cannot run from a cloud container: it needs the owner's signed-in browser.
 
+**Which account.** Geck Inspect reels post from Gecko Garden: @the.gecko.garden on Instagram and the Gecko Garden Page linked to it. Not @the.reptile.garden, never a personal profile. The other platforms are listed in `businesses/geck-inspect.md`; a platform marked "OWNER to confirm" gets nothing.
+
 Before any posting run: `python3 scripts/queue_check.py --day <today>`. It lists what is due, checks each file's md5, and refuses rows that are held or built with a placeholder voice.
 
 ## Facebook and Instagram (Meta Business Suite, reels composer)
 
-1. Check that "Post to" shows the Page and its Instagram.
+1. Check that "Post to" shows the Gecko Garden Page and @the.gecko.garden.
 2. Paste the caption. Close the hashtag suggestion list before Next, or the caption does not stick.
 3. Turn auto captions off.
 4. Upload the cover under Thumbnail > Upload image.
@@ -37,7 +39,8 @@ Before any posting run: `python3 scripts/queue_check.py --day <today>`. It lists
 
 ## Comments (9 AM and 6 PM runs)
 
-- Reply only on our own posts, as the business, specifically: name the real options and prices from the notes file.
+- Reply only on reels this system posted (rows in `data/posts.jsonl`), specifically: name the real options and prices from the notes file. The owner's own posts on the account are theirs.
+- Questions about buying, reserving or pricing a Gecko Garden animal go to the human. The agent never answers them.
 - Hide spam (it can be undone). Never delete. Leave troll comments alone.
 - Hand complaints, refunds, anything legal, and partnerships to the human.
 - Never comment on other people's posts.

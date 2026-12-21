@@ -71,15 +71,23 @@ Deep pages for captions and link comments: `/MorphGuide/<morph>` (for example `/
 - Photos uploaded by users belong to them. Not used without written permission and a credit.
 - The morph guide's pictures are labelled illustrations. Never shown as a real animal.
 
-## Accounts (OWNER to confirm)
+## Accounts
+
+Owner's choice, 2026-12-21: Geck Inspect reels post from **Gecko Garden**, the account the site footer already links. Not from @the.reptile.garden, and never from a personal profile.
 
 | Platform | Account | Status |
 |---|---|---|
-| Facebook Page | ? | unknown |
-| Instagram | the site footer links @the.gecko.garden and @the.reptile.garden. Is there a Geck Inspect account? | unknown |
-| TikTok | ? | unknown |
-| YouTube | ? | unknown |
-| X | ? | unknown |
+| Instagram | @the.gecko.garden | chosen |
+| Facebook Page | the Gecko Garden Page linked to that Instagram | OWNER: confirm it exists and is linked in Business Suite |
+| TikTok | Gecko Garden, if it has one | OWNER to confirm |
+| YouTube | Gecko Garden, if it has one | OWNER to confirm |
+| X | Gecko Garden, if it has one | OWNER to confirm |
+
+Gecko Garden also keeps geckos and has its own followers and posts. So:
+
+- Reels never offer, price or show availability of Gecko Garden's own animals, and never link its listings. Its animals can appear in photos as real geckos, named by morph.
+- The owner's own posts on the account are theirs. The agent replies only on reels it posted, and measures only those.
+- Followers there already follow a gecko account, so the "who follows it" groups above hold. OWNER: say if they skew another way.
 
 ## Voice
 
