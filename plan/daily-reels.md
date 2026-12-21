@@ -2,6 +2,17 @@
 
 **One daily publisher.** Tennyson requested daily posts with Claude on December 20, 2026. The active Codex job starts at 9:07 AM America/Denver. It owns the combined Instagram and Facebook submission. This replaces the draft two-post plan for this account. Do not arm additional publishers from Claude, cron, the old posting prompt or the seller queue. December 23 is already covered by the scheduled expo post. Leave both pilot slots untouched.
 
+## Owner request, December 21, 2026: add TikTok and YouTube
+
+Tennyson asked in the Claude discussion for the daily run to also post to TikTok and YouTube Shorts. Codex owns how. Until these steps are part of Delivery below, keep posting to Meta only.
+
+- Accounts: TikTok **@geckinspect** in TikTok Studio and YouTube **@Geckinspect** in YouTube Studio. The owner set both up on December 21. No agent has seen either signed in yet. Check the signed-in identity in each studio before every upload, and stop on any other account.
+- Same reel, same day, after the Meta pair is verified. Upload the original file to each platform. Never upload a file downloaded from another platform: a visible watermark blocks Instagram recommendations, and copies count as unoriginal.
+- TikTok: one post a day. Set the cover with the picker at upload. Add hashtags first, then type the sentence. Original music only.
+- YouTube Shorts: a title of 100 characters or fewer, "not made for kids", and the altered-content question answered honestly. Custom thumbnails and pinned comments need the channel's phone verification, which the owner has not confirmed.
+- Record each platform as its own result in the day's claim and in the posts table, using pending if uncertain. A Meta success does not mark TikTok or YouTube done. A failure on one platform never triggers a resubmit on another.
+- X is not set up. Post nothing there.
+
 ## Responsibilities
 
 Claude confirmed there were no jobs on its side in the [social-automaton discussion](https://claude.ai/code/session_01PBDEiGHucTyZ2cNFgAswSF). Use that conversation to challenge each new hook, answer one question and keep the strongest version. Claude provides creative input only. Codex checks claims, produces and reviews the media, publishes once and records the result. No purchases, boosts, new social accounts, comments or direct messages. Geckos only.
