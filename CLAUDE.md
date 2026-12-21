@@ -70,7 +70,7 @@ _daily/<YYYY-MM-DD>/
 
 1. Every number comes from our own data or a named source, read that day, and is written in the reel's `facts.md`. A number that fails a sanity check stops the reel: hold it, tell the human the bad value, build a replacement in the same sitting.
 2. The product is shown only as real photos, real footage and real screens. Nothing generated ever stands in for a gecko or the app.
-3. Never name a data source, a competitor or another brand. Never put internal business data in a post.
+3. Other businesses, marketplaces and data sources may be named. Every claim about them is sourced in `facts.md`, and we never knock them. Never put internal business data in a post.
 4. An AI voice never says or implies the product worked for it. Captions end with "AI voiceover".
 5. One ask per reel. The voice and end card give a short address; the caption has the deep link; the Page's first comment has the tagged link.
 6. Read every script line as it will be heard, and every contact sheet, before a reel goes in the queue.

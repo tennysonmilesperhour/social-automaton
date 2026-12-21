@@ -24,10 +24,8 @@ OWNER: is this right, and which group matters most?
 
 ## Banned words and wordings
 
-- Any name of a marketplace or data source. "Real listings" is enough.
-- "sells for", "sold for", "is worth $...". Our numbers are asking prices.
+- "is worth $...". "Sold for" only with a recorded sale and a `Sale source:` line in `facts.md`; our index numbers are asking prices.
 - Company stats (sign-ups, geckos tracked, pairings logged), even though the home page shows them.
-- Other breeders' or businesses' names.
 - A percentage for a polygenic look.
 - Anything that reads as an offer to sell or buy an animal.
 
@@ -68,7 +66,7 @@ Deep pages for captions and link comments: `/MorphGuide/<morph>` (for example `/
 
 - Screens: record the public site with `record_site.js`, signed out.
 - Geckos: OWNER, we need a photo library in `assets/geck-inspect/photos/` of your own animals, with morph and name for each in `credits.md`. Until then reels use real screens and cards, and covers are weaker than they should be.
-- Photos uploaded by users belong to them. Not used without written permission and a credit.
+- Publicly posted photos may be used with a visible credit to the original poster and a link in `credits.md`. Photos users uploaded to Geck Inspect count as public only if the user made them public.
 - The morph guide's pictures are labelled illustrations. Never shown as a real animal.
 
 ## Accounts
