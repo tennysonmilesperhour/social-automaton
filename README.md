@@ -1,5 +1,7 @@
 # Social automaton: setup state
 
+**Shared publishing access, December 21, 2026:** [staging plan](plan/publishing-access.md). Buffer + YouTube OAuth are not connected or enabled yet. Both agents can prepare and review; only Codex's current Meta routine can publish. No new publisher, comments, retries, or catch-up posting. Follow the current daily reel workflow and the shared gate; archived instructions below do not override them.
+
 **Geck Inspect update, December 20, 2026.** Follow [the daily reel workflow](plan/daily-reels.md) first. Codex owns one 9:07 AM Mountain posting run, with Claude on creative review. Do not activate a second publisher or the older two-reel schedule below for this brand. Instrumental animated reels use the reviewed motion renderer. The placeholder audio draft is still blocked. The existing December 23 Instagram pilot occupies its day.
 
 Built 2026-12-01 from the "Short-video social media system" write-up, for one account: Geck Inspect. `CLAUDE.md` is the map for agents. This file is for the owner.
@@ -69,3 +71,4 @@ python3 .claude/skills/reel-editor/scripts/compose.py --reel _review/geck-inspec
 ## Costs
 
 About 1 cent of voice per reel at the write-up's rates. The real cost is agent usage: when it runs out, nothing posts until it is back.
+

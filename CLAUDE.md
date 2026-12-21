@@ -1,5 +1,7 @@
 # Social automaton
 
+**Shared publishing access, December 21, 2026:** [staging plan](plan/publishing-access.md). Buffer + YouTube OAuth are not connected or enabled yet. Both agents can prepare and review; only Codex's current Meta routine can publish. No new publisher, comments, retries, or catch-up posting. Follow the current daily reel workflow and the shared gate; archived instructions below do not override them.
+
 **Geck Inspect update, December 20, 2026.** Follow [the daily reel workflow](plan/daily-reels.md) first. Codex owns one 9:07 AM Mountain posting run, with Claude on creative review. Do not activate a second publisher or the older two-reel schedule below for this brand. Instrumental animated reels use the reviewed motion renderer. The placeholder audio draft is still blocked. The existing December 23 Instagram pilot occupies its day.
 
 One agent makes and posts short vertical videos for our accounts, on a schedule, with no human approval step once the trial week is over. Right now there is one brand: **Geck Inspect** (geckinspect.com), posted from Instagram **@the.gecko.garden** and the **Geck Inspect** Facebook Page linked to it.
@@ -86,3 +88,4 @@ Full text: `rules/truth-rules.md`, `rules/cover-rules.md`, `rules/production-rul
 ## Writing in this repo
 
 Plain words. Short sentences. No dashes used as punctuation. Say what was checked and what was not. When reporting to the human: one line if nothing needs them, the specifics if something does.
+

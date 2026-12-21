@@ -1,5 +1,7 @@
 # Posting rules
 
+**Geck Inspect override, December 21:** [daily reel workflow](../plan/daily-reels.md) and [shared publisher staging](../plan/publishing-access.md) supersede legacy rules below. One publisher, one slot, no comments, no retries even after zero views, no catch-up, no other brands. Native scheduled or ambiguous slots are occupied.
+
 All posting goes through the real web apps in Claude in Chrome, signed in as the business. One Chrome profile per brand group, so the wrong account can never post. Posting cannot run from a cloud container: it needs the owner's signed-in browser.
 
 **Which account.** Geck Inspect reels post from Gecko Garden: @the.gecko.garden on Instagram and the Facebook Page linked to it, which is named **Geck Inspect**. Not @the.reptile.garden, never a personal profile. The other platforms are listed in `businesses/geck-inspect.md`; a platform marked "OWNER to confirm" gets nothing.
@@ -62,3 +64,4 @@ Check each account's status page during the critique pass. A restriction on one 
 - TikTok: a business account, signed in to TikTok Studio.
 - YouTube: channel phone verification.
 - X: signed in on the compose page.
+

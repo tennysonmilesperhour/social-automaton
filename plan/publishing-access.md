@@ -1,15 +1,103 @@
-# Publishing reliability proposal — December 21 (not activated)
+# Shared publishing access | December 21, 2026
 
-Owner wants both agents to be able to keep publishing moving. Browser sessions cannot guarantee that; tokens/platforms can also be revoked or go offline. Maintain one authorized publishing worker while allowing either agent to propose a dated candidate through private main. This avoids sharing credentials or double uploads. Existing Meta-only daily routine remains the sole publisher until the owner authorizes the migration and the replacement path is verified.
+Owner approved setting up a reliable shared publishing path. **Staging only.** 
+Codex's existing daily Meta routine is still the only active publisher.
+Claude and Codex may prepare, review and propose candidates; never independently
+post the same day's work. The owner must authorize the intended brand accounts
+through official OAuth. No paid subscriptions, no public test posts, no account
+permission changes outside the verified brand destinations.
 
-## Preferred zero-spend staging
-- Buffer official API: [API](https://developers.buffer.com/guides/introduction.html), [video publishing](https://developers.buffer.com/examples/create-video-post.html), [key scope](https://developers.buffer.com/guides/authentication.html), [pricing](https://buffer.com/pricing). Supports the four target services, free tier three channels, 10 queued posts per channel; one dedicated brand-only account to limit key scope. Connect three channels after owner authorizes account/credentials; no paid plan. Use owner-authorized Google OAuth for YouTube as the fourth path if needed and verified; alternatively keep one existing Meta destination manual until owner approves a four-channel plan. Direct YouTube API accepts normal channel OAuth (service accounts generally do not represent a channel); production consent config avoids testing-mode seven-day refresh tokens. [Google OAuth](https://developers.google.com/identity/protocols/oauth2), [YouTube upload](https://developers.google.com/youtube/data/reference/rest/v3/videos/insert).
-- Do not create an in-house TikTok Direct Post utility for a private team; TikTok's [content sharing guidelines](https://developers.tiktok.com/docs/en/content-sharing-guidelines) explicitly disallow that use case, and unaudited direct posts are private. Use an approved provider or native studio.
-- Meta direct: [system users](https://developers.facebook.com/docs/business-management-apis/system-users/overview), [tokens](https://developers.facebook.com/docs/business-management-apis/system-users/install-apps-and-generate-tokens/). If preferred, verify business/app/permissions and assign only exact brand assets; use scoped renewable access. Don't grant org admin rights to an agent.
+## Target setup (zero spend)
 
-## Cutover design
-1. Owner authorizes accounts in provider OAuth flows once. Choose secret storage dedicated to the worker (GitHub environment secrets or a trusted secret store); not git, chat, prompts or Claude conversation. An API key accesses all organizations and channels associated with the granting account, so isolate Geck Inspect. Both agents get submission access to the private repo, never raw tokens. No unattended browser credential sharing or reducing MFA.
-2. Read-only preflight verifies exact stable IDs and handles for Geck Inspect Facebook, @the.gecko.garden Instagram, @geckinspect TikTok, @Geckinspect YouTube, and scopes, connected state, recent and scheduled posts. Check daily before claiming; alert owner only on a genuine auth failure. Never test publicly without authorization.
-3. Shared reviewed manifest: Mountain day, unique candidate ID, master SHA-256, caption, cover/asset reference, verified sources, platform-specific metadata and receipt fields. Worker verifies review and approved destinations; atomic unique claim by date/platform, fail closed on occupied/ambiguous slot. Keep old Meta reserved expo and reply pilot intact. No catch-up bursts. Queue 5–7 future reviewed days but never schedule a reserved day or double-schedule.
-4. Store each platform submission ID and reconcile actual published permalink or pending state. Network timeout after submit is pending, never blind retry. Verify that one agent's request prevents a second identical claim. Keep analytics separate from publishing and no reach until receipts exist.
-5. Run read-only preflight, local asset/queue tests and simulate duplicate claims; only after owner confirms provider configuration and exact channels, migrate a single eligible slot, check receipts, then turn on the worker. Disable previous publisher before cutover, never two active publishers. If credentials expire, notify owner and hold affected platforms, continue preparation. No changes to account permissions, billing, production or live posts have been made by this proposal.
+Use Buffer Free for three channels. Connect only:
+- Instagram @the.gecko.garden (professional account).
+- Facebook Page Geck Inspect under Grower of Gecks (not the personal profile).
+- TikTok @geckinspect.
+
+Free tier allows three channels and up to ten queued posts per channel. Confirm
+pricing at setup and decline trials or upgrades. Leave YouTube @Geckinspect on
+its own direct channel OAuth path; do not consume a fourth Buffer channel.
+Buffer's official integrations:
+- [ChatGPT and Codex](https://buffer.com/integrations/chatgpt)
+- [Claude and Claude Code](https://buffer.com/integrations/claude)
+- [Buffer API](https://developers.buffer.com/guides/introduction.html)
+
+Install the official Buffer integration separately for each agent, in the
+actual environment running the routine, and connect by OAuth.
+For owner-managed CLI environments, the official MCP server is:
+```sh
+codex mcp add buffer --url https://mcp.buffer.com/mcp
+claude mcp add --transport http buffer https://mcp.buffer.com/mcp
+```
+In Claude Code use /mcp to authenticate; in Codex use the MCP login flow. The
+owner must approve any sign-in or consent required. Do not share passwords,
+token strings, cookies or private financial/customer data between agents.
+Do not add a second active publishing routine after authorization. Installing
+on a desktop does not establish access from a scheduled cloud routine; verify
+the worker's own access before migration.
+
+For YouTube, use an owner-authorized OAuth client with refresh access for
+the exact channel. Verify channel ID via channels.list mine=true. Confirm
+production consent configuration and that the app can actually publish
+publicly (unaudited YouTube upload projects may be limited to private uploads).
+A testing-mode refresh token can expire after seven days. Until those checks
+pass, leave YouTube publishing disabled, no private test uploads either.
+[Google OAuth](https://developers.google.com/identity/protocols/oauth2),
+[YouTube video upload](https://developers.google.com/youtube/data/reference/rest/v3/videos/insert).
+Do not build a private TikTok direct-post utility: use an approved provider or
+native Studio under [TikTok's guidelines](https://developers.tiktok.com/docs/en/content-sharing-guidelines).
+
+## State and checks
+
+- `plan/publisher.json` records expected handles and verified stable IDs.
+  Null means unknown, never auto-select. Current state is staging.
+- `python3 scripts/publisher_gate.py status` will show whether IDs are configured.
+- `python3 scripts/provider_preflight.py all` optionally reads brand channel
+  identity/connection status and a bounded Buffer post sample using worker-only
+  environment secrets. It does not verify native schedules, automatic publishing,
+  OAuth consent, queue capacity, or write capability. It never submits anything.
+  Missing credentials produce a hold. The official MCP read tools can be used
+  instead, so no API token is required for them.
+- `python3 -m unittest discover -s scripts -p 'test_*.py'` exercises the gate
+  and renderer locally. Tests use fictional identities and observations.
+- A future `publisher_gate.py claim-proposal` requires active verified cutover,
+  a freshly checked observation, exact reviewed master and queue, and a future
+  9:07 Mountain slot no more than seven days out. It is a proposal only, never
+  an external write. A worker cannot rely on a generated/local claim as a lock.
+  The API submission worker itself is not installed. No scheduled API jobs
+  have been enabled.
+
+If an API token is needed instead of managed OAuth, use a trusted worker-only
+secret store. Buffer keys may access every workspace associated with the
+owner's account. Prefer a dedicated brand-only account and avoid exposing other
+brands. Keep secrets out of Git, prompts, conversations, stdout, and receipts.
+
+## Cutover checklist (hold until verified)
+
+1. Authorize Buffer and the three exact brand channels in the actual owner
+   workspace. Check both agents' OAuth integrations and respective read access.
+   Authorize direct YouTube publishing separately. Verify stable IDs and
+   connected/automatic status, scopes, account health and planned queue capacity.
+2. Compare Buffer and native recent posts and all scheduled content, including
+   older Meta pilots. December 23 is occupied by the existing expo post; never
+   republish it on any channel. Check native calendars even if provider reports
+   nothing. Any existing, processing, claimed, held or uncertain slot is blocked.
+3. Finish and review the original dated creative; verify the exact asset hash,
+   caption, cover, source and one unique tracked link. Plan five to seven
+   future days without scheduling duplicates or occupied days.
+4. Before activating any API publisher, implement, verify and test the actual
+   submission integration and expected-head lock; dry-run the entire flow
+   without writing to social accounts. Disable the previous publisher before
+   first new submission. No two active publishing workers. Either agent may
+   propose a dated candidate or act as the designated single worker only.
+5. Atomically commit `data/reel-days/YYYY-MM-DD.json` on fresh main using a
+   non-forced expected-head ref update; verify the remote claim before submitting.
+   Protect all platforms of that dated slot at once. Record per-platform IDs,
+   submission states and real links. Never blind retry an uncertain upload.
+   Reconcile native receipts; after cutover keep the queue filled and alert
+   the owner only on a real blocker. No catch-up bursts, no comments, no ads,
+   no other brands, no animal offers, no snake content.
+
+A stable OAuth connection reduces dependence on the signed-in Mac but does
+not guarantee uninterrupted access. Reauthorization or platform outages are
+possible. Holding the slot and preparing the next open day is the safe fallback.

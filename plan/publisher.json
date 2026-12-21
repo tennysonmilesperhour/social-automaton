@@ -1,0 +1,13 @@
+{
+  "mode": "staging",
+  "timezone": "America/Denver",
+  "active_publisher": "codex_meta_daily",
+  "channels": {
+    "instagram": {"provider": "buffer", "handle": "the.gecko.garden", "service_id": null, "channel_id": null},
+    "facebook": {"provider": "buffer", "handle": "Geck Inspect", "service_id": null, "channel_id": null},
+    "tiktok": {"provider": "buffer", "handle": "geckinspect", "service_id": null, "channel_id": null},
+    "youtube": {"provider": "youtube", "handle": "Geckinspect", "service_id": null, "channel_id": null}
+  },
+  "buffer_organization_id": null,
+  "cutover_verified_at": null
+}
