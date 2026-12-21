@@ -7,13 +7,13 @@
   "tail": 1.2,
   "cover": {
     "words": "NEVER PAIR *THESE TWO*",
-    "kicker": "Crested gecko breeders",
-    "bg": "assets/critical-frame.jpg",
+    "kicker": "Two Lilly Whites",
+    "bg": "assets/two-lilly-whites.jpg",
     "focus": [
       50,
-      30
+      50
     ],
-    "blur": 5
+    "blur": 0
   },
   "shots": [
     {

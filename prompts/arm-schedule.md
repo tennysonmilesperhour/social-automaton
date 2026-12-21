@@ -9,6 +9,17 @@ Do this only when `README.md` shows every item under "Before the schedule can ru
 - **Posting, signals and critique need the owner's signed-in Chrome.** They run in Claude Code on the owner's computer with the Claude in Chrome extension, in the brand's Chrome profile. They cannot run from a cloud container.
 - **The nightly build and the weekly review need no browser sign-in.** They can run in the same local session, or as cloud scheduled tasks once this project is in a GitHub repo and the xAI key is saved on the cloud environment.
 
+## Cloud read-only jobs (armed December 21, 2026)
+
+Two Claude scheduled tasks read numbers and post nothing. Each fire starts a fresh cloud session on main.
+
+| Job | Schedule (Mountain) | Prompt file | Task |
+|---|---|---|---|
+| Daily stats read | 10:20 AM daily | `prompts/03-daily-signals.md` | `trig_016JRLCqqcJPsNP7yk9bmjmU` |
+| Weekly review | Mondays 10:40 AM | `prompts/04-weekly-review.md` | `trig_01BkoKbJ86mVWYQg4GY3gUVb` |
+
+They need the Supermetrics and PostHog connectors added on each task's page at claude.ai/code/routines. Results arrive as push notifications. They do not expire. Never add a posting job beside them while Codex is the publisher.
+
 ## Session jobs (Claude Code on the owner's computer)
 
 In one long-lived session opened at the project root, ask Claude to create these with `CronCreate`, each with the text below the line in its prompt file:

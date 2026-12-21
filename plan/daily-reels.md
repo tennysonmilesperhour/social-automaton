@@ -25,6 +25,17 @@ Tennyson wants to alternate the xAI voices atlas and eve over 20 narrated posts,
 - Narrated reels have burned-in captions. Turn off automatic captions at upload, as for instrumental reels.
 - Record Instagram reach, 3-second views, shares and average watch time per reel (`posts.py stat --reach --views3s --shares --avgwatch`). `posts.py voices` gives the readout. The rule of thumb is in `brands/geck-inspect.json` and `rules/measuring.md`.
 
+## Owner request, December 21, 2026: videos live on the Mac, deleted 24 hours after posting
+
+Tennyson wants finished videos stored on the Mac and deleted once they have been posted for 24 hours.
+
+- The Mac holds every master and upload copy. Never put video in Git, cloud drives or Buffer's library beyond the upload itself.
+- Record results per platform as the run goes: `posts.py set <id> --status posted --link instagram=<url> --link facebook=<url>`, then `--result tiktok=posted|pending|failed|skipped` and the same for youtube. Setting posted stamps `posted_at` in Mountain time; pass `--posted-at` with a UTC offset if the stamp would be wrong.
+- After each run, `python3 scripts/prune_videos.py` (dry run), then `--apply`. It deletes a reel's video files only when the row is posted, `posted_at` is 24 hours old, and instagram, facebook, tiktok and youtube are each posted or skipped, with no claim in `data/reel-days/` saying otherwise. Anything pending, failed or unrecorded keeps every file. Add `--also <folder>` for the private Library copy if that holds the reviewed master.
+- Deleted means gone: a platform added later cannot get that reel. Record `skipped` only on purpose.
+- Covers, sheets, reports and plans stay. Shared footage in `assets/` is never touched.
+- Narrated candidates Claude builds in the cloud are lost when that session ends. Move the file to the Mac or rebuild it there before claiming.
+
 ## Responsibilities
 
 Claude confirmed there were no jobs on its side in the [social-automaton discussion](https://claude.ai/code/session_01PBDEiGHucTyZ2cNFgAswSF). Use that conversation to challenge each new hook, answer one question and keep the strongest version. Claude provides creative input only. Codex checks claims, produces and reviews the media, publishes once and records the result. No purchases, boosts, new social accounts, comments or direct messages. Geckos only.
