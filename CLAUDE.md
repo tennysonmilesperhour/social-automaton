@@ -2,11 +2,11 @@
 
 **Shared publishing access, December 21, 2026:** [staging plan](plan/publishing-access.md). Buffer + YouTube OAuth are not connected or enabled yet. Both agents can prepare and review; only Codex's current Meta routine can publish. No new publisher, comments, retries, or catch-up posting. Follow the current daily reel workflow and the shared gate; archived instructions below do not override them.
 
-**Geck Inspect update, December 20, 2026.** Follow [the daily reel workflow](plan/daily-reels.md) first. Codex owns one 9:07 AM Mountain posting run, with Claude on creative review. Do not activate a second publisher or the older two-reel schedule below for this brand. Instrumental animated reels use the reviewed motion renderer. The placeholder audio draft is still blocked. Narrated reels with the real xAI voice are cleared (owner, Dec 21) to alternate with instrumental reels: see the voice test section of the daily reel workflow. The existing December 23 Instagram pilot occupies its day.
+**Geck Inspect update, December 20, 2026.** Follow [the daily reel workflow](plan/daily-reels.md) first. Codex owns one 9:07 AM Mountain posting run, with Claude on creative review. Do not activate a second publisher or the older two-reel schedule below for this brand. Instrumental animated reels use the reviewed motion renderer. Narrated reels with the real xAI voice are cleared (owner, Dec 21) to alternate with instrumental reels: see the voice test section of the daily reel workflow. The existing December 23 Instagram pilot occupies its day.
 
 One agent makes and posts short vertical videos for our accounts, on a schedule, with no human approval step once the trial week is over. Right now there is one brand: **Geck Inspect** (geckinspect.com), posted from Instagram **@the.gecko.garden** and the **Geck Inspect** Facebook Page linked to it.
 
-This file is the map. The rules live in `rules/`. Read the rule files named for a job before doing that job. For format research, AI use, viral-content hypotheses, and reach-versus-depth choices, also read [the outlier-led content and AI playbook](research_notes/outlier-content-ai-playbook.md). Treat it as experiment guidance, not permission to change publishing gates or override the truth and production rules.
+This file is the map. The rules live in `rules/`. Read the rule files named for a job before doing that job. For format research, AI use, viral-content hypotheses, and reach-versus-depth choices, also read [the outlier-led content and AI playbook](research_notes/outlier-content-ai-playbook.md) and the [Greg Isenberg channel transcript scan](research_notes/greg-isenberg-channel-scan.md). The channel scan states its coverage and remaining archive scope; do not claim the whole channel has been exhausted. Treat both files as experiment guidance, not permission to change publishing gates or override the truth and production rules.
 
 ## Status (update this when it changes)
 
@@ -32,7 +32,7 @@ This file is the map. The rules live in `rules/`. Read the rule files named for 
 CLAUDE.md                     this map
 README.md                     setup state and what the human still has to do
 rules/                        truth, cover, production, posting, measuring. Every builder reads these.
-research_notes/               source-grounded ideas and experiments, including outlier formats and AI use
+research_notes/               source-grounded ideas, experiments, and channel transcript scans
 plan/content-plan.md          who follows each account, its lanes, slots per lane per week
 businesses/<account>.md       notes file: followers, words, free and paid, pages, limits, site problems
 brands/<account>.json         name, short address, colours, voice, pronunciations, banned words (machine-read)
