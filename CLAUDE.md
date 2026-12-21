@@ -6,7 +6,7 @@
 
 One agent makes and posts short vertical videos for our accounts, on a schedule, with no human approval step once the trial week is over. Right now there is one brand: **Geck Inspect** (geckinspect.com), posted from Instagram **@the.gecko.garden** and the **Geck Inspect** Facebook Page linked to it.
 
-This file is the map. The rules live in `rules/`. Read the rule files named for a job before doing that job.
+This file is the map. The rules live in `rules/`. Read the rule files named for a job before doing that job. For format research, AI use, viral-content hypotheses, and reach-versus-depth choices, also read [the outlier-led content and AI playbook](research_notes/outlier-content-ai-playbook.md). Treat it as experiment guidance, not permission to change publishing gates or override the truth and production rules.
 
 ## Status (update this when it changes)
 
@@ -32,6 +32,7 @@ This file is the map. The rules live in `rules/`. Read the rule files named for 
 CLAUDE.md                     this map
 README.md                     setup state and what the human still has to do
 rules/                        truth, cover, production, posting, measuring. Every builder reads these.
+research_notes/               source-grounded ideas and experiments, including outlier formats and AI use
 plan/content-plan.md          who follows each account, its lanes, slots per lane per week
 businesses/<account>.md       notes file: followers, words, free and paid, pages, limits, site problems
 brands/<account>.json         name, short address, colours, voice, pronunciations, banned words (machine-read)
