@@ -1,4 +1,4 @@
-"""One daily Geck Inspect reel. Run from the private social-automaton checkout on macOS.
+"""One daily Geck Inspect reel. Run from the private social-automaton checkout on macOS or Linux.
 Build and review are separate. Never publishes, never retries a claimed or scheduled slot.
 """
 import argparse, datetime as dt, hashlib, json, os, shutil, subprocess, sys, tempfile
@@ -53,8 +53,18 @@ def build(day,item,photo_hash):
     require(photo.is_file() and sha(photo)==photo_hash,'Supply the authorized, hash-matched owner photo')
     source=ROOT/'scripts/Motion.swift'
     binary=ROOT/'motion-render'
-    if not binary.exists() or binary.stat().st_mtime < source.stat().st_mtime:
-        run('swiftc','-swift-version','5','-O','-suppress-warnings','-module-cache-path',ROOT/'module-cache',source,'-o',binary)
+    if sys.platform == 'darwin':
+        if not binary.exists() or binary.stat().st_mtime < source.stat().st_mtime:
+            run('swiftc','-swift-version','5','-O','-suppress-warnings','-module-cache-path',ROOT/'module-cache',source,'-o',binary)
+        renderer=[str(binary)]
+    elif sys.platform.startswith('linux'):
+        try:
+            import PIL
+        except ImportError:
+            raise SystemExit('Install Pillow and fonts-dejavu-core for portable rendering')
+        renderer=[sys.executable,str(ROOT/'scripts/motion_portable.py')]
+    else:
+        raise SystemExit('Motion rendering requires macOS or Linux')
     dest.parent.mkdir(exist_ok=True)
     with tempfile.TemporaryDirectory(dir=dest.parent) as tmp:
         d=Path(tmp)/day
@@ -69,7 +79,7 @@ def build(day,item,photo_hash):
         master=d/(name+'.mp4')
         ffmpeg=shutil.which('ffmpeg') or str(ROOT/'motion/tools/node_modules/@ffmpeg-installer/darwin-arm64/ffmpeg')
         require(Path(ffmpeg).is_file(),'Install ffmpeg with libx264 and AAC as documented')
-        with subprocess.Popen([str(binary),str(work/'shots.json'),str(photo),'--raw',str(master)],stdout=subprocess.PIPE,cwd=ROOT) as frames:
+        with subprocess.Popen([*renderer,str(work/'shots.json'),str(photo),'--raw',str(master)],stdout=subprocess.PIPE,cwd=ROOT) as frames:
             try:
                 subprocess.run([ffmpeg,'-hide_banner','-loglevel','error','-nostdin','-f','rawvideo','-pixel_format','bgra',
                     '-video_size','1080x1920','-framerate','30','-i','pipe:0','-i',str(work/'score.wav'),

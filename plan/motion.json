@@ -161,6 +161,53 @@
         ]
       ],
       "facts": "At geck-inspect 3e978dc, src/hooks/useGeckoFilters.js uses lowercase name.includes(term) and src/pages/MyGeckos.jsx has Search geckos. Example assumes a saved September record within the loaded collection and matching active filters. No animal identity claim."
+    },
+    {
+      "day": "2026-12-25",
+      "id": "gi-next-weigh-in",
+      "photo": 5,
+      "focus": [
+        0.5,
+        0.45
+      ],
+      "key": 5,
+      "route": "MyGeckos",
+      "caption": "One weight is a snapshot. The next time you weigh your gecko, open its record in My Geckos, enter the weight in grams, check the date and save. Keep the measurements together so you can look back at the history.\n\nhttps://geckinspect.com/MyGeckos?utm_source=instagram&utm_medium=organic_social&utm_campaign=gi-next-weigh-in\n\nIllustrative photo. #CrestedGecko #GeckInspect",
+      "scenes": [
+        [
+          "WEIGHT HISTORY",
+          "One weight.",
+          "Then what?",
+          "NEXT WEIGH-IN",
+          "Return to the same",
+          "gecko record."
+        ],
+        [
+          "MY GECKOS",
+          "Open the",
+          "record.",
+          "WEIGHTS",
+          "Enter the measured",
+          "weight in grams."
+        ],
+        [
+          "WEIGHED ON",
+          "Check the",
+          "date.",
+          "SAVE",
+          "Keep this observation",
+          "with the right gecko."
+        ],
+        [
+          "WEIGHT HISTORY",
+          "Look back",
+          "at the log.",
+          "GECK INSPECT",
+          "See earlier entries",
+          "in the same record."
+        ]
+      ],
+      "facts": "Geck Inspect RecordWeights.jsx on main 3e978dc: an editable gecko record has Weights, Weight (g), Weighed on and Save; lists prior weigh-ins. No cadence, health or growth claim. Owner photo is illustrative, not a measurement of this animal."
     }
   ]
 }

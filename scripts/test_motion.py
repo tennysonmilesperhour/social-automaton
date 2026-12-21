@@ -30,6 +30,20 @@ class MotionTest(unittest.TestCase):
         self.assertNotEqual(h1,h2)
         self.assertNotEqual(a['id'],b['id'])
 
+    def test_portable_renderer(self):
+        import sys
+        if not sys.platform.startswith('linux'):
+            self.skipTest('Linux fallback')
+        from PIL import Image
+        from motion_portable import paint
+        item, _ = motion.config('2026-12-24')
+        photo = Image.new('RGB', (420, 600), '#56789a')
+        for i in (0, 45, 89, 90, 135, 180, 225, 270, 315, 359):
+            im = paint(item, photo, i)
+            self.assertEqual(im.size, (1080, 1920))
+            self.assertEqual(im.mode, 'RGB')
+            self.assertGreater(len(im.getcolors(1080*1920)), 10)
+
     def test_tamper_detection(self):
         with tempfile.TemporaryDirectory() as tmp:
             d=Path(tmp)
