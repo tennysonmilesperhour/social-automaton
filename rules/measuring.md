@@ -33,6 +33,15 @@ Watch our own posts as a viewer sees them on each platform: the grid tile, the f
 - Do not rebuild queued reels unless something in them is wrong.
 - Check each account's status page.
 
+## Voice test (atlas vs eve)
+
+The owner wants to know if one narrator holds viewers better. The test lives in `brands/geck-inspect.json` under `voice_test`: 20 narrated reels, 10 each, picked by `python3 scripts/posts.py voice-next`. Instrumental reels are not in it.
+
+- Only the voice changes. Same speed, script style, music level and captions. Keep a pair in the same lane where the plan allows.
+- Judge each pair on Instagram share of the reel watched (average watch time over length), then skip rate and sends per reach. Not raw views: each voice changes the reel's length, and one breakout can swamp everything.
+- `python3 scripts/posts.py voices` prints the pairs and the bar. A voice that clears it is a candidate, not a winner: say whether the gap shows in the first 3 seconds (skip rate), whether the wins are spread across lanes, and what else could explain it. The owner decides.
+- When the owner decides, set `voice` to the pick and remove `voice_test`.
+
 ## What the numbers are for
 
 They tune the plan one slot at a time. They do not choose subjects. Almost every breakout in the system we copied came from trying something different, not from the regular lanes, which is why 1 slot in 5 is kept for new formats.

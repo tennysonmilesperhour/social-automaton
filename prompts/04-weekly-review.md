@@ -4,7 +4,7 @@ Paste everything below the line as the job's prompt.
 
 ---
 
-Weekly review. Run plain `date`. Read `rules/measuring.md` and `plan/content-plan.md`. Run `python3 scripts/posts.py summary --days 14` for the table grouped by lane and by ask: posts, median views, follows, site visits. Add 3-second views from the platform pages where they are shown.
+Weekly review. Run plain `date`. Read `rules/measuring.md` and `plan/content-plan.md`. Run `python3 scripts/posts.py summary --days 14` for the table grouped by lane and by ask: posts, median views, follows, site visits. Add 3-second views from the platform pages where they are shown. While a voice test is open, run `python3 scripts/posts.py voices <account>` and report pairs done. Call no winner before all pairs are in.
 
 Treat every pattern as a guess. For each one, say how many posts it rests on and what else could explain it (post age, one breakout, a holiday week, a re-upload).
 

@@ -4,7 +4,19 @@
   "address": "geckinspect.com",
   "logo": "geck-inspect-logo.png",
   "voice": "eve",
-  "voice_note": "Not chosen yet. The owner picks the voice by ear once the xAI key is in.",
+  "voice_note": "Default voice outside the test. The owner liked atlas and eve best of 8 samples (2026-12-21); voice_test picks between them.",
+  "voice_test": {
+    "voices": [
+      "atlas",
+      "eve"
+    ],
+    "posts": 20,
+    "started": "2026-12-21",
+    "order": "posts.py voice-next picks: atlas, eve, eve, atlas, atlas, eve ... Held or dropped reels do not take a turn.",
+    "same_in_both": "speed, script style, music level, captions and caption ending. Only the voice differs. Keep each pair in the same lane where the plan allows.",
+    "judged_on": "Instagram share of the reel watched (average watch time / length), then skip rate and sends per reach, as last read (about day 3).",
+    "bar": "Idea to try, not a rule. Call a voice noticeably better if it wins at least 8 of 10 pairs on share watched and is not behind on median skip rate. Then check the wins are spread out, not one breakout or one lane. Anything closer is a tie: the owner picks by ear."
+  },
   "colors": {
     "bg": "#090c11",
     "bg2": "#121a26",

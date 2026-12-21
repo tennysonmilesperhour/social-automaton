@@ -23,7 +23,7 @@ Pick tomorrow's subjects from the content plan. Start from the follower. Skip an
 - a reel that names a place to find or buy something needs a source from people who do that there now;
 - the folder layout from `CLAUDE.md`, word for word.
 
-Spawn 1 build agent per business group, in parallel (one today: Geck Inspect). Give each: the brief, the two skills (`video-script`, then `reel-editor`), the quality rules, the brand's voice, "every claim about a named business or source is in facts.md", real numbers read tonight from the pages listed in the notes file, contact sheets and a facts file for every reel. Builders do not install, commit or post, and never read secrets. A reel whose number does not hold up is replaced in the same sitting.
+Spawn 1 build agent per business group, in parallel (one today: Geck Inspect). Give each: the brief, the two skills (`video-script`, then `reel-editor`), the quality rules, the brand's voice (while `brands/<account>.json` has a `voice_test` with turns left, the voice is whatever `python3 scripts/posts.py voice-next <account>` prints, never a pick by taste), "every claim about a named business or source is in facts.md", real numbers read tonight from the pages listed in the notes file, contact sheets and a facts file for every reel. Builders do not install, commit or post, and never read secrets. A reel whose number does not hold up is replaced in the same sitting.
 
 When the builders finish, read every script, every visual table, every cover (full size and `build/cover-135.png`) and every contact sheet yourself, line against frame, and check each fact against its saved source in `facts.md`. Send back any reel where a picture does not match its line, a cover breaks the rules, or a claim outruns its source. Check every `<id>.report.json`: `ok_to_post` must be true. A reel with a placeholder voice is never queued.
 
@@ -44,6 +44,6 @@ Then write `queue.md`, one block per reel:
 - status: built
 ```
 
-Mark the one TikTok row for the day by listing `tiktok` only on that row. Copy each reel's `build/plan.md` to `_daily/<tomorrow>/plans/<id>.md`. Record each row in the posts table: `python3 scripts/posts.py add --report _daily/<tomorrow>/<id>.report.json --time <HH:MM> --date <tomorrow>`. Append each reel to the subject log in `plan/content-plan.md`. Write site problems the builders found into `businesses/geck-inspect.md`.
+Mark the one TikTok row for the day by listing `tiktok` only on that row. Copy each reel's `build/plan.md` to `_daily/<tomorrow>/plans/<id>.md`. Record each row in the posts table: `python3 scripts/posts.py add --report _daily/<tomorrow>/<id>.report.json --time <HH:MM> --date <tomorrow>`. Add each narrated reel as soon as it is built, so the next `voice-next` sees it. Append each reel to the subject log in `plan/content-plan.md`. Write site problems the builders found into `businesses/geck-inspect.md`.
 
 Send the human one line: "tomorrow is built, N reels". If a reel was held, add its id and the bad value.

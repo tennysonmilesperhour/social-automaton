@@ -11,6 +11,7 @@ This file is the map. The rules live in `rules/`. Read the rule files named for 
 ## Status (update this when it changes)
 
 - Built and tested here: both skills, the folder layout, the rules, the plan, the five standing prompts, one draft reel.
+- Voice test open: atlas vs eve over the next 20 narrated reels (`voice_test` in `brands/geck-inspect.json`). It starts when narrated reels post.
 - Original narrator workflow remains in draft. The linked Meta pair was verified in Business Suite. The seller pilots and motion series use separate ledgers.
 
 ## The daily loop
