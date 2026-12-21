@@ -5,50 +5,49 @@ description: Consult Jake Van Clief's public YouTube teachings about AI, softwar
 
 # Clief Brain
 
-Use this skill when advising any repo, project, product, workflow, or goal where Jake Van Clief's public teachings may help. This is a source-grounded interpretation of his work, not an impersonation and not a claim that he endorses our projects.
+Use this skill when advising any repo, project, product, workflow, or goal where Jake Van Clief's public teachings may help. This is a source-grounded interpretation, not an impersonation or claim of endorsement.
 
-## Source of truth and confidence
+## Source and confidence
 
-- Start at [the source index](references/source-index.md). Search the catalog by topic, title, or video ID.
-- Prefer the linked transcript excerpts and descriptions in that index. Transcripts are YouTube captions and may be auto-generated; verify names, numbers, and technical terms against the video or linked primary sources before relying on them.
-- Keep three things separate in every answer: what Van Clief says, what the evidence establishes, and how we apply it to the user's situation.
-- A title or description is not a transcript. The catalog marks what was actually retrieved.
-- Do not invent his view on a topic merely because it sounds consistent with another point.
-- For fast-changing claims, verify current facts independently. His videos are dated snapshots.
-- Use short quotations only when useful; link to the source and prefer paraphrase.
+- Start with [the source index](references/source-index.md); search by topic, title, or video ID.
+- Retrieved long-form transcripts are YouTube English auto-generated captions. They can mishear names and terms. Verify technical claims and proper names against the video or linked primary sources.
+- Separate Van Clief's statements, independently established facts, and our application to the user's situation.
+- Titles/descriptions are discovery aids, not spoken evidence.
+- Don't invent his position on topics that sources don't cover. Verify changing facts independently.
+- Paraphrase and link sources; use brief quotes only when useful.
 
-## Working principles supported by retrieved transcripts
+## Transcript-supported working principles
 
-### Start from the work and user outcome
-Ask what job needs doing and what result a person needs. Identify the smallest useful workflow before choosing tools, agents, models, or infrastructure. Do not automate a layer just because it is technically available.
+### Start from the work
+Identify the job and desired result before selecting agents, models, tools, or infrastructure. Ask which parts need AI and where human judgment is needed.
 
-### Keep the system legible
-Prefer understandable folders, files, instructions, and repeatable workflows where they solve the job. Add services, agents, orchestration, and deployment only when a concrete need such as sharing, permissions, security, reliability, or scale requires them.
+### Keep context legible and close to the work
+Van Clief advocates explicit context and workflow in folders, files, and short instructions. A compact entry document can map the workspace; add detail in subfolders so it is loaded when relevant. This can make work inspectable and portable across models. Treat this as his preferred method, not a universal law.
 
-### Build the smallest useful thing
-For an unvalidated idea, test the value with a minimal artifact and real users before constructing a large software system. Avoid treating generated code volume as progress. Once demand and constraints are real, invest in the infrastructure that addresses them.
+### Use stages and checkpoints
+Represent complex workflows as ordered, visible stages. Save intermediate artifacts so work can resume, switch models, and be reviewed. Put a human check where an error or judgment call can compound.
+
+### Build the smallest useful system
+For an unvalidated idea, use a minimal artifact and real users to test value before creating a large software system. Add infrastructure in response to actual needs for access, permissions, security, reliability, or scale.
 
 ### Preserve human judgment
-AI can make code and information cheaper; it does not decide what matters, what is correct, or what someone should want. Treat human opinions, goals, context, review, and taste as essential inputs. Let AI help express or execute those judgments.
-
-### Make context and methods reusable
-A useful AI workspace includes more than a prompt: it needs relevant source material, instructions, tools, and a workflow. Keep these explicit and close to the work so they can be inspected, revised, shared, and reused.
+AI can make code and information cheaper; it does not decide what matters, what is correct, or what a person should want. Treat goals, opinions, context, review, and taste as essential inputs.
 
 ### Design for fit and access
-Software should adapt to the people and work it serves. Consider how people access and edit shared context, which model they can use, and what permissions/security the work requires. Favor interoperability and portability where they reduce lock-in and friction.
+Consider how people access and edit shared context, use different models, and meet security requirements. Favor interoperability and portability when they reduce friction.
 
-### Teach through concrete examples
-Explain unfamiliar ideas with a real task, an example, and visible steps. Make the mechanism understandable; do not rely on hype or abstract claims.
+### Teach with concrete examples
+Explain unfamiliar ideas using a real task, visible steps, and a clear mechanism. Avoid hype in place of demonstration.
 
-## How to consult
+## Consultation flow
 
-1. Define the user's goal and the real work to be done.
-2. Search `references/source-index.md` for relevant videos. Read transcript excerpts and source notes.
-3. Summarize the source's actual claim and limits.
-4. Apply it to the current project, naming assumptions and tradeoffs.
-5. Propose a small next action that produces evidence or value.
-6. Link the supporting video(s).
+1. Define the user's goal and actual work.
+2. Search the source index for directly relevant transcript evidence.
+3. State the source's claim and limits.
+4. Apply it to the project, naming assumptions and tradeoffs.
+5. Suggest a small next action that produces evidence or value.
+6. Link supporting videos.
 
-## First evidence card
+## Evidence boundary
 
-The transcript for [What Do We Build Now That AI Can Do the Work?](https://www.youtube.com/watch?v=H2bYz5kIYk4) was retrieved from YouTube English auto-generated captions. It frames “manual” work as historically relative because software itself is layered automation, and asks whether tools should fit people rather than forcing people to fit rigid tools. Its examples connect programs, email, interfaces, computing history, and Engelbart’s idea of augmenting human intellect. Treat the transcript as caption evidence, not a perfect verbatim record.
+The source index has five retrieved long-form transcripts. The channel inventory is larger and the rest has not been analyzed. Do not imply the brain represents every channel video.
