@@ -16,6 +16,6 @@ Look for:
 - any follow or link click.
 - any account restriction or warning.
 
-Record the numbers: `python3 scripts/posts.py stat <id> --platform <p> --views N --follows N --clicks N` for each post read. Append one dated block to `stats/stats.md`: a table of the posts read and one line per signal.
+Record the numbers: `python3 scripts/posts.py stat <id> --platform <p> --views N --follows N --clicks N` for each post read. For narrated reels while a voice test is open, also record Instagram `--reach N --views3s N --shares N --avgwatch S` (average watch time in seconds). Append one dated block to `stats/stats.md`: a table of the posts read and one line per signal.
 
 Tell the human only if there is a signal. Otherwise send "no signals today".

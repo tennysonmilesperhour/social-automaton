@@ -7,6 +7,8 @@
   python3 scripts/posts.py list [--days 3]
   python3 scripts/posts.py summary [--days 14]      grouped by lane and by ask
   python3 scripts/posts.py export posts.csv
+  python3 scripts/posts.py voice-next [geck-inspect]  which voice the next narrated reel uses while a voice test is open
+  python3 scripts/posts.py voices [geck-inspect]      the voice test readout, pair by pair
 """
 import argparse
 import csv
@@ -42,6 +44,43 @@ def views(r):
     return sum(s.get("views", 0) for s in r.get("stats", {}).values())
 
 
+INT_STATS = ("views", "views3s", "reach", "likes", "comments", "shares", "follows", "clicks", "visits")
+SKIP_STATUS = {"held", "dropped", "failed", "skipped"}
+
+
+def voice_test(account):
+    f = ROOT / "brands" / f"{account}.json"
+    if not f.is_file():
+        sys.exit(f"no brand file {f}")
+    return json.loads(f.read_text(encoding="utf-8")).get("voice_test")
+
+
+def test_rows(rows, vt):
+    """Narrated reels in the test, oldest first. Held or dropped reels do not take a turn."""
+    sel = [r for r in rows if r.get("voice") in vt["voices"] and r.get("date", "") >= vt["started"]
+           and r.get("status") not in SKIP_STATUS]
+    return sorted(sel, key=lambda r: (r.get("date", ""), r.get("time", "")))
+
+
+def turn(i, voices):
+    """Pairs flip who goes first: A B, B A, A B ... so account growth does not favour one voice."""
+    first = voices[(i // 2) % 2]
+    return first if i % 2 == 0 else voices[1 - voices.index(first)]
+
+
+def ratio(a, b):
+    return a / b if a is not None and b else None
+
+
+def pct(x):
+    return "-" if x is None else f"{100 * x:5.1f}%"
+
+
+def med(xs):
+    xs = [x for x in xs if x is not None]
+    return statistics.median(xs) if xs else None
+
+
 def main():
     ap = argparse.ArgumentParser()
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -49,11 +88,14 @@ def main():
     p.add_argument("--subject", default=""); p.add_argument("--hook", default="")
     p = sub.add_parser("set"); p.add_argument("id"); p.add_argument("--status"); p.add_argument("--link", action="append", default=[]); p.add_argument("--note")
     p = sub.add_parser("stat"); p.add_argument("id"); p.add_argument("--platform", required=True)
-    for k in ("views", "views3s", "likes", "comments", "shares", "follows", "clicks", "visits"):
+    for k in INT_STATS:
         p.add_argument("--" + k, type=int)
+    p.add_argument("--avgwatch", type=float, help="average watch time in seconds")
     p = sub.add_parser("list"); p.add_argument("--days", type=int, default=0)
     p = sub.add_parser("summary"); p.add_argument("--days", type=int, default=14)
     p = sub.add_parser("export"); p.add_argument("path")
+    p = sub.add_parser("voice-next"); p.add_argument("account", nargs="?", default="geck-inspect")
+    p = sub.add_parser("voices"); p.add_argument("account", nargs="?", default="geck-inspect"); p.add_argument("--platform", default="instagram")
     a = ap.parse_args()
     rows = load()
     by_id = {r["id"]: r for r in rows}
@@ -83,7 +125,7 @@ def main():
                 row["note"] = a.note
         else:
             s = row.setdefault("stats", {}).setdefault(a.platform, {})
-            for k in ("views", "views3s", "likes", "comments", "shares", "follows", "clicks", "visits"):
+            for k in INT_STATS + ("avgwatch",):
                 if getattr(a, k) is not None:
                     s[k] = getattr(a, k)
             s["read"] = dt.date.today().isoformat()
@@ -113,6 +155,43 @@ def main():
                 w.writerow([r.get(k, "") for k in ("id", "date", "time", "account", "lane", "ask", "subject", "hook", "voice", "seconds", "status")]
                            + [views(r), json.dumps(r.get("links", {}))])
         print(f"wrote {a.path}")
+    elif a.cmd == "voice-next":
+        vt = voice_test(a.account)
+        if not vt:
+            sys.exit(f"no voice test open for {a.account}; use the brand's voice")
+        n = len(test_rows(rows, vt))
+        if n >= vt["posts"]:
+            sys.exit(f"voice test done ({n} of {vt['posts']} posted or queued). Run: python3 scripts/posts.py voices {a.account}")
+        print(turn(n, vt["voices"]))
+    elif a.cmd == "voices":
+        vt = voice_test(a.account)
+        if not vt:
+            sys.exit(f"no voice test for {a.account}")
+        sel = [r for r in test_rows(rows, vt) if r.get("status") == "posted"]
+        print(f"Voice test {' vs '.join(vt['voices'])}, {a.platform}: {len(sel)} of {vt['posts']} posted. Numbers as last read.")
+        print(f"{'pair':<5}{'date':<12}{'voice':<8}{'lane':<18}{'watched':>8}{'skip':>8}{'sends/reach':>12}{'follows':>8}")
+        wins = {v: 0 for v in vt["voices"]}
+        per = {v: [] for v in vt["voices"]}
+        for i in range(0, len(sel) - len(sel) % 2, 2):
+            pair = sel[i:i + 2]
+            scores = []
+            for r in pair:
+                st = r.get("stats", {}).get(a.platform, {})
+                watched = ratio(st.get("avgwatch"), r.get("seconds"))
+                skip = None if not st.get("views") or st.get("views3s") is None else 1 - st["views3s"] / st["views"]
+                sends = ratio(st.get("shares"), st.get("reach"))
+                per[r["voice"]].append((watched, skip, sends))
+                scores.append(watched)
+                print(f"{i // 2 + 1:<5}{r.get('date', ''):<12}{r['voice']:<8}{(r.get('lane') or '')[:17]:<18}{pct(watched):>8}{pct(skip):>8}"
+                      f"{pct(sends):>12}{st.get('follows', 0):>8}")
+            if None not in scores and scores[0] != scores[1]:
+                wins[pair[scores.index(max(scores))]["voice"]] += 1
+        print("\nPair wins on share of the reel watched: " + ", ".join(f"{v} {n}" for v, n in wins.items()))
+        for v, xs in per.items():
+            print(f"{v:<8} median watched {pct(med([x[0] for x in xs]))}, skip {pct(med([x[1] for x in xs]))}, "
+                  f"sends/reach {pct(med([x[2] for x in xs]))}")
+        print(f"\nBar to switch: {vt['bar']}")
+        print("Every pattern here is a guess. Say how many pairs it rests on and what else could explain it.")
 
 
 if __name__ == "__main__":

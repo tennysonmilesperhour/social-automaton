@@ -13,6 +13,15 @@ Tennyson asked in the Claude discussion for the daily run to also post to TikTok
 - Record each platform as its own result in the day's claim and in the posts table, using pending if uncertain. A Meta success does not mark TikTok or YouTube done. A failure on one platform never triggers a resubmit on another.
 - X is not set up. Post nothing there.
 
+## Owner request, December 21, 2026: atlas vs eve voice test
+
+Tennyson wants to alternate the xAI voices atlas and eve over 20 narrated posts, then keep the one that holds viewers noticeably better if the voice explains it. The current daily format is instrumental, so this starts only when narrated reels are cleared to post in the daily run. Codex decides how and when.
+
+- Each narrated reel uses the voice `python3 scripts/posts.py voice-next geck-inspect` prints. Add the row with `posts.py add` as soon as it is built so the next pick sees it.
+- Only the voice differs between the two. Same speed, script style, music level, captions, and "AI voiceover" at the end of the caption. No placeholder voice ever posts.
+- Building narrated reels on the Mac needs `XAI_API_KEY` in its own `.env`. Cloud sessions already have it through the network proxy.
+- Record Instagram reach, 3-second views, shares and average watch time per reel (`posts.py stat --reach --views3s --shares --avgwatch`). `posts.py voices` gives the readout. The rule of thumb is in `brands/geck-inspect.json` and `rules/measuring.md`.
+
 ## Responsibilities
 
 Claude confirmed there were no jobs on its side in the [social-automaton discussion](https://claude.ai/code/session_01PBDEiGHucTyZ2cNFgAswSF). Use that conversation to challenge each new hook, answer one question and keep the strongest version. Claude provides creative input only. Codex checks claims, produces and reviews the media, publishes once and records the result. No purchases, boosts, new social accounts, comments or direct messages. Geckos only.
