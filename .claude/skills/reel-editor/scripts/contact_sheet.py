@@ -29,6 +29,8 @@ def grab(video, t, size=(TW, TH)):
     p = subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-ss", f"{max(t, 0):.3f}", "-i", str(video), "-frames:v", "1",
                         "-vf", f"scale={size[0]}:{size[1]}", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True)
     if len(p.stdout) != size[0] * size[1] * 3:
+        if t > 0.1:  # a seek past the final frame returns nothing: step back rather than show a false blank
+            return grab(video, t - 0.1, size)
         return Image.new("RGB", size, "#400")
     return Image.frombytes("RGB", size, p.stdout)
 
