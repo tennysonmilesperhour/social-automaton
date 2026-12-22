@@ -4,6 +4,13 @@
 
 **Geck Inspect update, December 20, 2026.** Follow [the daily reel workflow](plan/daily-reels.md) first. Codex owns one 9:07 AM Mountain posting run, with Claude on creative review. Do not activate a second publisher or the older two-reel schedule below for this brand. Instrumental animated reels use the reviewed motion renderer. Narrated reels with the real xAI voice are cleared (owner, Dec 21) to alternate with instrumental reels: see the voice test section of the daily reel workflow. The existing December 23 Instagram pilot occupies its day.
 
+**Shared video folder, December 22, 2026.** Finished reels move between agents and machines through one private Google Drive folder: **My Drive / Geck Inspect reels**. This holds for every Claude session (Claude Code, cloud tasks, chats) and every ChatGPT or Codex session.
+- Find it by name in My Drive. If you find none or more than one, stop and tell the owner. Never create another.
+- It holds only reviewed `<id>.mp4` and `<id>-cover.png`, byte for byte. The md5 and byte count go in the reel's read-me or queue entry. Never share the folder or make a link to it.
+- Before posting, check the md5 of the file in hand against that record. A mismatch is a different file: hold it.
+- The Mac reaches it through Google Drive for desktop, set to mirror. Delete only through `scripts/prune_videos.py --also <synced folder>`, 24 hours after every platform is done.
+- A session without Drive access says so and leaves the file where it is. It never emails, re-hosts or uploads the video anywhere else to get it across.
+
 One agent makes and posts short vertical videos for our accounts, on a schedule, with no human approval step once the trial week is over. Right now there is one brand: **Geck Inspect** (geckinspect.com), posted from Instagram **@the.gecko.garden** and the **Geck Inspect** Facebook Page linked to it.
 
 This file is the map. The rules live in `rules/`. Read the rule files named for a job before doing that job. For format research, AI use, viral-content hypotheses, and reach-versus-depth choices, also read [the outlier-led content and AI playbook](research_notes/outlier-content-ai-playbook.md) and the [Greg Isenberg full-channel screening](research_notes/greg-isenberg-full-channel-screen.md). The channel upload listing has been fully screened; transcript coverage is still incomplete because the caption provider ran out of credits. Treat both files as experiment guidance, not permission to change publishing gates or override the truth and production rules.

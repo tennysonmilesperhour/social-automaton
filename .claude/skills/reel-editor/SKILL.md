@@ -99,6 +99,15 @@ You cannot hear the audio. `report.json` gives measured loudness and words per s
 - `unvoiced_numbers`: on-screen numbers the voice does not say, each one true and in facts.md.
 - A photo needs `credit`, or `"own_photo": true` on the shot if the business owns it.
 
+## Hand off
+
+Once the reel is reviewed and `ok_to_post` is true, put `<id>.mp4` and `<id>-cover.png` in the shared Drive folder (`CLAUDE.md`, "Shared video folder") with the Google Drive connector:
+
+- `search_files` for `title = 'Geck Inspect reels' and mimeType = 'application/vnd.google-apps.folder' and parentId = 'root'`. Exactly one hit, or stop.
+- `create_file` with that `parentId`, the file name as `title`, `contentMimeType` `video/mp4` or `image/png`, `disableConversionToGoogleType` true, and `base64Content` set to the file reference `sha256:<sha256sum>:<absolute path>`. Never type base64 out.
+- Drive's `fileSize` must equal the local byte count. Write the md5 and byte count in the read-me.
+- Never upload a reel with a placeholder voice. No Drive connector in this session: say so and stop there.
+
 ## Rules the scripts enforce
 
 - Cover: 2 to 5 big words, inside y 285 to 1635, type that reads at 135 px wide. Frame 0 of the video is the cover.
