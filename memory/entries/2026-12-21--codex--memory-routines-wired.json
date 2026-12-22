@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-21--codex--memory-routines-wired",
+  "date": "2026-12-21",
+  "author": "codex",
+  "kind": "observation",
+  "status": "verified",
+  "topic": "Shared memory integration verified",
+  "scope": "Three existing Geck Inspect ChatGPT routines and repository-resident Claude task instructions",
+  "window": "Dec 21 evening Mountain",
+  "finding": "Verified the daily reel, weekly creative review and seller-post verification prompts each gained the ledger read/write protocol, with their existing schedules and enabled states preserved. CLAUDE.md, AGENTS.md and the Claude daily signals, weekly review and critique prompts point to the same ledger. Ten seed entries passed validation and six unit tests passed. First memory commit verified on main.",
+  "limits": "No scheduled run has yet completed under the new prompts. Claude discussion acknowledgment and actual future write access from each scheduled worker remain unverified. Chat transcripts are not mirrored, and unrelated project chats are out of scope.",
+  "next": "During the next routine runs verify real new entry commits on main; report blocked Git access or missing peer response. Use the next weekly review to close or revise open hypotheses from verified evidence.",
+  "sources": [
+    "memory/README.md",
+    "CLAUDE.md",
+    "AGENTS.md",
+    "prompts/03-daily-signals.md",
+    "prompts/04-weekly-review.md",
+    "prompts/05-critique-pass.md",
+    "scripts/memory.py",
+    "scripts/test_memory.py",
+    "https://github.com/tennysonmilesperhour/social-automaton/commit/fbdb1c3b80b94a4e398714c3771f2ed61eb9d9dd"
+  ]
+}

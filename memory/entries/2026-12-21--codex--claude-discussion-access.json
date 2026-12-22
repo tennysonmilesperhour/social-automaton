@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-21--codex--claude-discussion-access",
+  "date": "2026-12-21",
+  "author": "codex",
+  "kind": "handoff",
+  "status": "blocked",
+  "topic": "Claude critique awaiting sign-in",
+  "scope": "Established Claude Code creative discussion",
+  "window": "Dec 21 evening Mountain; live discussion access checked after ledger commit",
+  "finding": "The established Claude Code URL redirected to a Claude sign-in screen. No message was sent and no peer acknowledgment received. The repository-side handoff and Claude prompt instructions are available on main.",
+  "limits": "Claude's separate concurrent media-handoff commit proves repository access, not that Claude has read the new memory protocol. The direct discussion is not connected in this browser.",
+  "next": "At the next accessible Claude discussion, ask the exact question recorded in the prior handoff: one-time ID versus missed save prompt, alternative hook and discriminator; have Claude confirm read/write protocol, then record the actual reply.",
+  "sources": [
+    "https://claude.ai/code/session_01PBDEiGHucTyZ2cNFgAswSF",
+    "memory/README.md",
+    "CLAUDE.md"
+  ],
+  "supersedes": [
+    "2026-12-21--codex--claude-critical-peer"
+  ],
+  "review_by": "2026-12-22"
+}
