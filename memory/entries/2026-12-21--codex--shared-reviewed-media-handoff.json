@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-21--codex--shared-reviewed-media-handoff",
+  "date": "2026-12-21",
+  "author": "codex",
+  "kind": "decision",
+  "status": "verified",
+  "topic": "Shared reviewed media folder",
+  "scope": "Cross-agent asset delivery",
+  "window": "Latest main observed Dec 21 Mountain; upstream change labeled Dec 22",
+  "finding": "Claude concurrently merged a shared private Drive folder convention, My Drive / Geck Inspect reels, with an md5 and byte count in the narrated candidate read-me. Keep this separate from the learning ledger; each agent checks the exact reviewed file before claiming.",
+  "limits": "Repository documents the uploaded candidate but this task did not independently inspect the folder, hear the audio or verify media on the Mac. Never expose a private folder URL.",
+  "next": "Check the named folder and exact file hash on the Mac before claiming. Preserve the folder rules and existing deletion gate; do not create a second folder.",
+  "sources": [
+    "CLAUDE.md",
+    "AGENTS.md",
+    "plan/daily-reels.md",
+    "_review/geck-inspect/narrated/READ-ME-FIRST.md"
+  ]
+}

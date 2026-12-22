@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-21--codex--expo-reserved-and-test-only",
+  "date": "2026-12-21",
+  "author": "codex",
+  "kind": "observation",
+  "status": "verified",
+  "topic": "expo reserved and test only",
+  "scope": "Instagram expo_card pilot",
+  "window": "Dec 21 evening Mountain, before scheduled publication",
+  "finding": "Native scheduling confirmed Dec 23 at 18:00 Mountain; matching caption, no live permalink. One tagged page view/opening attributable to admin/internal test; zero output requests or membership events.",
+  "limits": "Prepublication data is QA, not campaign performance; no reach, saves or independent audience denominator yet.",
+  "next": "Read-only verify exact native permalink and caption after scheduled time; record receipt only if verified. Never post or retry.",
+  "sources": [
+    "plan/seller-demos.json",
+    "plan/daily-reels.md"
+  ],
+  "metrics": [
+    {
+      "label": "internal distinct opening sessions",
+      "count": 1,
+      "denominator": null
+    },
+    {
+      "label": "independent opening sessions (not yet live)",
+      "count": null,
+      "denominator": null
+    },
+    {
+      "label": "native reach (not yet live)",
+      "count": null,
+      "denominator": null
+    },
+    {
+      "label": "outputs from observed test session",
+      "count": 0,
+      "denominator": 1
+    }
+  ]
+}

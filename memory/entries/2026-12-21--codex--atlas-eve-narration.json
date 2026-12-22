@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-21--codex--atlas-eve-narration",
+  "date": "2026-12-21",
+  "author": "codex",
+  "kind": "experiment",
+  "status": "open",
+  "topic": "atlas eve narration",
+  "scope": "Narrated reel voice comparison, gecko only",
+  "window": "Owner request Dec 21; first open day after Dec 25",
+  "finding": "Alternate atlas and eve over 20 narrated reels, alternating narrated and instrumental on open days. First narrated candidate gi-lethal-pairing (atlas). Keep pace, script style, music level and captions consistent; use real voice.",
+  "limits": "Candidate is not reviewed/published; topic and platform distribution can confound comparisons. No winner before completed pairs and comparable follow-up.",
+  "next": "Use posts.py voice-next and voices with native data; measure 3-second views, average watch time, shares and matched age. Review candidate and exact file before claim.",
+  "sources": [
+    "plan/daily-reels.md",
+    "data/posts.jsonl",
+    "rules/measuring.md"
+  ],
+  "review_by": "2027-01-04"
+}

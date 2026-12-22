@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-21--codex--reserved-slots-december",
+  "date": "2026-12-21",
+  "author": "codex",
+  "kind": "decision",
+  "status": "verified",
+  "topic": "reserved slots december",
+  "scope": "All brand destinations",
+  "window": "Dec 21 evening Mountain queue checks; Dec 22–25 dated plan",
+  "finding": "Dec 22 occupied by existing Buffer Facebook noon, TikTok and YouTube 7 PM ChoCho plans. Dec 23 held for existing Instagram expo. Dec 24 four-looks candidate, Dec 25 verified real weight-history demonstration if available. Retired old briefs must not supersede these.",
+  "limits": "Queue presence is not publication, authorization of assets or a receipt. Dec 24/25 candidates not claims. Read fresh native and Buffer queue before every slot.",
+  "next": "Do not duplicate or retry Dec 22–23; verify actual exact asset and current slot for next open day. Prepare next brief without publication as needed.",
+  "sources": [
+    "data/reel-days/2026-12-22.json",
+    "plan/seller-demos.json",
+    "plan/daily-reels.md",
+    "plan/publishing-access.md"
+  ]
+}

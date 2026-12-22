@@ -1,5 +1,7 @@
 # Daily animated reels for Geck Inspect
 
+**Shared memory:** Before acting, read [memory/README.md](../memory/README.md) and run `python3 scripts/memory.py digest` on fresh main. At the end append newly verified aggregate evidence, owner decisions, critique, experiments or blockers to `memory/entries/`; validate and verify on main. Keep financial/contact/customer details out of the shared memory and Claude. Do not infer publication, delivery or live features from the ledger.
+
 **One daily publisher.** Tennyson requested daily posts with Claude on December 20, 2026. The active Codex job starts at 9:07 AM America/Denver. It owns the combined Instagram and Facebook submission. This replaces the draft two-post plan for this account. Do not arm additional publishers from Claude, cron, the old posting prompt or the seller queue. December 23 is already covered by the scheduled expo post. Leave both pilot slots untouched.
 
 ## Owner request, December 21, 2026: add TikTok and YouTube

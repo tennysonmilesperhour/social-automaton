@@ -1,0 +1,55 @@
+{
+  "id": "2026-12-21--codex--first-record-weekly-evidence",
+  "date": "2026-12-21",
+  "author": "codex",
+  "kind": "observation",
+  "status": "verified",
+  "topic": "first record weekly evidence",
+  "scope": "Clean historical cohort reported by Dec 21 weekly review; all new non-internal profiles and self-identified breeders",
+  "window": "168-hour first-week outcomes and separate mature 14/45-day follow-up cohorts; see dated query/report",
+  "finding": "A successful photo result reaches far more accounts than the draft/save funnel. Later owned record actions are sparse; prioritize useful named records and a genuine reason to return.",
+  "limits": "Separate populations from the Sep 21–Dec 12 historical baseline. No causality, no assumed weighing cadence, no starting weight counted as a return. Older or unsupported observer exposure is unknown.",
+  "next": "First 20 fully aged post-release successes: split exposure and clicks by first_record/after_evidence and follow actual owned saves; if saves grow without repeat entries, focus on repeat usefulness before expansion.",
+  "sources": [
+    "plan/growth-decision-2026-12-21.md",
+    "stats/first-record.sql",
+    "plan/first-record.md"
+  ],
+  "metrics": [
+    {
+      "label": "first gecko saved, all new profiles",
+      "count": 12,
+      "denominator": 62
+    },
+    {
+      "label": "first gecko saved, breeders",
+      "count": 8,
+      "denominator": 24
+    },
+    {
+      "label": "successful photo results",
+      "count": 22,
+      "denominator": null
+    },
+    {
+      "label": "draft clicks among successes",
+      "count": 5,
+      "denominator": 22
+    },
+    {
+      "label": "draft saves among successes",
+      "count": 4,
+      "denominator": 22
+    },
+    {
+      "label": "actual later gecko/weight/feed, 14-day eligible savers",
+      "count": 1,
+      "denominator": 11
+    },
+    {
+      "label": "actual later gecko/weight/feed, 45-day eligible savers",
+      "count": 2,
+      "denominator": 7
+    }
+  ]
+}

@@ -1,5 +1,7 @@
 # Can a Morph ID result become a record breeders use again?
 
+**Shared memory:** Before acting, read [memory/README.md](../memory/README.md) and run `python3 scripts/memory.py digest` on fresh main. At the end append newly verified aggregate evidence, owner decisions, critique, experiments or blockers to `memory/entries/`; validate and verify on main. Keep financial/contact/customer details out of the shared memory and Claude. Do not infer publication, delivery or live features from the ledger.
+
 **December 20 decision.** The next Geck Inspect demo follows a real crested gecko from its photo result to a saved record the owner can find by name. Keep the two existing seller posts as a separate pilot. Hold further sale-card variants, new profit tools, species campaigns and price experiments pending evidence. No publication is scheduled by this brief.
 
 ## What we observed

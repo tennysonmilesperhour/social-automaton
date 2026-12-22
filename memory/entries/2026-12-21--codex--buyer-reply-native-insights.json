@@ -1,0 +1,95 @@
+{
+  "id": "2026-12-21--codex--buyer-reply-native-insights",
+  "date": "2026-12-21",
+  "author": "codex",
+  "kind": "observation",
+  "status": "verified",
+  "topic": "buyer reply native insights",
+  "scope": "Instagram buyer_reply pilot, exact @the.gecko.garden post; first-party aggregate check",
+  "window": "Dec 20 21:39:20 Mountain launch to Dec 21 evening review",
+  "finding": "Live permalink and caption verified. Native insights showed 114 views, 61 estimated distinct viewers, all observed views from followers. One like; no saves, shares, comments, profile visits, external taps or follows. First-party tagged opening is likely launch verification; no subsequent distinct tagged opening confirmed.",
+  "limits": "Reach is an estimate, not unique product visitors. Only one tagged page view plus opening, same session, print pitch and Facebook referrer, ~15 seconds after launch and before operator confirmation; likely internal, not proven. No reliable audience membership conversion rate. Do not equate an output request with buyer intent/sale.",
+  "next": "Compare expo after verified live publication, exclude launch QA, observe non-follower distribution and qualified opening sessions before interpreting conversion.",
+  "sources": [
+    "https://www.instagram.com/the.gecko.garden/p/DhMo8ISMrN6/",
+    "https://www.instagram.com/insights/media/4056797418278269818/",
+    "plan/seller-demos.json"
+  ],
+  "metrics": [
+    {
+      "label": "Instagram views",
+      "count": 114,
+      "denominator": null
+    },
+    {
+      "label": "estimated distinct viewers",
+      "count": 61,
+      "denominator": null
+    },
+    {
+      "label": "non-follower views",
+      "count": 0,
+      "denominator": 114
+    },
+    {
+      "label": "likes",
+      "count": 1,
+      "denominator": null
+    },
+    {
+      "label": "saves",
+      "count": 0,
+      "denominator": null
+    },
+    {
+      "label": "shares",
+      "count": 0,
+      "denominator": null
+    },
+    {
+      "label": "comments",
+      "count": 0,
+      "denominator": null
+    },
+    {
+      "label": "profile visits",
+      "count": 0,
+      "denominator": null
+    },
+    {
+      "label": "external taps",
+      "count": 0,
+      "denominator": null
+    },
+    {
+      "label": "follows",
+      "count": 0,
+      "denominator": null
+    },
+    {
+      "label": "tagged distinct openings including likely verification",
+      "count": 1,
+      "denominator": null
+    },
+    {
+      "label": "confirmed independent audience opening sessions",
+      "count": 0,
+      "denominator": null
+    },
+    {
+      "label": "copy requests or copied outputs",
+      "count": 0,
+      "denominator": null
+    },
+    {
+      "label": "PNG download requests",
+      "count": 0,
+      "denominator": null
+    },
+    {
+      "label": "handoffs or membership events",
+      "count": 0,
+      "denominator": null
+    }
+  ]
+}

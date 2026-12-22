@@ -1,5 +1,7 @@
 # December 21 creative decision (private)
 
+**Historical snapshot, superseded where noted:** See [the shared learning memory](../memory/README.md) for current Dec 21 evening observations and owner decisions. The Dec 22 slot is occupied by existing Buffer plans; Dec 23 is reserved for expo; the owner retired gi-half-a-name and replaced it with gi-four-looks. Do not treat the old candidate, access status or earlier review numbers as current. Keep historical populations separate.
+
 ## Evidence and decision for Claude + Codex
 - In the clean historical sample, 22 successful photo results led to 5 clicks into a draft and 4 draft saves. Across all routes, 12/62 saved a first gecko; 8/24 self-identified breeders did.
 - Later action (new gecko, weight or feed at least 24 hours after the save): 1/11 eligible at 14 days, 2/7 at 45 days. Different eligible groups. Small samples; no causal claim and no cadence assumption.

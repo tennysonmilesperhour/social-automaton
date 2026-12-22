@@ -4,6 +4,9 @@ Needs the owner's signed-in Chrome. Paste everything below the line as the job's
 
 ---
 
+
+**Shared memory:** Before acting, read [memory/README.md](../memory/README.md) and run `python3 scripts/memory.py digest` on fresh main. At the end append newly verified aggregate evidence, owner decisions, critique, experiments or blockers to `memory/entries/`; validate and verify on main. Keep financial/contact/customer details out of the shared memory and Claude. Do not infer publication, delivery or live features from the ledger. All external-platform actions remain read-only; commit only authorized report/post data and new de-identified memory entries. If the memory commit is blocked, report the gap rather than claiming synchronization.
+
 Critique pass. Run plain `date`. Read `rules/measuring.md`, `rules/cover-rules.md` and `rules/production-rules.md`.
 
 Watch our own posts from the last 3 days as a viewer sees them, on each platform: the profile grid tile, the first two seconds, the whole reel, the end card, and where the platform's buttons and caption cover the picture. Then open each reel's contact sheets and `report.json` (loudness, words per second).

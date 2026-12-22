@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-21--codex--first-record-versus-one-time-id",
+  "date": "2026-12-21",
+  "author": "codex",
+  "kind": "experiment",
+  "status": "open",
+  "topic": "first record versus one time id",
+  "scope": "Photo-to-named-record and later use",
+  "window": "Starting verified release 53a4b0f onward; first 20 fully aged post-release successes",
+  "finding": "Hypothesis: some visitors value one-time identification only, while others may fail to notice or see value in saving a record. Demonstrate actual named record and why it is useful later; a button opens a draft, then user saves explicitly.",
+  "limits": "Potential exposure means button at least half in viewport with supported observer; unknown exposure is not non-exposure. No causal claims, no production tests, no snake content.",
+  "next": "Observe exposure by placement, ordered draft click/prefill/owned first save, 14- and 45-day actual entries by creation time; if saving improves but later use does not, investigate repeat utility before expansion.",
+  "sources": [
+    "plan/first-record.md",
+    "stats/first-record.sql",
+    "plan/growth-decision-2026-12-21.md"
+  ],
+  "review_by": "2026-12-28"
+}

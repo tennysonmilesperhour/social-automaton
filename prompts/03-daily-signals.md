@@ -4,6 +4,9 @@ Runs as a cloud scheduled task since December 21, 2026, with the Supermetrics an
 
 ---
 
+
+**Shared memory:** Before acting, read [memory/README.md](../memory/README.md) and run `python3 scripts/memory.py digest` on fresh main. At the end append newly verified aggregate evidence, owner decisions, critique, experiments or blockers to `memory/entries/`; validate and verify on main. Keep financial/contact/customer details out of the shared memory and Claude. Do not infer publication, delivery or live features from the ledger. All external-platform actions remain read-only; commit only authorized report/post data and new de-identified memory entries. If the memory commit is blocked, report the gap rather than claiming synchronization.
+
 Daily signals read. Run `TZ=America/Denver date`. Read `rules/measuring.md`.
 
 **Read only.** Never post, comment, reply, re-upload, message, boost, schedule or change anything on Instagram, Facebook, TikTok, YouTube, Buffer, Supermetrics or PostHog. Codex is the only publisher. Write only to this repo.
@@ -38,7 +41,7 @@ Append one dated block to `stats/stats.md`: a table of the posts read, then one 
 
 ## Save
 
-Commit `stats/stats.md` and `data/posts.jsonl` only, on a branch `claude/stats-<date>`. Open a pull request to main and squash merge it with `gh api` (REST only). If the merge is refused or main moved under you, leave the pull request open and say so. Never force push.
+Commit `stats/stats.md`, `data/posts.jsonl` and any new validated `memory/entries/` files only, on a branch `claude/stats-<date>`. Open a pull request to main and squash merge it with `gh api` (REST only). If the merge is refused or main moved under you, leave the pull request open and say so. Never force push.
 
 ## Report
 

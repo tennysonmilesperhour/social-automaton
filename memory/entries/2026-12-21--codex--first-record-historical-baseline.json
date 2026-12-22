@@ -1,0 +1,54 @@
+{
+  "id": "2026-12-21--codex--first-record-historical-baseline",
+  "date": "2026-12-21",
+  "author": "codex",
+  "kind": "observation",
+  "status": "verified",
+  "topic": "first record historical baseline",
+  "scope": "Historical reference distinct from latest clean cohort",
+  "window": "Sep 21–Dec 12, 2026 Mountain; separate eligible later-use populations",
+  "finding": "Historical first-save and photo funnel reference; later-action counts are not interchangeable with the current cleaner cohort.",
+  "limits": "User-supplied baseline; different follow-up denominators and historical 45-day baseline. Do not pool with Dec 21 review.",
+  "next": "Use only matching cohorts/windows for comparisons; report raw counts.",
+  "sources": [
+    "plan/first-record.md",
+    "stats/first-record.sql"
+  ],
+  "metrics": [
+    {
+      "label": "first saves, all profiles",
+      "count": 13,
+      "denominator": 64
+    },
+    {
+      "label": "first saves, breeders",
+      "count": 9,
+      "denominator": 25
+    },
+    {
+      "label": "successful photo-path accounts",
+      "count": 21,
+      "denominator": null
+    },
+    {
+      "label": "draft clicks",
+      "count": 5,
+      "denominator": 21
+    },
+    {
+      "label": "draft saves",
+      "count": 4,
+      "denominator": 21
+    },
+    {
+      "label": "mature savers with later gecko/weight/feed per supplied baseline",
+      "count": 1,
+      "denominator": 11
+    },
+    {
+      "label": "historical 45-day later gecko/weight/feed baseline",
+      "count": 2,
+      "denominator": 8
+    }
+  ]
+}

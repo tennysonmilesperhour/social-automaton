@@ -1,5 +1,7 @@
 # Shared publishing access | December 21, 2026
 
+**Shared memory:** Before acting, read [memory/README.md](../memory/README.md) and run `python3 scripts/memory.py digest` on fresh main. At the end append newly verified aggregate evidence, owner decisions, critique, experiments or blockers to `memory/entries/`; validate and verify on main. Keep financial/contact/customer details out of the shared memory and Claude. Do not infer publication, delivery or live features from the ledger.
+
 Owner approved setting up a reliable shared publishing path. **Staging only.** 
 Codex's existing daily Meta routine is still the only active publisher.
 Claude and Codex may prepare, review and propose candidates; never independently
