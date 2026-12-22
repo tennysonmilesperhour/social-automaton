@@ -18,4 +18,4 @@ Open points for the reviewer:
 
 ## Files
 
-The video, upload copy and voice are not in Git. Videos are stored on the Mac: to post this exact file, the owner moves it to the Mac from this session before it ends. To rebuild on the Mac: put `XAI_API_KEY` in `.env`, then follow `.claude/skills/reel-editor/SKILL.md` with `gi-lethal-pairing/` as the reel and `--voice atlas`. A rebuild is a new file with a new md5: review it again.
+The video and cover are in Google Drive, **My Drive / Geck Inspect reels**: `gi-lethal-pairing.mp4` (3,626,773 bytes, md5 `10dc9226b5dd1c890deb7e9644a71a91`) and `gi-lethal-pairing-cover.png`, uploaded December 22. Check the md5 on the Mac before claiming. The upload copy is the same file. Nothing here is in Git. To rebuild on the Mac: put `XAI_API_KEY` in `.env`, then follow `.claude/skills/reel-editor/SKILL.md` with `gi-lethal-pairing/` as the reel and `--voice atlas`. A rebuild is a new file with a new md5: review it again.

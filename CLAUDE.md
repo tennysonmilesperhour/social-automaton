@@ -13,7 +13,7 @@ This file is the map. The rules live in `rules/`. Read the rule files named for 
 - Built and tested here: both skills, the folder layout, the rules, the plan, the five standing prompts, one draft reel.
 - Voice test open: atlas vs eve over the next 20 narrated reels (`voice_test` in `brands/geck-inspect.json`). First candidate `gi-lethal-pairing` (atlas) is in `_review/geck-inspect/narrated/`, waiting on Codex's review.
 - Stats reads armed as cloud scheduled tasks (`prompts/arm-schedule.md`): Instagram and site now, TikTok, YouTube and the Facebook Page once connected in Supermetrics.
-- Videos live on the Mac and go 24 hours after every platform is done (`scripts/prune_videos.py`, see the daily reel workflow).
+- Videos go to the Drive folder Geck Inspect reels, synced to the Mac, and are deleted 24 hours after every platform is done (`scripts/prune_videos.py`, see the daily reel workflow).
 - Original narrator workflow remains in draft. The linked Meta pair was verified in Business Suite. The seller pilots and motion series use separate ledgers.
 
 ## The daily loop

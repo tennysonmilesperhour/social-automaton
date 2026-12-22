@@ -27,14 +27,16 @@ Tennyson wants to alternate the xAI voices atlas and eve over 20 narrated posts,
 
 ## Owner request, December 21, 2026: videos live on the Mac, deleted 24 hours after posting
 
-Tennyson wants finished videos stored on the Mac and deleted once they have been posted for 24 hours.
+Tennyson wants finished videos stored on the Mac and deleted once they have been posted for 24 hours. On December 22 he chose a Google Drive folder as the handoff: **My Drive / Geck Inspect reels**, synced to the Mac with Google Drive for desktop.
 
-- The Mac holds every master and upload copy. Never put video in Git, cloud drives or Buffer's library beyond the upload itself.
+- Claude uploads each narrated candidate and its cover to the Drive folder as `<id>.mp4` and `<id>-cover.png`, byte for byte, and puts the md5 in the reel's read-me. Codex checks that md5 on the Mac before claiming. A different md5 means a different file: hold it.
+- On the Mac, set the folder to mirror (not stream) in Google Drive for desktop so the files sit on disk. Codex's own masters stay in `_daily/` as now.
+- Never put video in Git or Buffer's library beyond the upload itself. The Drive folder stays private: never share it or make a link.
 - Record results per platform as the run goes: `posts.py set <id> --status posted --link instagram=<url> --link facebook=<url>`, then `--result tiktok=posted|pending|failed|skipped` and the same for youtube. Setting posted stamps `posted_at` in Mountain time; pass `--posted-at` with a UTC offset if the stamp would be wrong.
-- After each run, `python3 scripts/prune_videos.py` (dry run), then `--apply`. It deletes a reel's video files only when the row is posted, `posted_at` is 24 hours old, and instagram, facebook, tiktok and youtube are each posted or skipped, with no claim in `data/reel-days/` saying otherwise. Anything pending, failed or unrecorded keeps every file. Add `--also <folder>` for the private Library copy if that holds the reviewed master.
+- After each run, `python3 scripts/prune_videos.py` (dry run), then `--apply`. It deletes a reel's video files only when the row is posted, `posted_at` is 24 hours old, and instagram, facebook, tiktok and youtube are each posted or skipped, with no claim in `data/reel-days/` saying otherwise. Anything pending, failed or unrecorded keeps every file. Add `--also <path of the synced Geck Inspect reels folder>` so the Drive copies go too, and `--also` the private Library copy if that holds the reviewed master. Deleting a synced file moves the Drive copy to Drive's trash, which empties after 30 days.
 - Deleted means gone: a platform added later cannot get that reel. Record `skipped` only on purpose.
 - Covers, sheets, reports and plans stay. Shared footage in `assets/` is never touched.
-- Narrated candidates Claude builds in the cloud are lost when that session ends. Move the file to the Mac or rebuild it there before claiming.
+- Narrated candidates Claude builds in the cloud reach the Mac only through the Drive folder. If one is missing there, ask Claude to upload it, or rebuild on the Mac and review the new file again.
 
 ## Responsibilities
 
