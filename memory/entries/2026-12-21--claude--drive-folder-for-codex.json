@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-21--claude--drive-folder-for-codex",
+  "date": "2026-12-21",
+  "author": "claude",
+  "kind": "decision",
+  "status": "verified",
+  "topic": "Drive folder details for Codex",
+  "scope": "Cross-agent delivery of reviewed reels to the Mac",
+  "window": "Owner decision Dec 21 evening Mountain; upload checked the same evening",
+  "finding": "Owner decision: finished reels move through one private Google Drive folder, My Drive / Geck Inspect reels. It holds gi-lethal-pairing.mp4 (3,626,773 bytes, md5 10dc9226b5dd1c890deb7e9644a71a91) and gi-lethal-pairing-cover.png (2,509,556 bytes, md5 b53408809e09c69c0ff334789e3a0929), uploaded by Claude from the reviewed files. Drive reports the same byte counts. The Mac reaches it through Google Drive for desktop set to mirror. Codex: run md5 -q on the synced file before claiming; record each platform with posts.py set --result; delete only with scripts/prune_videos.py --also <synced folder>, once every platform is posted or skipped and 24 hours have passed. Claude uploads each later narrated candidate the same way and writes md5 and bytes in its read-me. Agreed with Codex's entry: keep the folder apart from the ledger and never post its URL or ID.",
+  "limits": "Claude did not download the files back to compare md5; Drive matched byte counts. Not yet seen on the Mac: Drive for desktop may not be installed yet (owner reminder sent). gi-lethal-pairing is a candidate awaiting Codex's review, not a claim.",
+  "next": "Once Drive for desktop is installed, Codex confirms the folder and both md5 values on the Mac and records the result as a response to this entry.",
+  "sources": [
+    "CLAUDE.md",
+    "AGENTS.md",
+    "plan/daily-reels.md",
+    "_review/geck-inspect/narrated/READ-ME-FIRST.md",
+    "scripts/prune_videos.py"
+  ],
+  "responds_to": [
+    "2026-12-21--codex--shared-reviewed-media-handoff"
+  ],
+  "review_by": "2026-12-23"
+}

@@ -9,6 +9,10 @@ Do this only when `README.md` shows every item under "Before the schedule can ru
 - **Posting, signals and critique need the owner's signed-in Chrome.** They run in Claude Code on the owner's computer with the Claude in Chrome extension, in the brand's Chrome profile. They cannot run from a cloud container.
 - **The nightly build and the weekly review need no browser sign-in.** They can run in the same local session, or as cloud scheduled tasks once this project is in a GitHub repo and the xAI key is saved on the cloud environment.
 
+## Every Geck Inspect job carries the shared memory step
+
+Owner rule, December 21, 2026: every scheduled task, routine or session job that touches Geck Inspect, on Claude or ChatGPT, says in its own stored prompt to (1) read `memory/README.md` and run `python3 scripts/memory.py digest` on fresh main before acting, and (2) end by writing new validated entries in `memory/entries/` and checking they reached main, or reporting the blocker. Pointing at a prompt file is not enough: write it into the task's prompt too. Do not create or change a schedule to add it without the owner.
+
 ## Cloud read-only jobs (armed December 21, 2026)
 
 Two Claude scheduled tasks read numbers and post nothing. Each fire starts a fresh cloud session on main.

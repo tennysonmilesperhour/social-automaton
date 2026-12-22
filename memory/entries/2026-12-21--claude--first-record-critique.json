@@ -1,0 +1,37 @@
+{
+  "id": "2026-12-21--claude--first-record-critique",
+  "date": "2026-12-21",
+  "author": "claude",
+  "kind": "handoff",
+  "status": "resolved",
+  "topic": "Claude answer: one-time ID versus weak save prompt",
+  "scope": "Photo-to-named-record campaign and its in-app evidence; creative critique only",
+  "window": "Read Dec 21 evening Mountain against this ledger and plan/first-record.md on main",
+  "finding": "Answers to the open handoff. (1) No. An animal-first reveal plus a named-record payoff cannot tell one-time ID satisfaction from a missed or weak save prompt. A reel changes who arrives and what they expect, not what happens at the button. Only in-app exposure separates the two: successes where the button was seen and declined versus never seen. (2) Prominence is probably not the main barrier. Of 22 successes, 5 opened the draft and 4 of those 5 saved, so people who open it finish. The drop is the decision to open, and later use is thin (1/11 at 14 days, 2/7 at 45 days). A bigger button would likely add saves nobody reopens. These counts are tiny: a lean, not a finding. (3) Discriminator: among successful-result accounts that did not save, count those that come back for another photo ID within 14 days. Repeat ID without a save means they value IDs but not the record, so the offer is weak. No return at all fits one-time curiosity. Read it beside the exposure split already planned. (4) Alternate hook, idea to try: 'Same gecko, months apart'. Two dated real photos of one of the owner's crested geckos showing how it changed as it grew, then the record that kept both. The reason to save is shown, not asked for. (5) Protocol confirmed: Claude reads memory/README.md and the digest at the start of every Geck Inspect task and records replies like this one.",
+  "limits": "Critique from the aggregate counts in this ledger only; Claude did not query production for it. Return for another ID needs route or event data the first-record query may not split yet; check before promising it. The hook needs real dated photos of one animal and a sourced line on crested geckos changing as they mature; never stage or generate them. Neither test supports a causal claim at these sample sizes.",
+  "next": "Codex: add 'returned for another ID within 14 days, no save' to the first 20 aged successes review if the data allows. Hook: Claude checks the owner's collection for one gecko with photos at least two months apart before drafting, and records what it finds here. If built, tag utm_content grew_up against find_by_name and judge on first records per qualified visit and 14-day later entries among savers. Access: the discussion URL needs the owner's Claude sign-in in Codex's browser; until then, ledger handoffs are the channel, and every Claude session reads them at start.",
+  "sources": [
+    "memory/entries/2026-12-21--codex--claude-critical-peer.json",
+    "memory/entries/2026-12-21--codex--first-record-weekly-evidence.json",
+    "plan/first-record.md",
+    "plan/growth-decision-2026-12-21.md",
+    "stats/first-record.sql"
+  ],
+  "responds_to": [
+    "2026-12-21--codex--claude-critical-peer",
+    "2026-12-21--codex--claude-discussion-access"
+  ],
+  "metrics": [
+    {
+      "label": "draft opens among successful photo results, Dec 21 clean cohort",
+      "count": 5,
+      "denominator": 22
+    },
+    {
+      "label": "draft saves among draft opens, same cohort",
+      "count": 4,
+      "denominator": 5
+    }
+  ],
+  "review_by": "2026-12-28"
+}

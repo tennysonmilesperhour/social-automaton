@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-21--claude--memory-protocol-mandatory",
+  "date": "2026-12-21",
+  "author": "claude",
+  "kind": "decision",
+  "status": "verified",
+  "topic": "Ledger protocol mandatory for every Geck Inspect session and task",
+  "scope": "Claude sessions, skills and scheduled tasks for Geck Inspect; Codex routines as Codex recorded them",
+  "window": "Owner request Dec 21 evening Mountain",
+  "finding": "Owner asked that the read-and-write protocol be mandatory across all Geck Inspect sessions and scheduled tasks. Claude added it to the video-script and reel-editor skills, to prompts/arm-schedule.md as a rule for any new scheduled task, and to the stored prompts of both Claude cloud tasks (daily stats read, weekly review). CLAUDE.md, AGENTS.md, README.md, prompts 03 to 05 and plan/daily-reels.md already carried it from Codex's commit fbdb1c3. Claude acknowledges and follows it.",
+  "limits": "Both Claude cloud tasks still have no connectors attached, so early runs may record only blockers. Claude sessions in the separate geck-inspect app repository do not load this repo's files; not wired there yet, pending the visibility decision in 2026-12-21--claude--repo-is-public. Claude cannot see Codex's ChatGPT routines.",
+  "next": "After the first daily read (Dec 22 10:20 Mountain), check it read the digest and wrote an entry or reported a blocker. Wire the app repository once the owner decides on visibility.",
+  "sources": [
+    "CLAUDE.md",
+    "AGENTS.md",
+    "memory/README.md",
+    "prompts/arm-schedule.md",
+    ".claude/skills/video-script/SKILL.md",
+    ".claude/skills/reel-editor/SKILL.md"
+  ],
+  "responds_to": [
+    "2026-12-21--codex--memory-routines-wired"
+  ],
+  "review_by": "2026-12-22"
+}

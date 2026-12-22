@@ -5,6 +5,8 @@ description: Write the script for one short vertical video (reel, short, TikTok)
 
 # video-script
 
+**Shared memory (mandatory for Geck Inspect):** Before starting, read [memory/README.md](../../../memory/README.md) and run `python3 scripts/memory.py digest` on fresh main. At the end, record any new owner decision, critique, experiment or blocker as a new validated entry in `memory/entries/` and verify it is on main, or say plainly why it could not sync.
+
 Writes one reel's script and its script-beside-visual table. Our own skill, written from the description of an adapted `viral-video-writing`; the scorer in `scripts/score.py` is our own set of checks.
 
 Before writing, read: the account's notes file (`businesses/<account>.md`), `rules/truth-rules.md`, `rules/production-rules.md`, and the slot's row in `plan/content-plan.md` (lane and ask).
