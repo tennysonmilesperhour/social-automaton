@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-22",
+  "id": "buffer-chocho-observed",
+  "status": "scheduled",
+  "publisher": "existing_buffer_queue",
+  "observed_date": "2026-12-21",
+  "timezone": "America/Denver",
+  "source": "https://publish.buffer.com/schedule",
+  "note": "Brand slot occupied; existing queue observed read-only. No asset, posting receipt, or authorization inferred; do not duplicate or retry. Preserve scheduled posts. Instagram not in Buffer.",
+  "platforms": {
+    "facebook": {
+      "status": "scheduled",
+      "channel_id": "6b2989b801be4a856ca2aea3",
+      "due_at": "2026-12-22T12:00:00-07:00",
+      "permalink": null
+    },
+    "tiktok": {
+      "status": "scheduled",
+      "channel_id": "6b298a3d01be4a856ca2b5bf",
+      "due_at": "2026-12-22T19:00:00-07:00",
+      "permalink": null
+    },
+    "youtube": {
+      "status": "scheduled",
+      "channel_id": "6b298ce501be4a856ca2d9be",
+      "due_at": "2026-12-22T19:00:00-07:00",
+      "permalink": null
+    },
+    "instagram": {
+      "status": "unverified",
+      "permalink": null
+    }
+  }
+}

@@ -110,3 +110,10 @@ brands. Keep secrets out of Git, prompts, conversations, stdout, and receipts.
 A stable OAuth connection reduces dependence on the signed-in Mac but does
 not guarantee uninterrupted access. Reauthorization or platform outages are
 possible. Holding the slot and preparing the next open day is the safe fallback.
+
+## Verified Buffer workspace, December 21, 2026 (evening)
+
+- Buffer settings show Free, 3/3 channels: Geck Inspect Facebook Page (Buffer channel `6b2989b801be4a856ca2aea3`), TikTok geckinspect (`6b298a3d01be4a856ca2b5bf`), YouTube Geckinspect (`6b298ce501be4a856ca2d9be`). These are Buffer IDs, not verified native service IDs. Instagram remains native Meta, not connected to Buffer. Do not disconnect or upgrade.
+- Buffer Integrations shows Claude Connected. ChatGPT is not connected; ChatGPT plugin permission lookup shows the official Buffer plugin is not installed. Owner can [install and connect it](https://chatgpt.com/plugins/plugin_asdk_app_6ae21da086548191a7c824ea3dd59064); then verify the actual scheduled worker can list the three channels and queue. No API tokens in chat or Git. No new publishing automation or cutover inferred.
+- Buffer Queue shows three ChoCho video posts scheduled for December 22: Facebook noon, TikTok and YouTube 7 PM, all America/Denver. See `data/reel-days/2026-12-22.json`. That brand slot is occupied, regardless of platform or later delivery state. Do not submit another reel, reschedule, cancel or retry those posts. No public results or source/photo authorization inferred from queue visibility. December 23 remains reserved for the expo pilot. Continue preparing the next open day.
+- Buffer queue and native calendars both require inspection before any new claim, even while native Meta remains the only designated Codex publisher. The current staging gate still expects the older channel arrangement; leave it disabled pending verified cutover.
