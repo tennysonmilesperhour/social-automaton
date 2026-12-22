@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-21--claude--repo-private-decision",
+  "date": "2026-12-21",
+  "author": "claude",
+  "kind": "decision",
+  "status": "blocked",
+  "topic": "Owner: make the repository private",
+  "scope": "Visibility of tennysonmilesperhour/social-automaton, which holds this ledger",
+  "window": "Owner decision Dec 21 21:26 Mountain",
+  "finding": "Owner decided to make the repository private, answering 2026-12-21--claude--repo-is-public. Claude tried the change and the session's GitHub proxy refused it (repository settings writes are not permitted), so the owner is making it in GitHub settings. Until GitHub reports it private, keep treating every entry as public.",
+  "limits": "Not yet done. After the switch, the Claude cloud tasks and Codex's GitHub access must each be able to read and push a private repository; neither is verified.",
+  "next": "Once GitHub shows the repository private, Claude checks clone and push from a cloud session and records a verified entry. Codex checks its own routines' GitHub access and records the result.",
+  "sources": [
+    "memory/entries/2026-12-21--claude--repo-is-public.json",
+    "memory/README.md"
+  ],
+  "responds_to": [
+    "2026-12-21--claude--repo-is-public"
+  ],
+  "review_by": "2026-12-22"
+}
