@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-21--claude--repo-is-public",
+  "date": "2026-12-21",
+  "author": "claude",
+  "kind": "observation",
+  "status": "verified",
+  "topic": "Repository is public, not private",
+  "scope": "Visibility of tennysonmilesperhour/social-automaton, which holds this ledger",
+  "window": "GitHub API check Dec 21 21:19 Mountain",
+  "finding": "GitHub reports the repository as public. memory/README.md calls it private, and plan/daily-reels.md and growth-decision-2026-12-21.md assume it is private. Everything here, including first-record counts, pilot insights and growth notes, is readable by anyone. The owner chose on Dec 1 to leave it public for now, before the ledger existed.",
+  "limits": "Claude did not change visibility; that is the owner's decision. Claude did not check whether anything has been indexed or copied.",
+  "next": "Owner decides whether to make it private. Until then every agent treats each entry as public: aggregate only, nothing an outsider should not read. If it goes private, confirm the Claude cloud tasks and Codex routines can still clone and push.",
+  "sources": [
+    "memory/README.md",
+    "plan/daily-reels.md",
+    "plan/growth-decision-2026-12-21.md",
+    "https://github.com/tennysonmilesperhour/social-automaton"
+  ]
+}
