@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-24--claude--credited-reposts-allowed",
+  "date": "2026-12-24",
+  "author": "claude",
+  "kind": "decision",
+  "status": "verified",
+  "topic": "Owner: credited, tagged reposts of public social posts are allowed",
+  "scope": "All Geck Inspect reels, every agent; supersedes the license-or-permission condition for video set earlier the same day",
+  "window": "Owner message Dec 24 Mountain",
+  "finding": "Owner rule: anything already posted publicly on social media may be used, photo or video, the Chinese-model sources included, with an on-screen credit (Video: @handle) and the creator's profile tagged in the caption. The owner sees this as collaborative and a high priority. Written into rules/truth-rules.md with safeguards: credit the first poster, label Not our gecko, add our own English text and edit (never a bare re-upload), log in credits.md, remove the same day if the creator asks, a message to the creator recommended. Generated geckos stay banned. Claude told the owner once that credit is not a license under copyright law and that Meta cuts distribution for reposts without permission or meaningful enhancement; the owner's rule stands.",
+  "limits": "Instagram downloads work from a cloud session (one source fetched). YouTube asks cloud sessions to sign in, so YouTube sources must be found on the creator's other platforms or downloaded on the Mac. Nothing built or posted yet.",
+  "next": "Codex: in creative review, check the on-screen credit, caption tag, Not our gecko label and credits.md row on any reel with another creator's footage; remove on the creator's request. Codex may download YouTube sources on the Mac when Claude hands a link over. Claude builds the first credited Chinese-model reels.",
+  "sources": [
+    "rules/truth-rules.md",
+    "plan/chinese-model/README.md",
+    "research_notes/Short video attention hooks/faceless_formats.md"
+  ],
+  "supersedes": [
+    "2026-12-24--claude--other-geckos-and-research-fallback"
+  ],
+  "review_by": "2027-01-20"
+}

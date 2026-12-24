@@ -25,7 +25,14 @@ Never break these. A reel that cannot be made without breaking one is not made.
 - A price row needs at least 30 listings on our price page to be used, and a row under 100 listings is a thin sample: say "from a small sample" or pick another row.
 - Nothing may read as an offer to sell or buy an animal, and no reel links to a listing. Platforms restrict posts that trade live animals. We publish price information and tools.
 - Real animals only. A photo is the owner's, or one its original poster published publicly, used with a visible credit to that poster (on screen or in the caption). Every photo is logged in `assets/geck-inspect/photos/credits.md` with a link to the original post. Photos users uploaded to Geck Inspect count as public only if the user made them public. Check every photo shows the species and morph the line is about, and label the morph as the poster states it. Illustrations from the morph guide are illustrations and are never shown as photos of a real animal.
-- **Geckos that aren't the owner's are allowed (owner, December 23, 2026). Say so.** Whenever one is on screen, the reel says "Not our gecko" on screen and the caption credits the source. Never present another gecko as ours, as for sale, or as our result. Photos follow the line above. A video clip of someone else's gecko needs a reuse license (Creative Commons, public domain, or a stock license that allows commercial use) or the poster's written permission, logged in `assets/geck-inspect/photos/credits.md` with the link and the license. A credit alone does not make another creator's video ours to repost.
+- **Credited reposts of other people's posts are allowed (owner, December 24, 2026).** Anything already posted publicly on social media may be used, photo or video, from any account, the Chinese-model sources included. The owner's view: crediting and tagging promotes the creator, so it is collaborative. Every use must:
+  - Credit the creator on screen while their footage shows ("Video: @handle") and tag their profile in the caption ("Video by @handle on Instagram"). Credit the first poster: if the post found is itself a repost, trace the original where it can be found.
+  - Say "Not our gecko" on screen when the gecko isn't the owner's. Never present it as ours, as for sale, or as our result.
+  - Add our own value: English text, an explanation, our edit and end card. Meta cuts distribution for accounts that repost others' content "without permission or meaningful enhancements" (`research_notes/Short video attention hooks/faceless_formats.md`), and YouTube and TikTok demote unoriginal re-uploads too.
+  - Be logged in `assets/geck-inspect/photos/credits.md`: link, handle, platform, date used.
+  - Come down the same day if the creator asks. Codex or the owner removes it.
+  - Optional, recommended: a short message to the creator before or when it posts. It makes the collaboration real and heads off takedowns.
+  Generated geckos stay banned.
 
 ## When a number looks wrong
 
