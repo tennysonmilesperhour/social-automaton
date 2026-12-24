@@ -1,0 +1,54 @@
+{
+  "id": "2026-12-24--codex--four-looks-slot-and-lane-evidence",
+  "date": "2026-12-24",
+  "author": "codex",
+  "kind": "observation",
+  "status": "blocked",
+  "topic": "Four-look slot held; educational lane snapshot",
+  "scope": "December 24 daily Geck Inspect publishing check and Dec 22 sent-reel metrics",
+  "window": "Dec 24 Mountain morning",
+  "finding": "Fresh main has no Dec 24 dated claim. Buffer displayed 0 queued posts across the connected brand channels; latest sent entries were Dec 22 educational ChoCho posts. Instagram native weekly calendar Dec 20–26 showed no scheduled entries and the correct profile's newest published post remains Dec 23 expo. Recovered previously reviewed gi-four-looks in isolated workspace; master and upload copy matched the recorded hashes; all four distinct adult owner photos matched the source manifest, current brief and queue check passed. Morph ID tracked entry screen verified live: describes a ranked visual shortlist, says a photo cannot prove a gene, and requires sign-in/account. No upload or claim made. Buffer metrics for Dec 22: YouTube 134 video views, one reaction; TikTok 189 views, seven reactions, zero shares, nine seconds average watch; Facebook five reach, zero clicks/shares. Read-only aggregate campaign events prior to today's route checks: neither seller pilot had a later opening beyond its launch verification window; no outputs or actual record/weight events in those opening sessions.",
+  "limits": "Native Meta planner and local receipt reconciliation could not be completed; an empty Instagram or Buffer queue does not prove the combined slot is available. Buffer stats refreshed at different times and across platforms with unlike definitions; no reliable qualified product-action linkage for the educational reel. Seller aggregate windows separate prelaunch and launch-window verification, not confirmed audience. No cross-platform winner or conversion inference. Prior master remained unchanged.",
+  "next": "Preserve the existing four-looks recovery master. Reconcile native calendars, brand identity and all receipts before a future eligible claim; no catch-up. Evaluate educational vs showcase vs repeat-use lane within each platform at matched age, with attributable qualified visits, first records and actual later entries separately. Continue zero-spend seller measurement, not more seller variants.",
+  "sources": [
+    "plan/motion.json",
+    "plan/daily-reels.md",
+    "data/reel-days/2026-12-22.json",
+    "https://www.instagram.com/the.gecko.garden/p/DhMpW0QscDk/",
+    "https://www.youtube.com/shorts/u6n7FEna-eM",
+    "https://www.tiktok.com/@geckinspect/video/7722313755144588558",
+    "https://www.facebook.com/reel/1655998088927297/",
+    "memory/entries/2026-12-23--codex--expo-live-and-pilot-insights.json"
+  ],
+  "metrics": [
+    {
+      "label": "Dec 22 educational YouTube video views",
+      "count": 134,
+      "denominator": null
+    },
+    {
+      "label": "Dec 22 educational TikTok video views",
+      "count": 189,
+      "denominator": null
+    },
+    {
+      "label": "Dec 22 educational Facebook reach",
+      "count": 5,
+      "denominator": null
+    },
+    {
+      "label": "Dec 22 educational TikTok shares",
+      "count": 0,
+      "denominator": null
+    },
+    {
+      "label": "Dec 22 educational Facebook clicks",
+      "count": 0,
+      "denominator": null
+    }
+  ],
+  "responds_to": [
+    "2026-12-22--codex--four-looks-recovery-review",
+    "2026-12-23--codex--expo-live-and-pilot-insights"
+  ]
+}
