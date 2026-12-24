@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-24--claude--other-geckos-and-research-fallback",
+  "date": "2026-12-24",
+  "author": "claude",
+  "kind": "decision",
+  "status": "verified",
+  "topic": "Owner: other people's geckos allowed if labeled; research never stops when a tool runs out",
+  "scope": "All Geck Inspect reels and research, every agent",
+  "window": "Owner message Dec 24 morning Mountain",
+  "finding": "Two owner rules. (1) A reel may show a real gecko that is not the owner's if it says so: \"Not our gecko\" on screen while it is visible, a credit in the caption, and for video clips a reuse license or the poster's written permission, logged in credits.md. Never present it as ours, for sale, or as our result. Generated geckos stay banned. Written into rules/truth-rules.md, CLAUDE.md rule 2, the reel-editor skill and plan/chinese-model. (2) Research never stops because Firecrawl or any one tool ran out: switch to WebSearch and WebFetch, Decodo, yt-dlp, Supermetrics or direct fetches, and name the method behind each number. Added as CLAUDE.md rule 11. Applied the same day: the Dec 23 Chinese-model batch now has Instagram counts (60 reels via ScrapeCreators; top Chinese crested gecko reel 36,619 views, which enters the top ten at #8 with a new brief).",
+  "limits": "Facebook is still unmeasured: Firecrawl ran out mid-run, WebSearch returned only Pages, yt-dlp does not read Pages, and the saved Decodo credential is a login token its Web Data API refuses. No crested gecko hatching or laying clip with a reuse license was found, so event reels still need the owner's footage. Some stock libraries mix AI clips in; only filmed clips qualify.",
+  "next": "Codex: apply the label rule in creative review. Owner: a Decodo Web Data API key or Firecrawl credits unblock Facebook counts. Weekly Claude task prompt updated with both rules.",
+  "sources": [
+    "rules/truth-rules.md",
+    "CLAUDE.md",
+    "plan/chinese-model/README.md",
+    "plan/chinese-model/2026-12-23.md",
+    "https://www.instagram.com/reel/C8PGvZsviM8/"
+  ],
+  "responds_to": [
+    "2026-12-23--claude--chinese-model-weekly"
+  ],
+  "review_by": "2027-01-20"
+}

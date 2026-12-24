@@ -6,7 +6,7 @@
 
 **Geck Inspect update, December 20, 2026.** Follow [the daily reel workflow](plan/daily-reels.md) first. Codex owns one 9:07 AM Mountain posting run, with Claude on creative review. Do not activate a second publisher or the older two-reel schedule below for this brand. Instrumental animated reels use the reviewed motion renderer. Narrated reels with the real xAI voice are cleared (owner, Dec 21) to alternate with instrumental reels: see the voice test section of the daily reel workflow. The existing December 23 Instagram pilot occupies its day.
 
-**Ten a week, December 23, 2026.** Owner directive: ten new reels a week modeled on the top Chinese-language crested gecko breeder posts, in English and our colors. Method and briefs: [plan/chinese-model](plan/chinese-model/README.md). Format only, never their footage, audio or words; real owner footage only. Codex still publishes.
+**Ten a week, December 23, 2026.** Owner directive: ten new reels a week modeled on the top Chinese-language crested gecko breeder posts, in English and our colors. Method and briefs: [plan/chinese-model](plan/chinese-model/README.md). Format only, never their footage, audio or words. Real geckos only: the owner's, or another gecko labeled "Not our gecko" with a credit and a reuse license. Codex still publishes.
 
 **Shared video folder, December 22, 2026.** Finished reels move between agents and machines through one private Google Drive folder: **My Drive / Geck Inspect reels**. This holds for every Claude session (Claude Code, cloud tasks, chats) and every ChatGPT or Codex session.
 - Find it by name in My Drive. If you find none or more than one, stop and tell the owner. Never create another.
@@ -17,7 +17,7 @@
 
 One agent makes and posts short vertical videos for our accounts, on a schedule, with no human approval step once the trial week is over. Right now there is one brand: **Geck Inspect** (geckinspect.com), posted from Instagram **@the.gecko.garden** and the **Geck Inspect** Facebook Page linked to it.
 
-This file is the map. The rules live in `rules/`. Read the rule files named for a job before doing that job. For format research, AI use, viral-content hypotheses, and reach-versus-depth choices, also read [the outlier-led content and AI playbook](research_notes/outlier-content-ai-playbook.md) and the [Greg Isenberg full-channel screening](research_notes/greg-isenberg-full-channel-screen.md). The channel upload listing has been fully screened; transcript coverage is still incomplete because the caption provider ran out of credits. Treat both files as experiment guidance, not permission to change publishing gates or override the truth and production rules.
+This file is the map. The rules live in `rules/`. Read the rule files named for a job before doing that job. For format research, AI use, viral-content hypotheses, and reach-versus-depth choices, also read [the outlier-led content and AI playbook](research_notes/outlier-content-ai-playbook.md) and the [Greg Isenberg full-channel screening](research_notes/greg-isenberg-full-channel-screen.md). The channel upload listing has been fully screened; transcript coverage is still incomplete; finish it with the fallbacks in `research_notes/transcript-retrieval.md` rather than waiting for credits. Treat both files as experiment guidance, not permission to change publishing gates or override the truth and production rules.
 
 ## Status (update this when it changes)
 
@@ -84,7 +84,7 @@ _daily/<YYYY-MM-DD>/
 ## Rules that hold everywhere
 
 1. Every number comes from our own data or a named source, read that day, and is written in the reel's `facts.md`. A number that fails a sanity check stops the reel: hold it, tell the human the bad value, build a replacement in the same sitting.
-2. The product is shown only as real photos, real footage and real screens. Nothing generated ever stands in for a gecko or the app.
+2. The product is shown only as real photos, real footage and real screens. Nothing generated ever stands in for a gecko or the app. A real gecko that isn't the owner's is allowed when the reel says "Not our gecko" and credits it (`rules/truth-rules.md`).
 3. Other businesses, marketplaces and data sources may be named. Every claim about them is sourced in `facts.md`, and we never knock them. Never put internal business data in a post.
 4. An AI voice never says or implies the product worked for it. Captions end with "AI voiceover".
 5. One ask per reel. The voice and end card give a short address; the caption has the deep link; the Page's first comment has the tagged link.
@@ -93,6 +93,7 @@ _daily/<YYYY-MM-DD>/
 8. Ideas are experiments. Write "idea to try" and name the first test. Do not turn an idea into a rule.
 9. Never post from the wrong account. One browser profile per brand group; check "Post to" every time.
 10. Never read or print secrets. Keys stay in the environment or `.env`.
+11. A tool running out never stops research. If Firecrawl is out of credits or fails, switch to another way of searching and reading the web: WebSearch and WebFetch, Decodo, yt-dlp, direct page fetches, the fallbacks in `research_notes/transcript-retrieval.md`. Say which method gave each number.
 
 Full text: `rules/truth-rules.md`, `rules/cover-rules.md`, `rules/production-rules.md`, `rules/posting-rules.md`, `rules/measuring.md`.
 
