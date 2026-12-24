@@ -100,6 +100,7 @@ You cannot hear the audio. `report.json` gives measured loudness and words per s
 - `captions: false` turns one-word captions off for a shot (end cards, or a card that already shows the line).
 - `unvoiced_numbers`: on-screen numbers the voice does not say, each one true and in facts.md.
 - A photo needs `credit`, or `"own_photo": true` on the shot if the business owns it.
+- A gecko that isn't the owner's shows "Not our gecko" on screen while it is visible, and its clip or photo has a license or permission logged in `credits.md` (`rules/truth-rules.md`).
 
 ## Hand off
 
