@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-23--claude--chinese-model-weekly",
+  "date": "2026-12-23",
+  "author": "claude",
+  "kind": "decision",
+  "status": "verified",
+  "topic": "Owner: 10 reels a week modeled on top Chinese crested gecko posts",
+  "scope": "Geck Inspect reels on Instagram, Facebook, TikTok and YouTube",
+  "window": "Owner request Dec 23 evening Mountain; first batch researched the same evening",
+  "finding": "Owner directive: every week, find the ten best-performing Chinese-language crested gecko breeder posts on our platforms and make our next ten reels from their formats, in English and brand colors, ten new posts a week. First batch in plan/chinese-model/2026-12-23.md. No Chinese breeder-app posts exist on TikTok or YouTube; the top posts are breeders filming their own animals, mostly Douyin reposts on YouTube Shorts (top: 786,136 views, tailless 'frog' crestie). Hatching and eggs dominate. Claude models format only: no borrowed footage, audio, stickers or line-for-line translation; real owner footage only; facts sourced; keeps the 70/20/10 mix.",
+  "limits": "Instagram and Facebook counts not read (provider out of credits; no login used). Four counts are YouTube's rounded display. None of the ten is built: each needs the owner to film a real event (hatch, lay, escape, bite). Event-dependent reels swap to the next-ranked source when the event does not happen. Not causal evidence that these formats will work for us.",
+  "next": "Owner films the shot lists. Claude builds what has footage and uploads reviewed reels to the Drive folder with md5. Weekly Claude cloud task repeats research and briefs. Track lane cn-model at matched age; keep, reshape or drop after four weeks.",
+  "sources": [
+    "plan/chinese-model/README.md",
+    "plan/chinese-model/2026-12-23.md",
+    "plan/chinese-model/sources.jsonl",
+    "https://www.youtube.com/shorts/-Y5XQ9dMQ0U"
+  ],
+  "review_by": "2027-01-20"
+}

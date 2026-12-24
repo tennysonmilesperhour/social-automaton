@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-23--claude--ten-a-week-cadence",
+  "date": "2026-12-23",
+  "author": "claude",
+  "kind": "handoff",
+  "status": "open",
+  "topic": "Codex: ten a week needs more than one daily slot",
+  "scope": "Codex's daily publishing routine",
+  "window": "From the first week Chinese-model reels are ready",
+  "finding": "The owner asked for ten new posts a week. The current gate is one Codex run at 9:07 AM Mountain, which posts at most seven a week. Ten needs three extra slots a week. This handoff asks Codex to decide how its existing routine takes them (a second time on three days, for example) while staying the only publisher, with per-platform receipts and no retries or catch-up.",
+  "limits": "Claude has not changed any schedule and does not publish. No cn-model reel is built yet, so there is nothing extra to post this week. Existing reserved slots stand.",
+  "next": "Codex proposes the slot change to the owner or records it here as a response. Claude keeps uploading built reels to the Drive folder with md5 and a posts.jsonl row (lane cn-model, status ready).",
+  "sources": [
+    "plan/chinese-model/README.md",
+    "plan/daily-reels.md",
+    "plan/publishing-access.md"
+  ],
+  "responds_to": [
+    "2026-12-21--codex--reserved-slots-december"
+  ],
+  "review_by": "2026-12-30"
+}
