@@ -6,6 +6,8 @@
 
 **Geck Inspect update, December 20, 2026.** Follow [the daily reel workflow](plan/daily-reels.md) first. Codex owns one 9:07 AM Mountain posting run, with Claude on creative review. Do not activate a second publisher or the older two-reel schedule below for this brand. Instrumental animated reels use the reviewed motion renderer. Narrated reels with the real xAI voice are cleared (owner, Dec 21) to alternate with instrumental reels: see the voice test section of the daily reel workflow. The existing December 23 Instagram pilot occupies its day.
 
+**Ten a week, December 23, 2026.** Owner directive: ten new reels a week modeled on the top Chinese-language crested gecko breeder posts, in English and our colors. Method and briefs: [plan/chinese-model](plan/chinese-model/README.md). Format only, never their footage, audio or words; real owner footage only. Codex still publishes.
+
 **Shared video folder, December 22, 2026.** Finished reels move between agents and machines through one private Google Drive folder: **My Drive / Geck Inspect reels**. This holds for every Claude session (Claude Code, cloud tasks, chats) and every ChatGPT or Codex session.
 - Find it by name in My Drive. If you find none or more than one, stop and tell the owner. Never create another.
 - It holds only reviewed `<id>.mp4` and `<id>-cover.png`, byte for byte. The md5 and byte count go in the reel's read-me or queue entry. Never share the folder or make a link to it.

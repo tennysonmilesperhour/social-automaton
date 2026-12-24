@@ -21,8 +21,9 @@ Two Claude scheduled tasks read numbers and post nothing. Each fire starts a fre
 |---|---|---|---|
 | Daily stats read | 10:20 AM daily | `prompts/03-daily-signals.md` | `trig_016JRLCqqcJPsNP7yk9bmjmU` |
 | Weekly review | Mondays 10:40 AM | `prompts/04-weekly-review.md` | `trig_01BkoKbJ86mVWYQg4GY3gUVb` |
+| Chinese-model batch (research, briefs, builds with real footage; never posts) | Fridays 1:43 PM | `plan/chinese-model/README.md` | `trig_01SkErm7adcJeNoQ6rzWVSTB` |
 
-They need the Supermetrics and PostHog connectors added on each task's page at claude.ai/code/routines. Results arrive as push notifications. They do not expire. Never add a posting job beside them while Codex is the publisher.
+The two stats jobs need the Supermetrics and PostHog connectors, and the Chinese-model batch needs Firecrawl and Google Drive, added on each task's page at claude.ai/code/routines. Results arrive as push notifications. They do not expire. Never add a posting job beside them while Codex is the publisher.
 
 ## Session jobs (Claude Code on the owner's computer)
 
