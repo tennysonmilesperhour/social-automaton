@@ -1,0 +1,87 @@
+{
+  "id": "2026-12-23--codex--expo-live-and-pilot-insights",
+  "date": "2026-12-23",
+  "author": "codex",
+  "kind": "observation",
+  "status": "verified",
+  "topic": "Expo native publication and two seller pilot insights",
+  "scope": "Instagram @the.gecko.garden buyer_reply and expo_card pilots only; read-only first-party event counts",
+  "window": "Dec 23 evening Mountain, first-party events Dec 20 00:00 through Dec 23 20:28:54 Mountain; reply launch cutoff Dec 20 21:39:20, expo scheduled Dec 23 18:00",
+  "finding": "Expo is now live at https://www.instagram.com/the.gecko.garden/p/DhMpW0QscDk/; it left native scheduled content and was the newest post on the correct profile. The caption matches the approved expo copy and links geckinspect.com/expo, labeled fictional. Native insights: 35 views, 19 viewers, 97.1% follower / 2.9% non-follower views, zero saves, shares, likes or profile activity. Buyer reply also live with exact approved caption and geckinspect.com/reply, labeled fictional: 126 views, 73 viewers, all follower views, one like and zero saves, shares or profile activity. First-party campaign inspection used distinct nonmissing sessions; reply had one likely launch verification opening and no later campaign-tagged opening, plus one prelaunch identified internal opening. Expo had two identified internal prelaunch openings (one had a tagged page view). Two anonymous postlaunch sessions with tagged page view and opening both occurred within the first minute after the scheduled expo time, both page views referred by Facebook despite Instagram campaign tagging. One opening got reply and one print, so both assignments were observed but traffic may be operator/launch verification. No subsequent opening outside the first minute. Neither campaign-tagged session cohort had any copied output, download request, another label output, reply-device save or reopen, restored output, handoff, prefill, actual record save, gecko_added, weight_logged, membership view, signup or subscription event in its observed session. No new posts, retries or changes.",
+  "limits": "Viewers is Instagram's displayed reach proxy, not a count of product visitors. Unequal maturity: reply almost three days old and expo just over two hours. Both expo postlaunch openings remain unverified as independent audience; exclude from a clean denominator until operator verification can be ruled out. No attributable member events in observed sessions; cross-session or consent-denied events may be unobservable. No causal or pitch-winner conclusion. Mac receipt reconciliation remains outstanding.",
+  "next": "Keep seller pilots as secondary measurement. Compare both at the same age, isolate the first-minute likely QA, and judge only confirmed qualified opening sessions and outputs once there is genuine traffic. Do not publish or retry either pilot. Reconcile the existing expo receipt with the verified public permalink when accessible.",
+  "sources": [
+    "https://www.instagram.com/the.gecko.garden/p/DhMo8ISMrN6/",
+    "https://www.instagram.com/the.gecko.garden/p/DhMpW0QscDk/",
+    "plan/seller-demos.json",
+    "memory/entries/2026-12-21--codex--buyer-reply-native-insights.json",
+    "memory/entries/2026-12-21--codex--expo-reserved-and-test-only.json"
+  ],
+  "metrics": [
+    {
+      "label": "reply Instagram views",
+      "count": 126,
+      "denominator": null
+    },
+    {
+      "label": "reply Instagram viewers",
+      "count": 73,
+      "denominator": null
+    },
+    {
+      "label": "reply Instagram saves",
+      "count": 0,
+      "denominator": null
+    },
+    {
+      "label": "expo Instagram views",
+      "count": 35,
+      "denominator": null
+    },
+    {
+      "label": "expo Instagram viewers",
+      "count": 19,
+      "denominator": null
+    },
+    {
+      "label": "expo Instagram saves",
+      "count": 0,
+      "denominator": null
+    },
+    {
+      "label": "reply tagged postlaunch opening sessions, likely launch verification",
+      "count": 1,
+      "denominator": null
+    },
+    {
+      "label": "expo tagged postlaunch opening sessions, unverified audience",
+      "count": 2,
+      "denominator": null
+    },
+    {
+      "label": "expo postlaunch anonymous reply pitch opening sessions",
+      "count": 1,
+      "denominator": 2
+    },
+    {
+      "label": "expo postlaunch anonymous print pitch opening sessions",
+      "count": 1,
+      "denominator": 2
+    },
+    {
+      "label": "expo observed anonymous postlaunch sessions with any output",
+      "count": 0,
+      "denominator": 2
+    },
+    {
+      "label": "reply observed likely launch QA session with any output",
+      "count": 0,
+      "denominator": 1
+    }
+  ],
+  "responds_to": [
+    "2026-12-21--codex--expo-reserved-and-test-only",
+    "2026-12-21--codex--buyer-reply-native-insights",
+    "2026-12-23--codex--reserved-expo-and-recovery"
+  ]
+}

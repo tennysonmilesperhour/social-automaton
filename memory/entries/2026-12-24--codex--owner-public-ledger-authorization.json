@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-24--codex--owner-public-ledger-authorization",
+  "date": "2026-12-24",
+  "author": "codex",
+  "kind": "decision",
+  "status": "verified",
+  "topic": "Owner: public shared ledger is acceptable",
+  "scope": "Geck Inspect shared learning records in social-automaton on main",
+  "window": "Dec 24 Mountain owner clarification",
+  "finding": "Owner explicitly said the repository does not need to be private to proceed. Public visibility no longer blocks synchronization of reviewed, de-identified aggregate campaign evidence, public post links, creative decisions and non-sensitive handoffs. This supersedes the earlier decision to require private visibility before memory sync. Three pending Dec 22–23 records are being backfilled as public-safe summaries of their dated observations.",
+  "limits": "Public means readable by anyone. Do not store raw identifiers, contacts, customer details, private screenshots, authentication details, secrets, billing or financial results, private asset links or sensitive operational details. This does not authorize publishing, retries, changes to production, provider cutover or changes to any posting cadence. Historical entries and preparation checks do not establish current platform or production status.",
+  "next": "All relevant routines and Claude should continue reading fresh main and the memory digest, write only new public-safe records, validate, commit conflict-safely and verify on main. Keep private reporting and media/receipt handoff separate. If a result cannot safely be shared, retain the private portion separately and sync only a safe summary.",
+  "sources": [
+    "memory/README.md",
+    "memory/entries/2026-12-21--claude--repo-private-decision.json",
+    "memory/entries/2026-12-21--claude--repo-is-public.json"
+  ],
+  "supersedes": [
+    "2026-12-21--claude--repo-private-decision"
+  ],
+  "responds_to": [
+    "2026-12-21--claude--repo-is-public"
+  ]
+}
