@@ -1,0 +1,114 @@
+{
+ "id": "gi-cn-diva",
+ "account": "geck-inspect",
+ "lane": "cn-model",
+ "ask": "follow",
+ "voice": "atlas",
+ "tail": 1.0,
+ "cover": {
+  "words": "NO MALE. *STILL EGGS.*",
+  "kicker": "Crested gecko",
+  "bg": "assets/cover.jpg",
+  "focus": [
+   50,
+   45
+  ],
+  "blur": 0,
+  "credit": "Video: @kuzon.the.crestie · Not our gecko"
+ },
+ "shots": [
+  {
+   "lines": [
+    1
+   ],
+   "type": "cover"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "type": "clip",
+   "src": "assets/DRnQhwGkaKY.mp4",
+   "start": 0.5,
+   "credit": "Video: @kuzon.the.crestie · Not our gecko",
+   "crop": [
+    0,
+    0.44,
+    1,
+    0.56
+   ]
+  },
+  {
+   "lines": [
+    3
+   ],
+   "type": "clip",
+   "src": "assets/DRnQhwGkaKY.mp4",
+   "start": 6.0,
+   "credit": "Video: @kuzon.the.crestie · Not our gecko",
+   "crop": [
+    0,
+    0.44,
+    1,
+    0.56
+   ]
+  },
+  {
+   "lines": [
+    4
+   ],
+   "type": "clip",
+   "src": "assets/DRnQhwGkaKY.mp4",
+   "start": 11.0,
+   "credit": "Video: @kuzon.the.crestie · Not our gecko",
+   "crop": [
+    0,
+    0.44,
+    1,
+    0.56
+   ]
+  },
+  {
+   "lines": [
+    5
+   ],
+   "type": "clip",
+   "src": "assets/DRnQhwGkaKY.mp4",
+   "start": 24.6,
+   "credit": "Video: @kuzon.the.crestie · Not our gecko",
+   "crop": [
+    0,
+    0.33,
+    1,
+    0.67
+   ]
+  },
+  {
+   "lines": [
+    6
+   ],
+   "type": "clip",
+   "src": "assets/DRnQhwGkaKY.mp4",
+   "start": 28.5,
+   "credit": "Video: @kuzon.the.crestie · Not our gecko",
+   "crop": [
+    0,
+    0.33,
+    1,
+    0.67
+   ]
+  },
+  {
+   "lines": [
+    7
+   ],
+   "type": "card",
+   "template": "end",
+   "captions": false,
+   "data": {
+    "ask": "Follow for more crestie life",
+    "address": "geckinspect.com"
+   }
+  }
+ ]
+}

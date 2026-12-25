@@ -1,0 +1,77 @@
+{
+  "id": "gi-cn-dinner",
+  "account": "geck-inspect",
+  "lane": "cn-model",
+  "ask": "follow",
+  "file": "gi-cn-dinner.mp4",
+  "md5": "0dd686b57514b154af376b1d10205f2c",
+  "upload_md5": "b295ebec598d6fd9f1edd67b0562cd2e",
+  "cover": "gi-cn-dinner-cover.png",
+  "seconds": 16.03,
+  "size_mb": 11.45,
+  "upload_mb": 7.9,
+  "voice": "eve",
+  "placeholder_voice": false,
+  "ok_to_post": true,
+  "loudness_lufs": -16.0,
+  "true_peak_db": -1.5,
+  "words_per_second": 2.73,
+  "frame0_is_cover": true,
+  "music": null,
+  "timeline": [
+    {
+      "shot": 1,
+      "lines": [
+        1
+      ],
+      "type": "cover",
+      "start": 0.0,
+      "end": 2.333
+    },
+    {
+      "shot": 2,
+      "lines": [
+        2
+      ],
+      "type": "clip",
+      "start": 2.333,
+      "end": 5.267
+    },
+    {
+      "shot": 3,
+      "lines": [
+        3
+      ],
+      "type": "clip",
+      "start": 5.267,
+      "end": 9.033
+    },
+    {
+      "shot": 4,
+      "lines": [
+        4
+      ],
+      "type": "clip",
+      "start": 9.033,
+      "end": 11.9
+    },
+    {
+      "shot": 5,
+      "lines": [
+        5
+      ],
+      "type": "clip",
+      "start": 11.9,
+      "end": 13.267
+    },
+    {
+      "shot": 6,
+      "lines": [
+        6
+      ],
+      "type": "card",
+      "start": 13.267,
+      "end": 16.033
+    }
+  ]
+}

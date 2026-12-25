@@ -1,0 +1,86 @@
+{
+  "id": "gi-cn-diva",
+  "account": "geck-inspect",
+  "lane": "cn-model",
+  "ask": "follow",
+  "file": "gi-cn-diva.mp4",
+  "md5": "6bcb097d6000b93ed0ab7410a9173445",
+  "upload_md5": "1e29bad595a93f7af138471d9e98e984",
+  "cover": "gi-cn-diva-cover.png",
+  "seconds": 20.83,
+  "size_mb": 9.9,
+  "upload_mb": 7.65,
+  "voice": "atlas",
+  "placeholder_voice": false,
+  "ok_to_post": true,
+  "loudness_lufs": -16.1,
+  "true_peak_db": -1.5,
+  "words_per_second": 2.72,
+  "frame0_is_cover": true,
+  "music": null,
+  "timeline": [
+    {
+      "shot": 1,
+      "lines": [
+        1
+      ],
+      "type": "cover",
+      "start": 0.0,
+      "end": 2.867
+    },
+    {
+      "shot": 2,
+      "lines": [
+        2
+      ],
+      "type": "clip",
+      "start": 2.867,
+      "end": 6.3
+    },
+    {
+      "shot": 3,
+      "lines": [
+        3
+      ],
+      "type": "clip",
+      "start": 6.3,
+      "end": 9.467
+    },
+    {
+      "shot": 4,
+      "lines": [
+        4
+      ],
+      "type": "clip",
+      "start": 9.467,
+      "end": 12.467
+    },
+    {
+      "shot": 5,
+      "lines": [
+        5
+      ],
+      "type": "clip",
+      "start": 12.467,
+      "end": 15.267
+    },
+    {
+      "shot": 6,
+      "lines": [
+        6
+      ],
+      "type": "clip",
+      "start": 15.267,
+      "end": 17.967
+    },
+    {
+      "shot": 7,
+      "lines": [
+        7
+      ],
+      "type": "card",
+      "start": 17.967,
+      "end": 20.833
+    }
+  ]
+}

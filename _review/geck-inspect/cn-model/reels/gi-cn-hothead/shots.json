@@ -1,0 +1,75 @@
+{
+ "id": "gi-cn-hothead",
+ "account": "geck-inspect",
+ "lane": "cn-model",
+ "ask": "comment",
+ "voice": "atlas",
+ "tail": 1.0,
+ "cover": {
+  "words": "HOTHEAD OR *PANCAKE?*",
+  "kicker": "Same species",
+  "bg": "assets/cover.jpg",
+  "focus": [
+   50,
+   45
+  ],
+  "blur": 0,
+  "credit": "Video: @sergioasaldana13 · Not our gecko"
+ },
+ "shots": [
+  {
+   "lines": [
+    1
+   ],
+   "type": "cover"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "type": "clip",
+   "src": "assets/DhOMzFmunRg.mp4",
+   "start": 7.0,
+   "credit": "Video: @sergioasaldana13 · Not our gecko"
+  },
+  {
+   "lines": [
+    3
+   ],
+   "type": "clip",
+   "src": "assets/DhOMzFmunRg.mp4",
+   "start": 15.0,
+   "credit": "Video: @sergioasaldana13 · Not our gecko"
+  },
+  {
+   "lines": [
+    4
+   ],
+   "type": "clip",
+   "src": "assets/C8PGvZsviM8.mp4",
+   "start": 42.0,
+   "credit": "Video: @alice_ko_depp · Not our gecko"
+  },
+  {
+   "lines": [
+    5
+   ],
+   "type": "clip",
+   "src": "assets/DhOMzFmunRg.mp4",
+   "start": 16.5,
+   "credit": "Video: @sergioasaldana13 · Not our gecko"
+  },
+  {
+   "lines": [
+    6
+   ],
+   "type": "card",
+   "template": "end",
+   "captions": false,
+   "data": {
+    "ask": "Hothead or pancake?",
+    "address": "geckinspect.com"
+   }
+  }
+ ]
+}

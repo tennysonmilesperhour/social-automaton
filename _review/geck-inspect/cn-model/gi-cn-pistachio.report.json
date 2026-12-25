@@ -1,0 +1,77 @@
+{
+  "id": "gi-cn-pistachio",
+  "account": "geck-inspect",
+  "lane": "cn-model",
+  "ask": "follow",
+  "file": "gi-cn-pistachio.mp4",
+  "md5": "c36673373d40ad62073b9fde07086339",
+  "upload_md5": "c36673373d40ad62073b9fde07086339",
+  "cover": "gi-cn-pistachio-cover.png",
+  "seconds": 14.43,
+  "size_mb": 7.76,
+  "upload_mb": 7.76,
+  "voice": "eve",
+  "placeholder_voice": false,
+  "ok_to_post": true,
+  "loudness_lufs": -16.0,
+  "true_peak_db": -1.6,
+  "words_per_second": 2.76,
+  "frame0_is_cover": true,
+  "music": null,
+  "timeline": [
+    {
+      "shot": 1,
+      "lines": [
+        1
+      ],
+      "type": "cover",
+      "start": 0.0,
+      "end": 1.633
+    },
+    {
+      "shot": 2,
+      "lines": [
+        2
+      ],
+      "type": "clip",
+      "start": 1.633,
+      "end": 5.067
+    },
+    {
+      "shot": 3,
+      "lines": [
+        3
+      ],
+      "type": "clip",
+      "start": 5.067,
+      "end": 7.6
+    },
+    {
+      "shot": 4,
+      "lines": [
+        4
+      ],
+      "type": "clip",
+      "start": 7.6,
+      "end": 9.733
+    },
+    {
+      "shot": 5,
+      "lines": [
+        5
+      ],
+      "type": "clip",
+      "start": 9.733,
+      "end": 11.933
+    },
+    {
+      "shot": 6,
+      "lines": [
+        6
+      ],
+      "type": "card",
+      "start": 11.933,
+      "end": 14.433
+    }
+  ]
+}

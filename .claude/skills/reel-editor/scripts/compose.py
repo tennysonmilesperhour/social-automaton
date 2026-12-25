@@ -124,7 +124,9 @@ def main():
                 print(f"WARN  shot {k + 1}: clip is {dur - have:.1f}s short; its last frame is held")
             split = s.get("box") == "bottom"
             bw, bh = (W, H - SEAM_Y) if split else (W, H)
-            chain = f"[0:v]trim=start={st},setpts=PTS-STARTPTS,fps={FPS},scale={bw}:{bh}:force_original_aspect_ratio=increase,crop={bw}:{bh}:(iw-ow)/2:{'0' if split else '(ih-oh)/2'},tpad=stop_mode=clone:stop_duration=30[v0]"
+            crop = s.get("crop")  # [x, y, w, h] as fractions of the source frame, to drop burned-in text or empty space
+            pre = f"crop=iw*{crop[2]}:ih*{crop[3]}:iw*{crop[0]}:ih*{crop[1]}," if crop else ""
+            chain = f"[0:v]trim=start={st},setpts=PTS-STARTPTS,fps={FPS},{pre}scale={bw}:{bh}:force_original_aspect_ratio=increase,crop={bw}:{bh}:(iw-ow)/2:{'0' if split else '(ih-oh)/2'},tpad=stop_mode=clone:stop_duration=30[v0]"
             inputs = ["-i", src]
             if split:
                 chain += f";color=c={r.brand.get('colors', {}).get('bg', '#090c11')}:s={W}x{H}:r={FPS}[bg];[bg][v0]overlay=0:{SEAM_Y}[v1]"
@@ -132,6 +134,11 @@ def main():
                 cap_moves.append((starts[k], starts[k] + dur))
             else:
                 last = "v0"
+            for n, box in enumerate(s.get("blur") or []):  # [x, y, w, h] fractions of the shot frame: blur burned-in subtitles we can't crop away
+                X, Y = int(bw * box[0]), int(bh * box[1])
+                BW, BH = int(bw * box[2]) // 2 * 2, int(bh * box[3]) // 2 * 2
+                chain += f";[{last}]split[b{n}a][b{n}b];[b{n}b]crop={BW}:{BH}:{X}:{Y},boxblur=28:3[b{n}c];[b{n}a][b{n}c]overlay={X}:{Y}[b{n}]"
+                last = f"b{n}"
             if s.get("overlay"):
                 ov = b / f"seg_{k + 1:02d}_over.mov"
                 spec = {**base, "template": s["overlay"].get("template", "panel"), "data": s["overlay"].get("data", {}),
@@ -141,6 +148,14 @@ def main():
                 inputs += ["-i", ov]
                 chain += f";[{last}][1:v]overlay=0:0[v2]"
                 last = "v2"
+            if s.get("credit"):  # someone else's footage: their handle on screen the whole time it plays
+                from common import FONTS
+                tf = b / f"seg_{k + 1:02d}_credit.txt"
+                tf.write_text(s["credit"], encoding="utf-8")
+                font = (FONTS / "Inter-Bold.otf").as_posix().replace(":", "\\:")
+                chain += (f";[{last}]drawtext=fontfile='{font}':textfile='{tf.as_posix()}':fontsize=38:fontcolor=white:"
+                          f"box=1:boxcolor=0x090c11@0.72:boxborderw=16:x=60:y={int(s.get('credit_y', 250))}[vc]")
+                last = "vc"
             ffmpeg([*inputs, "-filter_complex", chain, "-map", f"[{last}]", "-an", "-frames:v", str(f1 - f0), *ENC, seg])
         segs.append(seg)
         timeline.append({"shot": k + 1, "lines": s["lines"], "type": t, "start": round(f0 / FPS, 3), "end": round(f1 / FPS, 3)})

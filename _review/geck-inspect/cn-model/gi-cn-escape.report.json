@@ -1,0 +1,86 @@
+{
+  "id": "gi-cn-escape",
+  "account": "geck-inspect",
+  "lane": "cn-model",
+  "ask": "follow",
+  "file": "gi-cn-escape.mp4",
+  "md5": "32d2ff84a96cb5cb746472e81639c498",
+  "upload_md5": "78174b0af7e023ec4362f00f86cde365",
+  "cover": "gi-cn-escape-cover.png",
+  "seconds": 18.9,
+  "size_mb": 12.0,
+  "upload_mb": 7.29,
+  "voice": "eve",
+  "placeholder_voice": false,
+  "ok_to_post": true,
+  "loudness_lufs": -16.0,
+  "true_peak_db": -1.5,
+  "words_per_second": 2.85,
+  "frame0_is_cover": true,
+  "music": null,
+  "timeline": [
+    {
+      "shot": 1,
+      "lines": [
+        1
+      ],
+      "type": "cover",
+      "start": 0.0,
+      "end": 1.4
+    },
+    {
+      "shot": 2,
+      "lines": [
+        2
+      ],
+      "type": "clip",
+      "start": 1.4,
+      "end": 4.933
+    },
+    {
+      "shot": 3,
+      "lines": [
+        3
+      ],
+      "type": "clip",
+      "start": 4.933,
+      "end": 7.433
+    },
+    {
+      "shot": 4,
+      "lines": [
+        4
+      ],
+      "type": "clip",
+      "start": 7.433,
+      "end": 9.8
+    },
+    {
+      "shot": 5,
+      "lines": [
+        5
+      ],
+      "type": "clip",
+      "start": 9.8,
+      "end": 13.1
+    },
+    {
+      "shot": 6,
+      "lines": [
+        6
+      ],
+      "type": "clip",
+      "start": 13.1,
+      "end": 16.067
+    },
+    {
+      "shot": 7,
+      "lines": [
+        7
+      ],
+      "type": "card",
+      "start": 16.067,
+      "end": 18.9
+    }
+  ]
+}

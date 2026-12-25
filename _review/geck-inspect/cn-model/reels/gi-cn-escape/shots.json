@@ -1,0 +1,114 @@
+{
+ "id": "gi-cn-escape",
+ "account": "geck-inspect",
+ "lane": "cn-model",
+ "ask": "follow",
+ "voice": "eve",
+ "tail": 1.0,
+ "cover": {
+  "words": "WHEN DID YOU *GET OUT?*",
+  "kicker": "Found on the floor",
+  "bg": "assets/cover.jpg",
+  "focus": [
+   50,
+   45
+  ],
+  "blur": 0,
+  "credit": "Video: @emzoticofficial · Not our gecko"
+ },
+ "shots": [
+  {
+   "lines": [
+    1
+   ],
+   "type": "cover"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "type": "clip",
+   "src": "assets/DL2rIgCRmQg.mp4",
+   "start": 9.5,
+   "credit": "Video: @emzoticofficial · Not our gecko",
+   "crop": [
+    0,
+    0,
+    1,
+    0.6
+   ]
+  },
+  {
+   "lines": [
+    3
+   ],
+   "type": "clip",
+   "src": "assets/DL2rIgCRmQg.mp4",
+   "start": 6.5,
+   "credit": "Video: @emzoticofficial · Not our gecko",
+   "crop": [
+    0,
+    0,
+    1,
+    0.6
+   ]
+  },
+  {
+   "lines": [
+    4
+   ],
+   "type": "clip",
+   "src": "assets/DL2rIgCRmQg.mp4",
+   "start": 14.0,
+   "credit": "Video: @emzoticofficial · Not our gecko",
+   "crop": [
+    0,
+    0,
+    1,
+    0.6
+   ]
+  },
+  {
+   "lines": [
+    5
+   ],
+   "type": "clip",
+   "src": "assets/DL2rIgCRmQg.mp4",
+   "start": 21.0,
+   "credit": "Video: @emzoticofficial · Not our gecko",
+   "crop": [
+    0,
+    0,
+    1,
+    0.6
+   ]
+  },
+  {
+   "lines": [
+    6
+   ],
+   "type": "clip",
+   "src": "assets/DL2rIgCRmQg.mp4",
+   "start": 31.5,
+   "credit": "Video: @emzoticofficial · Not our gecko",
+   "crop": [
+    0,
+    0,
+    1,
+    0.6
+   ]
+  },
+  {
+   "lines": [
+    7
+   ],
+   "type": "card",
+   "template": "end",
+   "captions": false,
+   "data": {
+    "ask": "Follow for more crestie stories",
+    "address": "geckinspect.com"
+   }
+  }
+ ]
+}

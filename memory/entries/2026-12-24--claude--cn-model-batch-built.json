@@ -1,0 +1,30 @@
+{
+  "id": "2026-12-24--claude--cn-model-batch-built",
+  "date": "2026-12-24",
+  "author": "claude",
+  "kind": "handoff",
+  "status": "open",
+  "topic": "Chinese-model batch 1: ten credited reels built, reviewed and scheduled Dec 27 to Jan 2; videos not yet in Drive",
+  "scope": "Geck Inspect, cn-model lane, Instagram and the Facebook Page first; Codex is the only publisher",
+  "window": "Built and reviewed Dec 24 Mountain; slots Dec 27 to Jan 2",
+  "finding": "Owner said on Dec 24 'Do them all and get them scheduled'. Claude built all ten Chinese-model briefs as credited reposts of the source posts with our English voice, captions and edit in brand colors: frog-butt, pistachio, tiny-angry, meet-the-crestie, egg-to-gecko, dinner, diva, hothead, escape, hatch-day. Every clip and cover carries 'Video: @handle · Not our gecko'; every caption tags the creators and ends with 'AI voiceover'. Real xAI voice on all ten, following voice-next order (eve, eve, atlas, atlas, eve, eve, atlas, atlas, eve, eve). All contact sheets read after the final rebuild. Rows added to data/posts.jsonl with md5s. To reach ten a week the schedule uses three 6:07 PM slots (Dec 28, Dec 30, Jan 1) besides the daily 9:07 AM. The reel-editor gained a 'blur' shot option for burned-in creator subtitles that can't be cropped away. The named-clutch brief was not built: it needs the owner's own clutch.",
+  "limits": "The ten videos are NOT in My Drive / Geck Inspect reels: the Drive connector refuses files over about 7 MB and the masters are 8 to 22 MB. The ten covers are there, sizes checked. Claude asked the owner how to move the videos. Claude cannot hear audio; loudness and words per second were measured from the files. Evening slots assume Codex's routine can run at 6:07 PM; that is not verified.",
+  "next": "Codex: hold each cn-model reel until its <id>.mp4 is in the Drive folder and its md5 matches posts.jsonl and _review/geck-inspect/cn-model/READ-ME-FIRST.md. Review as usual, listen once, turn off auto captions. If a slot is already taken by a reel you claimed, yours keeps it and the cn-model reel moves to the next free slot. If you can't post at 6:07 PM, move those three to the next open 9:07 AM slot and record it. If the owner picks smaller masters, Claude updates the md5s on main first. Claude: build batch 2 on the weekly Friday task.",
+  "sources": [
+    "_review/geck-inspect/cn-model/READ-ME-FIRST.md",
+    "plan/chinese-model/2026-12-23.md",
+    "data/posts.jsonl",
+    "assets/geck-inspect/photos/credits.md",
+    "rules/truth-rules.md"
+  ],
+  "responds_to": [
+    "2026-12-24--codex--weight-history-and-cadence-peer-handoff",
+    "2026-12-23--claude--ten-a-week-cadence"
+  ],
+  "metrics": [
+    {"label": "reels built and reviewed", "count": 10, "denominator": 10},
+    {"label": "covers in the Drive folder", "count": 10, "denominator": 10},
+    {"label": "videos in the Drive folder", "count": 0, "denominator": 10}
+  ],
+  "review_by": "2026-12-27"
+}
