@@ -12,3 +12,23 @@ Every photo used in a reel is listed here first. Own photos, or photos the origi
 | motion/8.webp | Illustrative adult crested gecko | No morph claim | Founder | owner-photo-08.webp, same manifest; visual review and SHA-256 verified December 21. |
 | motion/10.webp | Illustrative adult crested gecko | No morph claim | Founder | owner-photo-10.webp, same manifest; visual review and SHA-256 verified December 21. |
 | motion/11.webp | Illustrative adult crested gecko | No morph claim | Founder | owner-photo-11.webp, same manifest; visual review and SHA-256 verified December 21. |
+
+## Video clips from other accounts
+
+Credited reposts (owner, December 24, 2026; `rules/truth-rules.md`). Each clip shows "Video: @handle · Not our gecko" while it plays and the caption tags the creator. If a creator asks, the reel comes down the same day. Update the last column to the posted date.
+
+| Reel | Creator | Platform | Original post | Date used |
+|---|---|---|---|---|
+| gi-cn-frog-butt | @smug_bugs | Instagram | https://www.instagram.com/reel/ChaJ9JwAIPf/ | queued for 2026-12-27 |
+| gi-cn-pistachio | @emzoticofficial | Instagram | https://www.instagram.com/reel/C_i8eZMRsgS/ | queued for 2026-12-28 |
+| gi-cn-tiny-angry | @emzoticofficial | Instagram | https://www.instagram.com/reel/DL4omk_R3_L/ | queued for 2026-12-28 |
+| gi-cn-meet-the-crestie | @alice_ko_depp | Instagram | https://www.instagram.com/reel/C8PGvZsviM8/ | queued for 2026-12-29 |
+| gi-cn-meet-the-crestie | @kuzon.the.crestie | Instagram | https://www.instagram.com/reel/Cg-EGERNYAF/ | queued for 2026-12-29 |
+| gi-cn-egg-to-gecko | @emzoticofficial | Instagram | https://www.instagram.com/reel/DGoHrCtxfa4/ | queued for 2026-12-30 |
+| gi-cn-dinner | @4daexotic | Instagram | https://www.instagram.com/reel/Dc1q_reRAtd/ | queued for 2026-12-30 |
+| gi-cn-dinner | @the_urban_reptile | Instagram | https://www.instagram.com/reel/DbZiwsdtLTX/ | queued for 2026-12-30 |
+| gi-cn-diva | @kuzon.the.crestie | Instagram | https://www.instagram.com/reel/DRnQhwGkaKY/ | queued for 2026-12-31 |
+| gi-cn-hothead | @sergioasaldana13 | Instagram | https://www.instagram.com/reel/DhOMzFmunRg/ | queued for 2027-01-01 |
+| gi-cn-hothead | @alice_ko_depp | Instagram | https://www.instagram.com/reel/C8PGvZsviM8/ | queued for 2027-01-01 |
+| gi-cn-escape | @emzoticofficial | Instagram | https://www.instagram.com/reel/DL2rIgCRmQg/ | queued for 2027-01-01 |
+| gi-cn-hatch-day | @smug_bugs | Instagram | https://www.instagram.com/reel/DXqPzySDTpu/ | queued for 2027-01-02 |

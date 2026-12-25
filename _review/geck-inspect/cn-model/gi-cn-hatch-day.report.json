@@ -1,0 +1,86 @@
+{
+  "id": "gi-cn-hatch-day",
+  "account": "geck-inspect",
+  "lane": "cn-model",
+  "ask": "follow",
+  "file": "gi-cn-hatch-day.mp4",
+  "md5": "402bd49e5d64605e69c127385c3be5b5",
+  "upload_md5": "0473229b97a457de275e55ca882ea6ad",
+  "cover": "gi-cn-hatch-day-cover.png",
+  "seconds": 17.63,
+  "size_mb": 9.0,
+  "upload_mb": 7.79,
+  "voice": "eve",
+  "placeholder_voice": false,
+  "ok_to_post": true,
+  "loudness_lufs": -16.0,
+  "true_peak_db": -1.4,
+  "words_per_second": 3.01,
+  "frame0_is_cover": true,
+  "music": null,
+  "timeline": [
+    {
+      "shot": 1,
+      "lines": [
+        1
+      ],
+      "type": "cover",
+      "start": 0.0,
+      "end": 2.6
+    },
+    {
+      "shot": 2,
+      "lines": [
+        2
+      ],
+      "type": "clip",
+      "start": 2.6,
+      "end": 4.433
+    },
+    {
+      "shot": 3,
+      "lines": [
+        3
+      ],
+      "type": "clip",
+      "start": 4.433,
+      "end": 7.733
+    },
+    {
+      "shot": 4,
+      "lines": [
+        4
+      ],
+      "type": "clip",
+      "start": 7.733,
+      "end": 10.1
+    },
+    {
+      "shot": 5,
+      "lines": [
+        5
+      ],
+      "type": "clip",
+      "start": 10.1,
+      "end": 12.8
+    },
+    {
+      "shot": 6,
+      "lines": [
+        6
+      ],
+      "type": "clip",
+      "start": 12.8,
+      "end": 15.1
+    },
+    {
+      "shot": 7,
+      "lines": [
+        7
+      ],
+      "type": "card",
+      "start": 15.1,
+      "end": 17.633
+    }
+  ]
+}

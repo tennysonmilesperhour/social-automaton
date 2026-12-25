@@ -13,3 +13,7 @@ _daily/*/upload/
 /motion/
 /module-cache/
 /motion-render
+
+# Other creators' frames stay out of this public repo (credited reposts, owner December 24, 2026)
+_review/geck-inspect/cn-model/**/*.jpg
+_review/geck-inspect/cn-model/**/*.png

@@ -1,0 +1,114 @@
+{
+ "id": "gi-cn-egg-to-gecko",
+ "account": "geck-inspect",
+ "lane": "cn-model",
+ "ask": "follow",
+ "voice": "eve",
+ "tail": 1.0,
+ "cover": {
+  "words": "DAY 1 TO *DAY 120*",
+  "kicker": "One crested gecko egg",
+  "bg": "assets/cover.jpg",
+  "focus": [
+   50,
+   55
+  ],
+  "blur": 0,
+  "credit": "Video: @emzoticofficial · Not our gecko"
+ },
+ "shots": [
+  {
+   "lines": [
+    1
+   ],
+   "type": "cover"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "type": "clip",
+   "src": "assets/DGoHrCtxfa4.mp4",
+   "start": 0.0,
+   "credit": "Video: @emzoticofficial · Not our gecko",
+   "crop": [
+    0,
+    0.2,
+    1,
+    0.8
+   ]
+  },
+  {
+   "lines": [
+    3
+   ],
+   "type": "clip",
+   "src": "assets/DGoHrCtxfa4.mp4",
+   "start": 1.9,
+   "credit": "Video: @emzoticofficial · Not our gecko",
+   "crop": [
+    0,
+    0.2,
+    1,
+    0.8
+   ]
+  },
+  {
+   "lines": [
+    4
+   ],
+   "type": "clip",
+   "src": "assets/DGoHrCtxfa4.mp4",
+   "start": 4.0,
+   "credit": "Video: @emzoticofficial · Not our gecko",
+   "crop": [
+    0,
+    0.2,
+    1,
+    0.8
+   ]
+  },
+  {
+   "lines": [
+    5
+   ],
+   "type": "clip",
+   "src": "assets/DGoHrCtxfa4.mp4",
+   "start": 6.0,
+   "credit": "Video: @emzoticofficial · Not our gecko",
+   "crop": [
+    0,
+    0.2,
+    1,
+    0.8
+   ]
+  },
+  {
+   "lines": [
+    6
+   ],
+   "type": "clip",
+   "src": "assets/DGoHrCtxfa4.mp4",
+   "start": 10.4,
+   "credit": "Video: @emzoticofficial · Not our gecko",
+   "crop": [
+    0,
+    0.2,
+    1,
+    0.8
+   ]
+  },
+  {
+   "lines": [
+    7
+   ],
+   "type": "card",
+   "template": "end",
+   "captions": false,
+   "data": {
+    "ask": "Follow for more cresties",
+    "address": "geckinspect.com"
+   }
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+  "id": "gi-cn-hothead",
+  "account": "geck-inspect",
+  "lane": "cn-model",
+  "ask": "comment",
+  "file": "gi-cn-hothead.mp4",
+  "md5": "fe9f7f48a6ffc999407d2111d7fb6276",
+  "upload_md5": "2354ff64569a3ce515681543ba6b52ba",
+  "cover": "gi-cn-hothead-cover.png",
+  "seconds": 16.67,
+  "size_mb": 17.31,
+  "upload_mb": 7.54,
+  "voice": "atlas",
+  "placeholder_voice": false,
+  "ok_to_post": true,
+  "loudness_lufs": -16.1,
+  "true_peak_db": -1.5,
+  "words_per_second": 2.87,
+  "frame0_is_cover": true,
+  "music": null,
+  "timeline": [
+    {
+      "shot": 1,
+      "lines": [
+        1
+      ],
+      "type": "cover",
+      "start": 0.0,
+      "end": 2.6
+    },
+    {
+      "shot": 2,
+      "lines": [
+        2
+      ],
+      "type": "clip",
+      "start": 2.6,
+      "end": 5.767
+    },
+    {
+      "shot": 3,
+      "lines": [
+        3
+      ],
+      "type": "clip",
+      "start": 5.767,
+      "end": 8.667
+    },
+    {
+      "shot": 4,
+      "lines": [
+        4
+      ],
+      "type": "clip",
+      "start": 8.667,
+      "end": 10.133
+    },
+    {
+      "shot": 5,
+      "lines": [
+        5
+      ],
+      "type": "clip",
+      "start": 10.133,
+      "end": 13.6
+    },
+    {
+      "shot": 6,
+      "lines": [
+        6
+      ],
+      "type": "card",
+      "start": 13.6,
+      "end": 16.667
+    }
+  ]
+}

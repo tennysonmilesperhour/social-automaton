@@ -1,0 +1,86 @@
+{
+  "id": "gi-cn-tiny-angry",
+  "account": "geck-inspect",
+  "lane": "cn-model",
+  "ask": "follow",
+  "file": "gi-cn-tiny-angry.mp4",
+  "md5": "03426eab536dc0e57197acf62101d865",
+  "upload_md5": "85adbe967ceec3a6f78265e7690e1dc5",
+  "cover": "gi-cn-tiny-angry-cover.png",
+  "seconds": 16.03,
+  "size_mb": 11.17,
+  "upload_mb": 6.75,
+  "voice": "atlas",
+  "placeholder_voice": false,
+  "ok_to_post": true,
+  "loudness_lufs": -16.1,
+  "true_peak_db": -1.3,
+  "words_per_second": 2.93,
+  "frame0_is_cover": true,
+  "music": null,
+  "timeline": [
+    {
+      "shot": 1,
+      "lines": [
+        1
+      ],
+      "type": "cover",
+      "start": 0.0,
+      "end": 2.033
+    },
+    {
+      "shot": 2,
+      "lines": [
+        2
+      ],
+      "type": "clip",
+      "start": 2.033,
+      "end": 5.167
+    },
+    {
+      "shot": 3,
+      "lines": [
+        3
+      ],
+      "type": "clip",
+      "start": 5.167,
+      "end": 6.867
+    },
+    {
+      "shot": 4,
+      "lines": [
+        4
+      ],
+      "type": "clip",
+      "start": 6.867,
+      "end": 9.367
+    },
+    {
+      "shot": 5,
+      "lines": [
+        5
+      ],
+      "type": "clip",
+      "start": 9.367,
+      "end": 12.3
+    },
+    {
+      "shot": 6,
+      "lines": [
+        6
+      ],
+      "type": "clip",
+      "start": 12.3,
+      "end": 13.267
+    },
+    {
+      "shot": 7,
+      "lines": [
+        7
+      ],
+      "type": "card",
+      "start": 13.267,
+      "end": 16.033
+    }
+  ]
+}

@@ -166,7 +166,8 @@ if (T === "hook" || T === "text") {
   html = `${D.bg ? `<div class="photo ${C.motion ? "drift" : ""}" style="background-image:url('${url(D.bg)}');background-position:${f[0]}% ${f[1]}%;${D.blur ? `filter:blur(${+D.blur}px);inset:-40px;` : ""}"></div><div class="scrim heavy"></div>` : `<div class="glow"></div>`}
     <div id="content" style="top:${D.top || 330}px;bottom:${1920 - (D.bottom || 1590)}px;justify-content:${D.align || "center"}">
     ${kicker}<div class="h fit shadow" id="coverwords" data-max="${D.size || 230}" data-min="120" data-box="940" data-check="words">${rich(D.words)}</div>
-    ${D.sub ? `<div class="sub shadow" style="color:#fff" data-check="sub">${rich(D.sub)}</div>` : ""}</div>`;
+    ${D.sub ? `<div class="sub shadow" style="color:#fff" data-check="sub">${rich(D.sub)}</div>` : ""}</div>
+    ${D.credit ? `<div class="credit" style="top:250px;bottom:auto;font-size:38px;font-weight:700;color:#fff;background:rgba(9,12,17,.72);padding:8px 16px;border-radius:6px">${esc(D.credit)}</div>` : ""}`;
 } else if (T === "end") {
   html = `<div class="glow"></div><div id="content">
     ${B.logo ? `<img class="logo pop" src="${url(B.logo)}">` : ""}

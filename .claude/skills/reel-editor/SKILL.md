@@ -81,7 +81,7 @@ You cannot hear the audio. `report.json` gives measured loudness and words per s
 
 - `lines`: the spoken lines this shot covers. All lines, once each, in order.
 - Shot 1 is `{"type": "cover"}`: the cover held with a slow push while the hook is spoken, hook words whole, no captions.
-- `type: clip`: a video file from `start` seconds, filling the frame, sound dropped. `"box": "bottom"` puts it in the lower part with an `"overlay": {"template": "panel", "data": {...}}` card on top (split layout; captions move to the seam).
+- `type: clip`: a video file from `start` seconds, filling the frame, sound dropped. `"credit": "Video: @handle · Not our gecko"` prints the creator's handle near the top for the whole shot (required for anyone else's footage; `"own_footage": true` for the owner's clips and our screen recordings). `"crop": [x, y, w, h]` (fractions of the source frame) cuts away burned-in text or dead space before scaling. `"blur": [[x, y, w, h]]` (fractions of the finished frame) blurs burned-in subtitles that can't be cropped away without losing the subject. A cover over someone else's frame takes the same `credit` in `cover`. `"box": "bottom"` puts it in the lower part with an `"overlay": {"template": "panel", "data": {...}}` card on top (split layout; captions move to the seam).
 - `type: card`: an animated card. Templates and their data:
 
 | template | data |

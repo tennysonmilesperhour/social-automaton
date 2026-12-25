@@ -78,6 +78,14 @@ def main():
             if not src or not (r.dir / src).is_file():
                 E(f"{where}: clip not found: {src}")
             asset = ("clip", src, round(float(s.get("start", 0)), 1))
+            if not s.get("credit") and not s.get("own_footage"):
+                Wn(f"{where}: clip has no `credit`. Someone else's footage needs \"Video: @handle\" (and \"Not our gecko\" when it isn't ours); "
+                   "set `own_footage: true` for the owner's clips and our own screen recordings")
+            elif s.get("credit") and "@" not in s["credit"]:
+                E(f"{where}: credit {s['credit']!r} must name the creator's handle, e.g. \"Video: @handle · Not our gecko\"")
+            for box in s.get("blur") or []:
+                if len(box) != 4 or not all(0 <= v <= 1 for v in box) or box[0] + box[2] > 1 or box[1] + box[3] > 1:
+                    E(f"{where}: blur box {box!r} must be [x, y, w, h] as fractions inside the frame")
         elif t == "cover":
             asset = ("cover",)
         else:

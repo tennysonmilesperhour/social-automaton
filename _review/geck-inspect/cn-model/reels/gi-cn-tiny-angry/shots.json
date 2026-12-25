@@ -1,0 +1,114 @@
+{
+ "id": "gi-cn-tiny-angry",
+ "account": "geck-inspect",
+ "lane": "cn-model",
+ "ask": "follow",
+ "voice": "atlas",
+ "tail": 1.0,
+ "cover": {
+  "words": "TINY. *FURIOUS.*",
+  "kicker": "Crested gecko hatchling",
+  "bg": "assets/cover.jpg",
+  "focus": [
+   55,
+   45
+  ],
+  "blur": 0,
+  "credit": "Video: @emzoticofficial · Not our gecko"
+ },
+ "shots": [
+  {
+   "lines": [
+    1
+   ],
+   "type": "cover"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "type": "clip",
+   "src": "assets/DL4omk_R3_L.mp4",
+   "start": 7.9,
+   "credit": "Video: @emzoticofficial · Not our gecko",
+   "crop": [
+    0,
+    0,
+    1,
+    0.68
+   ]
+  },
+  {
+   "lines": [
+    3
+   ],
+   "type": "clip",
+   "src": "assets/DL4omk_R3_L.mp4",
+   "start": 3.4,
+   "credit": "Video: @emzoticofficial · Not our gecko",
+   "crop": [
+    0,
+    0,
+    1,
+    0.68
+   ]
+  },
+  {
+   "lines": [
+    4
+   ],
+   "type": "clip",
+   "src": "assets/DL4omk_R3_L.mp4",
+   "start": 15.4,
+   "credit": "Video: @emzoticofficial · Not our gecko",
+   "crop": [
+    0,
+    0,
+    1,
+    0.68
+   ]
+  },
+  {
+   "lines": [
+    5
+   ],
+   "type": "clip",
+   "src": "assets/DL4omk_R3_L.mp4",
+   "start": 12.4,
+   "credit": "Video: @emzoticofficial · Not our gecko",
+   "crop": [
+    0,
+    0,
+    1,
+    0.68
+   ]
+  },
+  {
+   "lines": [
+    6
+   ],
+   "type": "clip",
+   "src": "assets/DL4omk_R3_L.mp4",
+   "start": 18.2,
+   "credit": "Video: @emzoticofficial · Not our gecko",
+   "crop": [
+    0,
+    0,
+    1,
+    0.68
+   ]
+  },
+  {
+   "lines": [
+    7
+   ],
+   "type": "card",
+   "template": "end",
+   "captions": false,
+   "data": {
+    "ask": "Follow for more tiny cresties",
+    "address": "geckinspect.com"
+   }
+  }
+ ]
+}

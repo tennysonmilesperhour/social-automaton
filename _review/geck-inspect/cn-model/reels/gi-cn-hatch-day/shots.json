@@ -1,0 +1,92 @@
+{
+ "id": "gi-cn-hatch-day",
+ "account": "geck-inspect",
+ "lane": "cn-model",
+ "ask": "follow",
+ "voice": "eve",
+ "tail": 1.0,
+ "cover": {
+  "words": "HATCH *DAY*",
+  "kicker": "Crested gecko",
+  "bg": "assets/cover.jpg",
+  "focus": [
+   50,
+   55
+  ],
+  "blur": 0,
+  "credit": "Video: @smug_bugs · Not our gecko"
+ },
+ "shots": [
+  {
+   "lines": [
+    1
+   ],
+   "type": "cover"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "type": "clip",
+   "src": "assets/DXqPzySDTpu.mp4",
+   "start": 2.5,
+   "credit": "Video: @smug_bugs · Not our gecko"
+  },
+  {
+   "lines": [
+    3
+   ],
+   "type": "clip",
+   "src": "assets/DXqPzySDTpu.mp4",
+   "start": 24.0,
+   "credit": "Video: @smug_bugs · Not our gecko"
+  },
+  {
+   "lines": [
+    4
+   ],
+   "type": "clip",
+   "src": "assets/DXqPzySDTpu.mp4",
+   "start": 40.0,
+   "credit": "Video: @smug_bugs · Not our gecko"
+  },
+  {
+   "lines": [
+    5
+   ],
+   "type": "clip",
+   "src": "assets/DXqPzySDTpu.mp4",
+   "start": 53.5,
+   "credit": "Video: @smug_bugs · Not our gecko"
+  },
+  {
+   "lines": [
+    6
+   ],
+   "type": "clip",
+   "src": "assets/DXqPzySDTpu.mp4",
+   "start": 59.8,
+   "credit": "Video: @smug_bugs · Not our gecko",
+   "blur": [
+    [
+     0,
+     0.62,
+     1,
+     0.14
+    ]
+   ]
+  },
+  {
+   "lines": [
+    7
+   ],
+   "type": "card",
+   "template": "end",
+   "captions": false,
+   "data": {
+    "ask": "Follow for more hatch days",
+    "address": "geckinspect.com"
+   }
+  }
+ ]
+}

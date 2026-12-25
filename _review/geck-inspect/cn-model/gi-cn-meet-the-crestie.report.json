@@ -1,0 +1,122 @@
+{
+  "id": "gi-cn-meet-the-crestie",
+  "account": "geck-inspect",
+  "lane": "cn-model",
+  "ask": "follow",
+  "file": "gi-cn-meet-the-crestie.mp4",
+  "md5": "ff8fda13fcd5e2eb141fb226568a81dd",
+  "upload_md5": "7fef5b9d1295d5cda5c726a0d80590ce",
+  "cover": "gi-cn-meet-the-crestie-cover.png",
+  "seconds": 28.83,
+  "size_mb": 21.38,
+  "upload_mb": 7.72,
+  "voice": "atlas",
+  "placeholder_voice": false,
+  "ok_to_post": true,
+  "loudness_lufs": -16.1,
+  "true_peak_db": -1.5,
+  "words_per_second": 3.02,
+  "frame0_is_cover": true,
+  "music": null,
+  "timeline": [
+    {
+      "shot": 1,
+      "lines": [
+        1
+      ],
+      "type": "cover",
+      "start": 0.0,
+      "end": 1.367
+    },
+    {
+      "shot": 2,
+      "lines": [
+        2
+      ],
+      "type": "clip",
+      "start": 1.367,
+      "end": 4.967
+    },
+    {
+      "shot": 3,
+      "lines": [
+        3
+      ],
+      "type": "clip",
+      "start": 4.967,
+      "end": 7.867
+    },
+    {
+      "shot": 4,
+      "lines": [
+        4
+      ],
+      "type": "clip",
+      "start": 7.867,
+      "end": 11.3
+    },
+    {
+      "shot": 5,
+      "lines": [
+        5
+      ],
+      "type": "clip",
+      "start": 11.3,
+      "end": 13.067
+    },
+    {
+      "shot": 6,
+      "lines": [
+        6
+      ],
+      "type": "clip",
+      "start": 13.067,
+      "end": 15.333
+    },
+    {
+      "shot": 7,
+      "lines": [
+        7
+      ],
+      "type": "clip",
+      "start": 15.333,
+      "end": 18.867
+    },
+    {
+      "shot": 8,
+      "lines": [
+        8
+      ],
+      "type": "clip",
+      "start": 18.867,
+      "end": 20.767
+    },
+    {
+      "shot": 9,
+      "lines": [
+        9
+      ],
+      "type": "clip",
+      "start": 20.767,
+      "end": 24.667
+    },
+    {
+      "shot": 10,
+      "lines": [
+        10
+      ],
+      "type": "clip",
+      "start": 24.667,
+      "end": 26.2
+    },
+    {
+      "shot": 11,
+      "lines": [
+        11
+      ],
+      "type": "card",
+      "start": 26.2,
+      "end": 28.833
+    }
+  ]
+}
