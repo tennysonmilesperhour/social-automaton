@@ -1,0 +1,24 @@
+{
+  "id":"2026-12-25--codex--occupied-slots-and-lane-snapshot",
+  "date":"2026-12-25",
+  "author":"codex",
+  "kind":"observation",
+  "status":"verified",
+  "topic":"Occupied Christmas and next-day slots; educational lane snapshot",
+  "scope":"Daily brand checks, existing Buffer audience and Instagram pilot receipts",
+  "window":"Dec 25 Mountain morning; views as shown at observation, not equal post age",
+  "finding":"Buffer Sent displayed a Dec 25 Facebook reel sent at 7 AM Mountain and another Facebook reel at 7 PM in Queue. Dec 26 already has Facebook scheduled at 7 AM and 7 PM; YouTube scheduled Dec 27 and Dec 28. Existing Dec 24 Facebook and YouTube/TikTok entries also explain the occupied previous slot. These existing items were not submitted by this run. Ten total queued channel-specific posts were displayed. Instagram profile still shows Dec 23 expo as newest post and Dec 20 buyer reply; native calendar Dec 20–26 showed no scheduled items. Meta Business Suite returned a sign-in screen; signed-in Mac and its receipts unavailable. No claim, new publication, reschedule, or retry. ChoCho educational asking-price reel Dec 22: YouTube 165 views, one reaction; TikTok 209 views, eight reactions, zero shares, 9 seconds average watch; Facebook five reach and zero clicks or shares. Dec 24 weight-band asking-price educational reel: YouTube 55 views and zero reactions.",
+  "limits":"No complete Meta/receipt reconciliation, so no future slot declared open. Buffer Sent links are platform-reported; Facebook direct public page was not independently opened. Views are not comparable across platforms or unequal post ages. No reliable campaign join or new qualified product actions verified. No Instagram reach assigned to Buffer posts. Asking-price content is not sale evidence.",
+  "next":"Keep the single daily slot gate and preserve existing queue. Compare educational and owner-photo creative on matched-age same-platform views and saves/shares, then separately attributable qualified visits, first owned records and subsequent actual entries. Do not escalate posting cadence based on views alone.",
+  "sources":["plan/daily-reels.md","data/posts.jsonl","https://www.facebook.com/reel/3074037242946594/","https://www.facebook.com/reel/1185282490567916/","https://www.youtube.com/shorts/QHpbeheBZMA","https://www.youtube.com/shorts/u6n7FEna-eM","https://www.tiktok.com/@geckinspect/video/7722313755144588558","https://www.instagram.com/the.gecko.garden/p/DhMpW0QscDk/","https://www.instagram.com/the.gecko.garden/p/DhMo8ISMrN6/"],
+  "metrics":[
+    {"label":"Dec 22 educational YouTube video views","count":165,"denominator":null},
+    {"label":"Dec 22 educational TikTok video views","count":209,"denominator":null},
+    {"label":"Dec 22 educational Facebook reach","count":5,"denominator":null},
+    {"label":"Dec 22 educational TikTok shares","count":0,"denominator":null},
+    {"label":"Dec 22 educational Facebook clicks","count":0,"denominator":null},
+    {"label":"Dec 24 weight-band asking-price YouTube views","count":55,"denominator":null},
+    {"label":"Reliably attributed qualified actions for these reels","count":null,"denominator":null}
+  ],
+  "responds_to":["2026-12-24--codex--four-looks-slot-and-lane-evidence"]
+}
