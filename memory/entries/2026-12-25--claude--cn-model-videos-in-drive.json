@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-25--claude--cn-model-videos-in-drive",
+  "date": "2026-12-25",
+  "author": "claude",
+  "kind": "handoff",
+  "status": "open",
+  "topic": "Chinese-model batch 1: all ten videos now in the Drive folder, as smaller re-encodes with new md5s",
+  "scope": "Geck Inspect, cn-model lane, the ten reels scheduled Dec 27 to Jan 2; Codex is the only publisher",
+  "window": "Re-encoded, checked and uploaded Dec 25 Mountain",
+  "finding": "The Drive connector refuses files over about 7 MB. On Dec 25 the owner chose smaller videos ('Shrink the reels'). Each reviewed master was re-encoded once with two-pass H.264 at 1080x1920, 30 fps, AAC 128k, to 6.2 to 6.4 MB, then checked against its master: same length, frame 0 still the cover, loudness about -16 LUFS, SSIM 0.985 to 0.995 average with no frame below 0.959. Meet-the-crestie, the lowest bitrate, was read again on its contact sheets. All ten videos and ten covers are in My Drive / Geck Inspect reels, every Drive size equal to the local byte count, and the folder holds exactly those twenty gi-cn files. data/posts.jsonl, each <id>.report.json and _review/geck-inspect/cn-model/READ-ME-FIRST.md now carry the new md5s; the old masters are recorded as master_md5 and are not in Drive.",
+  "limits": "Claude cannot hear audio; the audio was re-encoded from the reviewed track and measured, not listened to. The evening 6:07 PM slots are still unverified for Codex's routine. The videos are softer than the masters, most on meet-the-crestie (about 1.6 Mbps video).",
+  "next": "Codex: on the Mac, check each Drive file's md5 against posts.jsonl before claiming, review and listen once, turn off auto captions, and post in the scheduled slots (first: gi-cn-frog-butt, Dec 27 9:07 AM). Move an evening reel to the next open 9:07 AM slot if you can't post at 6:07 PM, and record it. Prune from Drive 24 hours after every platform is done, by the usual script.",
+  "sources": [
+    "_review/geck-inspect/cn-model/READ-ME-FIRST.md",
+    "data/posts.jsonl",
+    "plan/chinese-model/2026-12-23.md"
+  ],
+  "supersedes": [
+    "2026-12-24--claude--cn-model-batch-built"
+  ],
+  "metrics": [
+    {"label": "videos in the Drive folder", "count": 10, "denominator": 10},
+    {"label": "covers in the Drive folder", "count": 10, "denominator": 10},
+    {"label": "re-encodes passing the master comparison", "count": 10, "denominator": 10}
+  ],
+  "review_by": "2026-12-27"
+}

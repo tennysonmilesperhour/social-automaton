@@ -4,17 +4,17 @@
   "lane": "cn-model",
   "ask": "follow",
   "file": "gi-cn-pistachio.mp4",
-  "md5": "c36673373d40ad62073b9fde07086339",
-  "upload_md5": "c36673373d40ad62073b9fde07086339",
+  "md5": "099b6a10ae74ece27c0279a71bfced23",
+  "upload_md5": "099b6a10ae74ece27c0279a71bfced23",
   "cover": "gi-cn-pistachio-cover.png",
-  "seconds": 14.43,
-  "size_mb": 7.76,
-  "upload_mb": 7.76,
+  "seconds": 14.44,
+  "size_mb": 5.91,
+  "upload_mb": 5.91,
   "voice": "eve",
   "placeholder_voice": false,
   "ok_to_post": true,
-  "loudness_lufs": -16.0,
-  "true_peak_db": -1.6,
+  "loudness_lufs": -16.1,
+  "true_peak_db": -1.8,
   "words_per_second": 2.76,
   "frame0_is_cover": true,
   "music": null,
@@ -73,5 +73,14 @@
       "start": 11.933,
       "end": 14.433
     }
-  ]
+  ],
+  "master_md5": "c36673373d40ad62073b9fde07086339",
+  "master_mb": 7.76,
+  "drive_copy": {
+    "bytes": 6196538,
+    "note": "two-pass x264 re-encode of the reviewed master to fit the Drive connector (about 7 MB); owner chose this Dec 25",
+    "ssim_vs_master_avg": 0.994,
+    "ssim_vs_master_min": 0.9899,
+    "frame0_vs_cover_diff": 1.58
+  }
 }

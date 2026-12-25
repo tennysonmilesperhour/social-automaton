@@ -4,12 +4,12 @@
   "lane": "cn-model",
   "ask": "comment",
   "file": "gi-cn-hothead.mp4",
-  "md5": "fe9f7f48a6ffc999407d2111d7fb6276",
-  "upload_md5": "2354ff64569a3ce515681543ba6b52ba",
+  "md5": "e49e6b709eeb2c9569141822f515dd68",
+  "upload_md5": "e49e6b709eeb2c9569141822f515dd68",
   "cover": "gi-cn-hothead-cover.png",
   "seconds": 16.67,
-  "size_mb": 17.31,
-  "upload_mb": 7.54,
+  "size_mb": 6.01,
+  "upload_mb": 6.01,
   "voice": "atlas",
   "placeholder_voice": false,
   "ok_to_post": true,
@@ -73,5 +73,14 @@
       "start": 13.6,
       "end": 16.667
     }
-  ]
+  ],
+  "master_md5": "fe9f7f48a6ffc999407d2111d7fb6276",
+  "master_mb": 17.31,
+  "drive_copy": {
+    "bytes": 6301459,
+    "note": "two-pass x264 re-encode of the reviewed master to fit the Drive connector (about 7 MB); owner chose this Dec 25",
+    "ssim_vs_master_avg": 0.9866,
+    "ssim_vs_master_min": 0.9739,
+    "frame0_vs_cover_diff": 1.67
+  }
 }

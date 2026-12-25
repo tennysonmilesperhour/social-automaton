@@ -4,12 +4,12 @@
   "lane": "cn-model",
   "ask": "follow",
   "file": "gi-cn-diva.mp4",
-  "md5": "6bcb097d6000b93ed0ab7410a9173445",
-  "upload_md5": "1e29bad595a93f7af138471d9e98e984",
+  "md5": "aa660b726797d3437e1f73d72de4ea5f",
+  "upload_md5": "aa660b726797d3437e1f73d72de4ea5f",
   "cover": "gi-cn-diva-cover.png",
-  "seconds": 20.83,
-  "size_mb": 9.9,
-  "upload_mb": 7.65,
+  "seconds": 20.84,
+  "size_mb": 5.96,
+  "upload_mb": 5.96,
   "voice": "atlas",
   "placeholder_voice": false,
   "ok_to_post": true,
@@ -82,5 +82,14 @@
       "start": 17.967,
       "end": 20.833
     }
-  ]
+  ],
+  "master_md5": "6bcb097d6000b93ed0ab7410a9173445",
+  "master_mb": 9.9,
+  "drive_copy": {
+    "bytes": 6248168,
+    "note": "two-pass x264 re-encode of the reviewed master to fit the Drive connector (about 7 MB); owner chose this Dec 25",
+    "ssim_vs_master_avg": 0.9936,
+    "ssim_vs_master_min": 0.9877,
+    "frame0_vs_cover_diff": 1.93
+  }
 }

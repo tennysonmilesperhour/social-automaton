@@ -4,17 +4,17 @@
   "lane": "cn-model",
   "ask": "follow",
   "file": "gi-cn-frog-butt.mp4",
-  "md5": "02234834d4704c2eb9995cce5ff0ea96",
-  "upload_md5": "02234834d4704c2eb9995cce5ff0ea96",
+  "md5": "9780d7bc9d5560b4d8861fcbc52f6b8d",
+  "upload_md5": "9780d7bc9d5560b4d8861fcbc52f6b8d",
   "cover": "gi-cn-frog-butt-cover.png",
-  "seconds": 16.35,
-  "size_mb": 8.98,
-  "upload_mb": 8.98,
+  "seconds": 16.36,
+  "size_mb": 5.93,
+  "upload_mb": 5.93,
   "voice": "eve",
   "placeholder_voice": false,
   "ok_to_post": true,
   "loudness_lufs": -16.1,
-  "true_peak_db": -1.5,
+  "true_peak_db": -1.4,
   "words_per_second": 2.67,
   "frame0_is_cover": true,
   "music": null,
@@ -73,5 +73,14 @@
       "start": 13.467,
       "end": 16.367
     }
-  ]
+  ],
+  "master_md5": "02234834d4704c2eb9995cce5ff0ea96",
+  "master_mb": 8.98,
+  "drive_copy": {
+    "bytes": 6219583,
+    "note": "two-pass x264 re-encode of the reviewed master to fit the Drive connector (about 7 MB); owner chose this Dec 25",
+    "ssim_vs_master_avg": 0.9953,
+    "ssim_vs_master_min": 0.99,
+    "frame0_vs_cover_diff": 1.6
+  }
 }

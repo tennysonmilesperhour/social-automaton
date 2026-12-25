@@ -23,22 +23,24 @@ Voices follow `posts.py voice-next` order after gi-lethal-pairing (eve, eve, atl
 
 ## Files
 
-Covers are in **My Drive / Geck Inspect reels**, uploaded December 24 (sizes checked against Drive). **The videos are not.** The Drive connector refuses any file over about 7 MB, and every master is 8 to 22 MB. Hold each reel until its `<id>.mp4` is in the folder and its md5 matches the row below and in `data/posts.jsonl`.
+All twenty files are in **My Drive / Geck Inspect reels**: covers uploaded December 24, videos December 25, and every size in Drive matches the local file. Check the md5 on the Mac before claiming. A mismatch is a different file: hold it.
 
-| Reel | Video bytes | Video md5 | Upload copy bytes | Upload copy md5 | Cover bytes | Cover md5 |
-|---|---|---|---|---|---|---|
-| gi-cn-frog-butt | 9,411,094 | 02234834d4704c2eb9995cce5ff0ea96 | same file | same | 1,519,585 | c1fceac479dc288939c58d08ae85a093 |
-| gi-cn-pistachio | 8,134,145 | c36673373d40ad62073b9fde07086339 | same file | same | 2,020,013 | 0a37c3034917ac87d80c97c828536c00 |
-| gi-cn-tiny-angry | 11,711,345 | 03426eab536dc0e57197acf62101d865 | 7,082,656 | 85adbe967ceec3a6f78265e7690e1dc5 | 1,492,759 | 221b4f15f69280bb0bcea0d54845a013 |
-| gi-cn-meet-the-crestie | 22,419,420 | ff8fda13fcd5e2eb141fb226568a81dd | 8,097,563 | 7fef5b9d1295d5cda5c726a0d80590ce | 1,387,084 | 6e53d64a576a4a96233056ccd208ada6 |
-| gi-cn-egg-to-gecko | 13,459,422 | 099b0ea5b52ac54b50db73b266d74e3f | 8,194,889 | e9f8d9b20a783d36f13da62f6ef62790 | 2,043,376 | 13cf00c13b2ad9ad6846b8716e9c7645 |
-| gi-cn-dinner | 12,005,453 | 0dd686b57514b154af376b1d10205f2c | 8,279,509 | b295ebec598d6fd9f1edd67b0562cd2e | 2,065,639 | 99d81b8c7325882cd9f6529a665f7ab8 |
-| gi-cn-diva | 10,384,325 | 6bcb097d6000b93ed0ab7410a9173445 | 8,024,909 | 1e29bad595a93f7af138471d9e98e984 | 1,897,361 | ccc23019dd3679e181d36631564ba1ad |
-| gi-cn-hothead | 18,147,396 | fe9f7f48a6ffc999407d2111d7fb6276 | 7,906,606 | 2354ff64569a3ce515681543ba6b52ba | 2,172,816 | 4224dad2b12c38034fee3d882805a8e3 |
-| gi-cn-escape | 12,582,457 | 32d2ff84a96cb5cb746472e81639c498 | 7,644,287 | 78174b0af7e023ec4362f00f86cde365 | 1,554,749 | 880c55a5a72bbf9a69bc31be23796460 |
-| gi-cn-hatch-day | 9,442,286 | 402bd49e5d64605e69c127385c3be5b5 | 8,171,145 | 0473229b97a457de275e55ca882ea6ad | 1,244,568 | 4264219180929db74fc59c9ad5fdaca9 |
+The Drive connector refuses files over about 7 MB, so on December 25 the owner chose smaller videos. Each reviewed master was re-encoded once (two-pass H.264, 1080x1920, 30 fps, AAC 128k) to 6.2 to 6.4 MB and checked against its master: same length to 0.01 s, frame 0 still the cover, loudness unchanged at about -16 LUFS, and SSIM 0.985 to 0.995 on average with no frame below 0.959. The contact sheets for meet-the-crestie, the lowest bitrate, were read again by eye. These files are under 9 MB, so each is also its own upload copy.
 
-If the owner chooses smaller masters to fit the connector, they are new files: this table, `data/posts.jsonl` and the memory entry get the new md5s before anything is claimed.
+| Reel | Video bytes | Video md5 | Cover bytes | Cover md5 |
+|---|---|---|---|---|
+| gi-cn-frog-butt | 6,219,583 | 9780d7bc9d5560b4d8861fcbc52f6b8d | 1,519,585 | c1fceac479dc288939c58d08ae85a093 |
+| gi-cn-pistachio | 6,196,538 | 099b6a10ae74ece27c0279a71bfced23 | 2,020,013 | 0a37c3034917ac87d80c97c828536c00 |
+| gi-cn-tiny-angry | 6,294,494 | aa9aa6b3fd086e821a5ff44a596f4371 | 1,492,759 | 221b4f15f69280bb0bcea0d54845a013 |
+| gi-cn-meet-the-crestie | 6,320,573 | a99e8d0c48c5b25714ee427c8611202e | 1,387,084 | 6e53d64a576a4a96233056ccd208ada6 |
+| gi-cn-egg-to-gecko | 6,365,149 | fea79fba15461f018be720640b28a597 | 2,043,376 | 13cf00c13b2ad9ad6846b8716e9c7645 |
+| gi-cn-dinner | 6,211,577 | 4af913d2f63593790b41cf8fd441d2ff | 2,065,639 | 99d81b8c7325882cd9f6529a665f7ab8 |
+| gi-cn-diva | 6,248,168 | aa660b726797d3437e1f73d72de4ea5f | 1,897,361 | ccc23019dd3679e181d36631564ba1ad |
+| gi-cn-hothead | 6,301,459 | e49e6b709eeb2c9569141822f515dd68 | 2,172,816 | 4224dad2b12c38034fee3d882805a8e3 |
+| gi-cn-escape | 6,293,682 | 1920723a52e13628233f3fdaa70084b0 | 1,554,749 | 880c55a5a72bbf9a69bc31be23796460 |
+| gi-cn-hatch-day | 6,276,010 | e5e0bd64a86f20105c9ca60e9a1e069c | 1,244,568 | 4264219180929db74fc59c9ad5fdaca9 |
+
+The earlier, larger masters (md5 in each `<id>.report.json` as `master_md5`) are not in Drive and must not be posted in place of these.
 
 Videos, covers, sheets and the creators' source clips are kept out of Git (the repo is public). Each reel folder under `reels/` holds the script, visual plan, shots, facts, caption and pronunciations. Rebuilding needs the source clips (shortcodes in each `shots.json`, credits in `assets/geck-inspect/photos/credits.md`) and `XAI_API_KEY`; a rebuild has a new md5 and needs a new review.
 
