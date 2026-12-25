@@ -4,17 +4,17 @@
   "lane": "cn-model",
   "ask": "follow",
   "file": "gi-cn-escape.mp4",
-  "md5": "32d2ff84a96cb5cb746472e81639c498",
-  "upload_md5": "78174b0af7e023ec4362f00f86cde365",
+  "md5": "1920723a52e13628233f3fdaa70084b0",
+  "upload_md5": "1920723a52e13628233f3fdaa70084b0",
   "cover": "gi-cn-escape-cover.png",
   "seconds": 18.9,
-  "size_mb": 12.0,
-  "upload_mb": 7.29,
+  "size_mb": 6.0,
+  "upload_mb": 6.0,
   "voice": "eve",
   "placeholder_voice": false,
   "ok_to_post": true,
   "loudness_lufs": -16.0,
-  "true_peak_db": -1.5,
+  "true_peak_db": -1.6,
   "words_per_second": 2.85,
   "frame0_is_cover": true,
   "music": null,
@@ -82,5 +82,14 @@
       "start": 16.067,
       "end": 18.9
     }
-  ]
+  ],
+  "master_md5": "32d2ff84a96cb5cb746472e81639c498",
+  "master_mb": 12.0,
+  "drive_copy": {
+    "bytes": 6293682,
+    "note": "two-pass x264 re-encode of the reviewed master to fit the Drive connector (about 7 MB); owner chose this Dec 25",
+    "ssim_vs_master_avg": 0.9933,
+    "ssim_vs_master_min": 0.9874,
+    "frame0_vs_cover_diff": 1.61
+  }
 }

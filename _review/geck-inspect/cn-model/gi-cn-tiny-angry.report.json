@@ -4,17 +4,17 @@
   "lane": "cn-model",
   "ask": "follow",
   "file": "gi-cn-tiny-angry.mp4",
-  "md5": "03426eab536dc0e57197acf62101d865",
-  "upload_md5": "85adbe967ceec3a6f78265e7690e1dc5",
+  "md5": "aa9aa6b3fd086e821a5ff44a596f4371",
+  "upload_md5": "aa9aa6b3fd086e821a5ff44a596f4371",
   "cover": "gi-cn-tiny-angry-cover.png",
-  "seconds": 16.03,
-  "size_mb": 11.17,
-  "upload_mb": 6.75,
+  "seconds": 16.04,
+  "size_mb": 6.0,
+  "upload_mb": 6.0,
   "voice": "atlas",
   "placeholder_voice": false,
   "ok_to_post": true,
-  "loudness_lufs": -16.1,
-  "true_peak_db": -1.3,
+  "loudness_lufs": -16.2,
+  "true_peak_db": -1.4,
   "words_per_second": 2.93,
   "frame0_is_cover": true,
   "music": null,
@@ -82,5 +82,14 @@
       "start": 13.267,
       "end": 16.033
     }
-  ]
+  ],
+  "master_md5": "03426eab536dc0e57197acf62101d865",
+  "master_mb": 11.17,
+  "drive_copy": {
+    "bytes": 6294494,
+    "note": "two-pass x264 re-encode of the reviewed master to fit the Drive connector (about 7 MB); owner chose this Dec 25",
+    "ssim_vs_master_avg": 0.9927,
+    "ssim_vs_master_min": 0.9594,
+    "frame0_vs_cover_diff": 1.55
+  }
 }

@@ -4,17 +4,17 @@
   "lane": "cn-model",
   "ask": "follow",
   "file": "gi-cn-hatch-day.mp4",
-  "md5": "402bd49e5d64605e69c127385c3be5b5",
-  "upload_md5": "0473229b97a457de275e55ca882ea6ad",
+  "md5": "e5e0bd64a86f20105c9ca60e9a1e069c",
+  "upload_md5": "e5e0bd64a86f20105c9ca60e9a1e069c",
   "cover": "gi-cn-hatch-day-cover.png",
-  "seconds": 17.63,
-  "size_mb": 9.0,
-  "upload_mb": 7.79,
+  "seconds": 17.64,
+  "size_mb": 5.99,
+  "upload_mb": 5.99,
   "voice": "eve",
   "placeholder_voice": false,
   "ok_to_post": true,
   "loudness_lufs": -16.0,
-  "true_peak_db": -1.4,
+  "true_peak_db": -1.6,
   "words_per_second": 3.01,
   "frame0_is_cover": true,
   "music": null,
@@ -82,5 +82,14 @@
       "start": 15.1,
       "end": 17.633
     }
-  ]
+  ],
+  "master_md5": "402bd49e5d64605e69c127385c3be5b5",
+  "master_mb": 9.0,
+  "drive_copy": {
+    "bytes": 6276010,
+    "note": "two-pass x264 re-encode of the reviewed master to fit the Drive connector (about 7 MB); owner chose this Dec 25",
+    "ssim_vs_master_avg": 0.9952,
+    "ssim_vs_master_min": 0.9915,
+    "frame0_vs_cover_diff": 1.37
+  }
 }
