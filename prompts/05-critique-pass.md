@@ -13,6 +13,8 @@ Watch our own posts from the last 3 days as a viewer sees them, on each platform
 
 You cannot hear the audio. Say so in the write-up, and give the measured loudness and pace instead.
 
+For each reel that has a `story.txt`, say where its feeling map held or broke in the cut, and where the platform shows a retention graph, which line was playing at the biggest drop (`research_notes/storytelling-playbook.md`, "How we will know").
+
 Write, in `stats/critique-<date>.md`:
 
 - **Keep:** what is good. Leave it alone.

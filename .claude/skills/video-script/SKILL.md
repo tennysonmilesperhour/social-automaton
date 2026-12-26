@@ -16,6 +16,7 @@ Before writing, read: the account's notes file (`businesses/<account>.md`), `rul
 1. **Facts sheet.** Read tonight's real numbers from our own public pages or a named source. Write `facts.md`: each claim, its value, where it was read, when. No fact, no line. If a number fails a sanity check (a price ten times its neighbours, a count of 0), stop: hold the reel, tell the human the bad value, pick another subject from the plan.
 2. **Follower test.** One sentence: why would someone who follows this account be glad to see this today? If you cannot write it, change the subject.
 3. **Pick the shape.** See `references/shapes.md`. Story (something happens, a turn, a payoff) or lesson (a surprising fact, why, what to do).
+3a. **Story card** (Story shape, and any lesson that can be told through one subject). See `references/story.md`. Write `story.txt`: who, wants, against, feelings, change, then the beat chain tagged setup, but, so, payoff. The hooks come from this card, not before it. An idea to try from the Dec 25 storytelling playbook; its first test is in `research_notes/storytelling-playbook.md`.
 4. **Five hooks.** See `references/hooks.md`. Different shapes, not five rewordings. Check the last two hook shapes this account ran: the same shape runs at most twice in a row.
 5. **Three drafts** from the three best hooks. One spoken line per line. 8 to 40 seconds. Shorter wins.
 6. **Check and score** each draft:
@@ -25,6 +26,7 @@ Before writing, read: the account's notes file (`businesses/<account>.md`), `rul
    - `script.txt`: the spoken lines
    - `visual.txt`: first line `cover: <2 to 5 big words> over <the real picture>`, then one line per spoken line saying exactly what is on screen
    - `facts.md`
+   - `story.txt`: the story card and tagged beats, when step 3a applied. The four checks at its bottom are filled after reel-editor builds.
    - `caption.txt`: the caption with the exact deep page link, hashtags, and "AI voiceover" as the last words
    - `hooks.txt`: two spare hooks, for a follow-up or a re-cut
    - a first `shots.json` for reel-editor (see its SKILL.md)
