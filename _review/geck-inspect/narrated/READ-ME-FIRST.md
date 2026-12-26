@@ -30,8 +30,7 @@ Open points for the reviewer:
 Open points for the reviewer:
 - The 1994 shot is a pet among leaves in a vivarium, labeled only "1994: found alive". It does not claim to be the island. Swap it if you have real wild footage with a credit.
 - Captions are burned in. Turn off automatic captions at upload.
-- Not claimed. Posts row dated 2027-01-09 09:07, after the batch-2 cn-model proposals, only as a proposal; Codex picks the day.
-- Voice test: with batch 2 in the table this reel is slot 17, an eve turn, and it is atlas. Post it after the next two eve reels to keep the 20 posts at 10 and 10.
+- Held for the voice-test order only (Dec 26). With batch 2 in, the next two turns are eve and this reel is atlas. Once two eve narrated reels are in `data/posts.jsonl`, set this row back to `built`, dated after them: it takes slot 19, an atlas turn, and the 20 posts end at 10 and 10. Not claimed; Codex picks the day.
 
 ## Files
 
