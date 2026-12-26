@@ -4,6 +4,8 @@ Pick one shape per reel. Mixing them is how reels run long.
 
 ## Story
 
+Fill the story card in `story.md` first. The beats below are the card's chain in reel form.
+
 1. Hook: the moment of highest stakes, or the question.
 2. Set-up: one line. Who or what, and what they wanted.
 3. Turn: "but", "until", "then". The thing nobody expected. It lands on its own line, and the picture cuts to its subject as the line starts.

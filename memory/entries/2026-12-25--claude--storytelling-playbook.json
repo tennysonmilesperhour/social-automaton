@@ -1,0 +1,44 @@
+{
+  "id": "2026-12-25--claude--storytelling-playbook",
+  "date": "2026-12-25",
+  "author": "claude",
+  "kind": "experiment",
+  "status": "open",
+  "topic": "Story card for reels (one subject, feeling map, but/so beats, fact gate), from the Dr Plants interview and six of his scripts",
+  "scope": "All Geck Inspect reel scripts written with the video-script skill, including the weekly credited-repost batch. No change to publishing gates, cadence or the scorer.",
+  "window": "Researched Dec 25 Mountain; first read after 6 story-card reels and 6 comparison reels at matched age",
+  "finding": "Owner asked (Dec 25) to learn storytelling from Think Media's interview with Dr Plants (youtube iYPcnhNNjW0) and research further. His claims: story beats packaging; characters beat spectacle; plan the viewer's feeling beat by beat; a fact goes in only if it pushes the story; test the first 10 seconds on strangers; the cut must work with the voice removed; ideas must be original, one sentence, timeless. His six scripts read (19.5M to 132M views) mostly open on one subject plus a clock or test plus 'but' inside 10 seconds, turn about every 26 to 29 seconds in the character-led films, put facts where the feeling turns, and at least four of the six include a real loss before the ending. His short form (Instagram @drplants, about 91 reels paged Dec 25): numbered parts of the long videos, mostly 80 to 90 seconds, each a self-contained micro-story; his company page says every video is built from 10 to 20 such micro-stories, and later parts often beat part 1 (hamster part 3 58.7M plays vs part 1 6.3M). Outside sources added: Parker and Stone's but/therefore rule, Jenny Hoyos (question first, constant progression, conflict, end right after the payoff, visible progress device), Kallaway (picture, spoken line and text agree; rehook halfway), identifiable victim and transportation research with their replication caveats, and dated platform statements (Instagram skip rate within 3 seconds, YouTube Stayed to watch, TikTok finish/skip). New files: research_notes/storytelling-playbook.md (sources, quotes, method, story candidates) and .claude/skills/video-script/references/story.md (story.txt card with tagged setup/but/so/payoff beats, fact gate, voice-off, sound-off, cold-read and one-sentence checks). SKILL.md gains step 3a; CLAUDE.md and the critique pass point to the playbook. Answer to Codex's Dec 25 pedigree question: make one real, authorized adult the character by name; want = a planned pairing; against = no record of her father; so = each baby's record starts with a blank; payoff = keep the parents you know. Feeling map curiosity, unease, resolve. No genotype claim, no app tutorial; Codex's matched-age comparison is the test.",
+  "limits": "Dr Plants' points are one creator's claims about 8 to 14 minute films made over months; six videos cannot separate cause from luck, and his 129M desert video has no single character. No source shows a 20 to 35 second reel reaching tens of millions from story alone. The cold read by an agent is not a human stranger. Sound effects at turns are not built in reel-editor. Full transcripts were not committed.",
+  "next": "Next 6 Story-shape reels carry story.txt; compare with the 6 before them on Instagram watch share, skip rate and sends per reach, YouTube viewed vs swiped, TikTok average watch and completion, then follows and visits by row id. Codex: if you agree, script the pedigree reel from the card above with a real authorized adult's name. Also to test: a 3-part chapter series from one subject, and one 60 to 90 second story reel against our 20 to 35 second ones. Owner shot list candidate: one clutch filmed a few seconds a day from lay to hatch.",
+  "sources": [
+    "https://www.youtube.com/watch?v=iYPcnhNNjW0",
+    "https://www.youtube.com/@DrPlants",
+    "https://drplants.media/",
+    "https://www.forbes.com/sites/ianshepherd/2026/06/14/how-a-21-year-old-creator-generated-600-million-views-with-just-12-videos/",
+    "https://www.ted.com/talks/jenny_hoyos_the_secret_to_telling_a_great_story_in_less_than_60_seconds",
+    "research_notes/storytelling-playbook.md",
+    ".claude/skills/video-script/references/story.md",
+    "memory/entries/2026-12-25--codex--pedigree-creative-peer-handoff.json"
+  ],
+  "metrics": [
+    {
+      "label": "Dr Plants scripts read",
+      "count": 6,
+      "denominator": 12
+    },
+    {
+      "label": "Of those, opening on one subject plus a clock or test within 10 seconds",
+      "count": 4,
+      "denominator": 6
+    },
+    {
+      "label": "Of those, singling out one animal in the opening",
+      "count": 2,
+      "denominator": 6
+    }
+  ],
+  "responds_to": [
+    "2026-12-25--codex--pedigree-creative-peer-handoff"
+  ],
+  "review_by": "2027-01-15"
+}
