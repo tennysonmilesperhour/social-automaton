@@ -1,0 +1,25 @@
+Story card (first test of the Dec 25 storytelling playbook, story candidate 1)
+
+who:      the crested gecko as a species, shown as one of the owner's own adults on screen
+wants:    to be found again before science writes it off (clock: 1866, then 1993, then 1994)
+against:  it vanished from the scientific record; in 1993 two experts said it might be extinct
+feelings: curiosity > loss > surprise
+change:   the pet on your shelf is a species science nearly lost
+
+Beats (one per script line), rewritten Dec 26 after the cold read
+setup   1  Scientists thought crested geckos were extinct.                 (hook: "How? Mine is right here.")
+but     2  They were named in 1866, then vanished from the record.         (clock starts, loss)
+so      3  In 1993, two reptile experts said they might be gone.           (lowest point)
+but     4  One year later, a team found them alive on the Isle of Pines.  (turn: surprise)
+payoff  5  Now they're one of the most popular pet lizards in the world.   (change)
+ask     6  Follow for more crestie stories.
+
+Last line written first: line 5. The year shows on screen as the clock: 1866, 1993, 1994, today.
+Fact gate: 1866 opens the next problem (where did it go?); 1993 raises the stakes; Isle of Pines explains where the turn happened. IUCN Vulnerable stays in the caption.
+Not a single named animal: the playbook's own limit. The species is the subject; one gecko carries it on screen. A crowd with no face would be a setting, so every shot is one gecko.
+
+Checks after the build (filled after reel-editor ran)
+voice off: passes on the sheets. Cover words, year labels (1866, 1993, 1994, Today) and the burned-in captions carry the story with no sound.
+sound off: not checked by ear. Claude cannot hear audio. Measured only: -16.1 LUFS, peak -1.2 dBTP, 2.8 words a second. The owner or Codex should listen once.
+cold read: a fresh agent (not a person) read the first build's sheets and script only. It said it would swipe at line 2, when the gecko left the screen for a dark date card; "Missing" on a gecko that is plainly there confused it; the video never said "crested gecko"; "Bauer and Sadlier" and "Isle of Pines" meant nothing to it. Fixed on Dec 26: every line now keeps a gecko on screen, the years ride as labels, line 1 names the species, the names moved to the caption, and line 4 adds "in New Caledonia". Still open: the 1994 shot is a pet in a vivarium, not the wild island. The rewrite was not cold-read again.
+one sentence: the cold reader's own words: "Scientists thought this gecko was extinct, then a team found it alive on an island in 1994, and now it's a really popular pet." That matches the change on the card.
