@@ -12,6 +12,11 @@ Every photo used in a reel is listed here first. Own photos, or photos the origi
 | motion/8.webp | Illustrative adult crested gecko | No morph claim | Founder | owner-photo-08.webp, same manifest; visual review and SHA-256 verified December 21. |
 | motion/10.webp | Illustrative adult crested gecko | No morph claim | Founder | owner-photo-10.webp, same manifest; visual review and SHA-256 verified December 21. |
 | motion/11.webp | Illustrative adult crested gecko | No morph claim | Founder | owner-photo-11.webp, same manifest; visual review and SHA-256 verified December 21. |
+| _review/geck-inspect/narrated/gi-extinct-1994/assets/cover.jpg | Illustrative adult crested gecko | No morph claim | Founder | owner-photo-12.webp, same manifest, converted to JPEG; SHA-256 verified December 25. |
+| _review/geck-inspect/narrated/gi-extinct-1994/assets/vanished.jpg | Illustrative adult crested gecko | No morph claim | Founder | owner-photo-06.webp, same manifest, converted to JPEG; SHA-256 verified December 25. |
+| _review/geck-inspect/narrated/gi-extinct-1994/assets/possibly.jpg | Illustrative adult crested gecko | No morph claim | Founder | owner-photo-13.webp, same manifest, converted to JPEG; SHA-256 verified December 26. |
+| _review/geck-inspect/narrated/gi-extinct-1994/assets/found.jpg | Illustrative adult crested gecko | No morph claim | Founder | owner-photo-09.webp, same manifest, converted to JPEG; SHA-256 verified December 25. |
+| _review/geck-inspect/narrated/gi-extinct-1994/assets/today.jpg | Illustrative adult crested gecko | No morph claim | Founder | owner-photo-18.webp, same manifest, converted to JPEG; SHA-256 verified December 25. |
 
 ## Video clips from other accounts
 
