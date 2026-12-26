@@ -1,0 +1,87 @@
+{
+ "id": "gi-cn-upside-down",
+ "account": "geck-inspect",
+ "lane": "cn-model",
+ "ask": "follow",
+ "voice": "eve",
+ "tail": 1.0,
+ "cover": {
+  "words": "DINNER, *UPSIDE DOWN*",
+  "kicker": "Crested gecko",
+  "bg": "assets/cover.jpg",
+  "focus": [
+   50,
+   45
+  ],
+  "blur": 0,
+  "credit": "Video: @mi_and_geckos · Not our gecko"
+ },
+ "shots": [
+  {
+   "lines": [
+    1
+   ],
+   "type": "cover"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "type": "clip",
+   "src": "assets/mi_7546579568644066565.mp4",
+   "start": 3.0,
+   "credit": "Video: @mi_and_geckos · Not our gecko"
+  },
+  {
+   "lines": [
+    3
+   ],
+   "type": "clip",
+   "src": "assets/mi_7546579568644066565.mp4",
+   "start": 9.0,
+   "credit": "Video: @mi_and_geckos · Not our gecko"
+  },
+  {
+   "lines": [
+    4
+   ],
+   "type": "clip",
+   "src": "assets/mi_7561821217024445703.mp4",
+   "start": 0.2,
+   "credit": "Video: @mi_and_geckos · Not our geckos",
+   "crop": [
+    0,
+    0.125,
+    1,
+    0.75
+   ]
+  },
+  {
+   "lines": [
+    5
+   ],
+   "type": "clip",
+   "src": "assets/mi_7561821217024445703.mp4",
+   "start": 7.4,
+   "credit": "Video: @mi_and_geckos · Not our geckos",
+   "crop": [
+    0,
+    0.125,
+    1,
+    0.75
+   ]
+  },
+  {
+   "lines": [
+    6
+   ],
+   "type": "card",
+   "template": "end",
+   "captions": false,
+   "data": {
+    "ask": "Follow for more crestie life",
+    "address": "geckinspect.com"
+   }
+  }
+ ]
+}

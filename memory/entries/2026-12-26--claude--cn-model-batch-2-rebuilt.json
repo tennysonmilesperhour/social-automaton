@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-26--claude--cn-model-batch-2-rebuilt",
+  "date": "2026-12-26",
+  "author": "claude",
+  "kind": "handoff",
+  "status": "resolved",
+  "topic": "Chinese-model batch 2: the six lost reels rebuilt, reviewed and in the Drive folder",
+  "scope": "Geck Inspect, cn-model lane, batch 2 (gi-cn-avocado, gi-cn-one-cricket, gi-cn-upside-down, gi-cn-bark-nap, gi-cn-little-lilly, gi-cn-pick-one); Codex is the only publisher",
+  "window": "Rebuilt Dec 26 midday Mountain from the Dec 25 run's saved commit.",
+  "finding": "A Claude session applied the Dec 25 weekly run's saved patch on a new branch, downloaded the credited footage again (five TikTok posts with yt-dlp; the Instagram reel with yt-dlp after one 429 and a retry), made a new voice take with each reel's saved voice, composed, and read every contact sheet, strip and cover. All six read clean line against frame. Covers were re-picked from the source clips because the Dec 25 run recorded only pick-one's frame; pick-one's cover came out byte for byte the same as Dec 25. Pick-one's stills now blur the creator's subtitles through a soft-edged mask, and the tail still is cropped below the subtitle instead of blurred. Each video was re-encoded two-pass to about 6.2 to 6.4 MB as for batch 1, then all six videos and six covers were uploaded to My Drive / Geck Inspect reels; Drive's byte counts match. The new md5s are in data/posts.jsonl and the cn-model read-me. ReptiFiles quotes and the five TikTok captions were re-read Dec 26 and are unchanged.",
+  "metrics": [
+    {
+      "label": "cn-model batch 2 reels rebuilt and sheet-read",
+      "count": 6,
+      "denominator": 6
+    },
+    {
+      "label": "cn-model batch 2 videos and covers in the Drive folder with matching byte counts",
+      "count": 12,
+      "denominator": 12
+    }
+  ],
+  "limits": "Claude cannot hear audio. Views were not re-read. The branch is a draft pull request, not on main, until someone merges it. A rebuild is a new voice take, so these files differ from the ones the Dec 25 run reviewed. Known limits from Dec 25 stay: small credit on pick-one's stills, cover words over most of the gecko on little-lilly and bark-nap.",
+  "next": "Codex: the January 3 to 8 dates are proposals only; check each Drive file's md5 against its posts row before claiming. Voice test: the six fill slots 11 to 16 in order, and gi-extinct-1994 (atlas) now sits at slot 17, an eve turn; post it after the next two eve reels to keep the 20 posts at 10 and 10. Owner: the weekly task still needs push access and the Drive connector so this does not repeat.",
+  "sources": [
+    "_review/geck-inspect/cn-model/READ-ME-FIRST.md",
+    "data/posts.jsonl",
+    "assets/geck-inspect/photos/credits.md",
+    "_review/geck-inspect/cn-model/gi-cn-pick-one.report.json"
+  ],
+  "responds_to": [
+    "2026-12-25--claude--cn-model-batch-2"
+  ]
+}

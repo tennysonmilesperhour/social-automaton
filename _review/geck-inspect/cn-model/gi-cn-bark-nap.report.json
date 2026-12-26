@@ -1,0 +1,76 @@
+{
+  "id": "gi-cn-bark-nap",
+  "account": "geck-inspect",
+  "lane": "cn-model",
+  "ask": "follow",
+  "file": "gi-cn-bark-nap.mp4",
+  "md5": "7fa32db1f9ab1f6dd3772e69f9b10cd7",
+  "upload_md5": "7fa32db1f9ab1f6dd3772e69f9b10cd7",
+  "cover": "gi-cn-bark-nap-cover.png",
+  "seconds": 15.7,
+  "size_mb": 5.95,
+  "upload_mb": 5.95,
+  "voice": "eve",
+  "placeholder_voice": false,
+  "ok_to_post": true,
+  "loudness_lufs": -16.0,
+  "true_peak_db": -1.5,
+  "words_per_second": 3.06,
+  "frame0_is_cover": true,
+  "music": null,
+  "timeline": [
+    {
+      "shot": 1,
+      "lines": [
+        1
+      ],
+      "type": "cover",
+      "start": 0.0,
+      "end": 2.567
+    },
+    {
+      "shot": 2,
+      "lines": [
+        2
+      ],
+      "type": "clip",
+      "start": 2.567,
+      "end": 5.733
+    },
+    {
+      "shot": 3,
+      "lines": [
+        3
+      ],
+      "type": "clip",
+      "start": 5.733,
+      "end": 9.933
+    },
+    {
+      "shot": 4,
+      "lines": [
+        4
+      ],
+      "type": "clip",
+      "start": 9.933,
+      "end": 13.067
+    },
+    {
+      "shot": 5,
+      "lines": [
+        5
+      ],
+      "type": "card",
+      "start": 13.067,
+      "end": 15.7
+    }
+  ],
+  "master_md5": "37eb5222dec5488bbdf5482447820a9f",
+  "master_mb": 8.98,
+  "drive_copy": {
+    "bytes": 6242046,
+    "note": "two-pass x264 re-encode of the reviewed master to fit the Drive connector (about 7 MB), as for batch 1; rebuilt Dec 26 from the Dec 25 patch",
+    "ssim_vs_master_avg": 0.9945,
+    "ssim_vs_master_min": 0.9894
+  }
+}

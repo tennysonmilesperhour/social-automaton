@@ -1,0 +1,85 @@
+{
+  "id": "gi-cn-little-lilly",
+  "account": "geck-inspect",
+  "lane": "cn-model",
+  "ask": "follow",
+  "file": "gi-cn-little-lilly.mp4",
+  "md5": "f79ff7012c3e3796866811e4d87c44c5",
+  "upload_md5": "f79ff7012c3e3796866811e4d87c44c5",
+  "cover": "gi-cn-little-lilly-cover.png",
+  "seconds": 17.3,
+  "size_mb": 6.01,
+  "upload_mb": 6.01,
+  "voice": "atlas",
+  "placeholder_voice": false,
+  "ok_to_post": true,
+  "loudness_lufs": -16.2,
+  "true_peak_db": -1.5,
+  "words_per_second": 3.25,
+  "frame0_is_cover": true,
+  "music": null,
+  "timeline": [
+    {
+      "shot": 1,
+      "lines": [
+        1
+      ],
+      "type": "cover",
+      "start": 0.0,
+      "end": 2.667
+    },
+    {
+      "shot": 2,
+      "lines": [
+        2
+      ],
+      "type": "clip",
+      "start": 2.667,
+      "end": 5.267
+    },
+    {
+      "shot": 3,
+      "lines": [
+        3
+      ],
+      "type": "clip",
+      "start": 5.267,
+      "end": 7.567
+    },
+    {
+      "shot": 4,
+      "lines": [
+        4
+      ],
+      "type": "clip",
+      "start": 7.567,
+      "end": 11.967
+    },
+    {
+      "shot": 5,
+      "lines": [
+        5
+      ],
+      "type": "clip",
+      "start": 11.967,
+      "end": 14.567
+    },
+    {
+      "shot": 6,
+      "lines": [
+        6
+      ],
+      "type": "card",
+      "start": 14.567,
+      "end": 17.3
+    }
+  ],
+  "master_md5": "e932f2c8d92495a51d5b430fbb22c923",
+  "master_mb": 11.78,
+  "drive_copy": {
+    "bytes": 6302149,
+    "note": "two-pass x264 re-encode of the reviewed master to fit the Drive connector (about 7 MB), as for batch 1; rebuilt Dec 26 from the Dec 25 patch",
+    "ssim_vs_master_avg": 0.9931,
+    "ssim_vs_master_min": 0.9868
+  }
+}

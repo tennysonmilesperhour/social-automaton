@@ -37,3 +37,10 @@ Credited reposts (owner, December 24, 2026; `rules/truth-rules.md`). Each clip s
 | gi-cn-hothead | @alice_ko_depp | Instagram | https://www.instagram.com/reel/C8PGvZsviM8/ | queued for 2027-01-01 |
 | gi-cn-escape | @emzoticofficial | Instagram | https://www.instagram.com/reel/DL2rIgCRmQg/ | queued for 2027-01-01 |
 | gi-cn-hatch-day | @smug_bugs | Instagram | https://www.instagram.com/reel/DXqPzySDTpu/ | queued for 2027-01-02 |
+| gi-cn-avocado | @mi_and_geckos | TikTok | https://www.tiktok.com/@mi_and_geckos/video/7542035418800327942 | rebuilt 2026-12-26, in Drive, not queued |
+| gi-cn-one-cricket | @mi_and_geckos | TikTok | https://www.tiktok.com/@mi_and_geckos/video/7554785144435952907 | rebuilt 2026-12-26, in Drive, not queued |
+| gi-cn-upside-down | @mi_and_geckos | TikTok | https://www.tiktok.com/@mi_and_geckos/video/7546579568644066565 | rebuilt 2026-12-26, in Drive, not queued |
+| gi-cn-upside-down | @mi_and_geckos | TikTok | https://www.tiktok.com/@mi_and_geckos/video/7561821217024445703 | rebuilt 2026-12-26, in Drive, not queued |
+| gi-cn-bark-nap | @diodio0918 | TikTok | https://www.tiktok.com/@diodio0918/video/7555227332705783052 | rebuilt 2026-12-26, in Drive, not queued |
+| gi-cn-little-lilly | @diodio0918 | TikTok | https://www.tiktok.com/@diodio0918/video/7650927389261942036 | rebuilt 2026-12-26, in Drive, not queued |
+| gi-cn-pick-one | @evollove_c (stills; breeder @jack_gecko1994) | Instagram | https://www.instagram.com/reel/Dbp36fUpHw4/ | rebuilt 2026-12-26, in Drive, not queued |

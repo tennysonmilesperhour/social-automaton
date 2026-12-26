@@ -1,0 +1,66 @@
+{
+ "id": "gi-cn-bark-nap",
+ "account": "geck-inspect",
+ "lane": "cn-model",
+ "ask": "follow",
+ "voice": "eve",
+ "tail": 1.0,
+ "cover": {
+  "words": "ASLEEP IN *THE BARK*",
+  "kicker": "Crested gecko",
+  "bg": "assets/cover.jpg",
+  "focus": [
+   40,
+   60
+  ],
+  "blur": 0,
+  "credit": "Video: @diodio0918 · Not our gecko"
+ },
+ "shots": [
+  {
+   "lines": [
+    1
+   ],
+   "type": "cover"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "type": "clip",
+   "src": "assets/dio_7555227332705783052.mp4",
+   "start": 0.8,
+   "credit": "Video: @diodio0918 · Not our gecko"
+  },
+  {
+   "lines": [
+    3
+   ],
+   "type": "clip",
+   "src": "assets/dio_7555227332705783052.mp4",
+   "start": 6.0,
+   "credit": "Video: @diodio0918 · Not our gecko"
+  },
+  {
+   "lines": [
+    4
+   ],
+   "type": "clip",
+   "src": "assets/dio_7555227332705783052.mp4",
+   "start": 13.5,
+   "credit": "Video: @diodio0918 · Not our gecko"
+  },
+  {
+   "lines": [
+    5
+   ],
+   "type": "card",
+   "template": "end",
+   "captions": false,
+   "data": {
+    "ask": "Follow for more crestie life",
+    "address": "geckinspect.com"
+   }
+  }
+ ]
+}
