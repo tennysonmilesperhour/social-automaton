@@ -1,0 +1,85 @@
+{
+  "id": "gi-cn-upside-down",
+  "account": "geck-inspect",
+  "lane": "cn-model",
+  "ask": "follow",
+  "file": "gi-cn-upside-down.mp4",
+  "md5": "4dc781af57889fa4636a9e168afbff96",
+  "upload_md5": "4dc781af57889fa4636a9e168afbff96",
+  "cover": "gi-cn-upside-down-cover.png",
+  "seconds": 17.93,
+  "size_mb": 5.97,
+  "upload_mb": 5.97,
+  "voice": "eve",
+  "placeholder_voice": false,
+  "ok_to_post": true,
+  "loudness_lufs": -15.9,
+  "true_peak_db": -2.6,
+  "words_per_second": 3.01,
+  "frame0_is_cover": true,
+  "music": null,
+  "timeline": [
+    {
+      "shot": 1,
+      "lines": [
+        1
+      ],
+      "type": "cover",
+      "start": 0.0,
+      "end": 2.733
+    },
+    {
+      "shot": 2,
+      "lines": [
+        2
+      ],
+      "type": "clip",
+      "start": 2.733,
+      "end": 5.1
+    },
+    {
+      "shot": 3,
+      "lines": [
+        3
+      ],
+      "type": "clip",
+      "start": 5.1,
+      "end": 9.667
+    },
+    {
+      "shot": 4,
+      "lines": [
+        4
+      ],
+      "type": "clip",
+      "start": 9.667,
+      "end": 11.6
+    },
+    {
+      "shot": 5,
+      "lines": [
+        5
+      ],
+      "type": "clip",
+      "start": 11.6,
+      "end": 15.2
+    },
+    {
+      "shot": 6,
+      "lines": [
+        6
+      ],
+      "type": "card",
+      "start": 15.2,
+      "end": 17.933
+    }
+  ],
+  "master_md5": "0f58d43579cc5ee9014270d86c241ff0",
+  "master_mb": 8.02,
+  "drive_copy": {
+    "bytes": 6258315,
+    "note": "two-pass x264 re-encode of the reviewed master to fit the Drive connector (about 7 MB), as for batch 1; rebuilt Dec 26 from the Dec 25 patch",
+    "ssim_vs_master_avg": 0.9949,
+    "ssim_vs_master_min": 0.9911
+  }
+}

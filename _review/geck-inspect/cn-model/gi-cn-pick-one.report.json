@@ -1,0 +1,94 @@
+{
+  "id": "gi-cn-pick-one",
+  "account": "geck-inspect",
+  "lane": "cn-model",
+  "ask": "follow",
+  "file": "gi-cn-pick-one.mp4",
+  "md5": "a06932833b736cd5c482b300f7ecefc7",
+  "upload_md5": "a06932833b736cd5c482b300f7ecefc7",
+  "cover": "gi-cn-pick-one-cover.png",
+  "seconds": 23.7,
+  "size_mb": 5.92,
+  "upload_mb": 5.92,
+  "voice": "atlas",
+  "placeholder_voice": false,
+  "ok_to_post": true,
+  "loudness_lufs": -16.1,
+  "true_peak_db": -1.5,
+  "words_per_second": 3.08,
+  "frame0_is_cover": true,
+  "music": null,
+  "timeline": [
+    {
+      "shot": 1,
+      "lines": [
+        1
+      ],
+      "type": "cover",
+      "start": 0.0,
+      "end": 3.6
+    },
+    {
+      "shot": 2,
+      "lines": [
+        2
+      ],
+      "type": "card",
+      "start": 3.6,
+      "end": 8.033
+    },
+    {
+      "shot": 3,
+      "lines": [
+        3
+      ],
+      "type": "card",
+      "start": 8.033,
+      "end": 10.233
+    },
+    {
+      "shot": 4,
+      "lines": [
+        4
+      ],
+      "type": "card",
+      "start": 10.233,
+      "end": 13.467
+    },
+    {
+      "shot": 5,
+      "lines": [
+        5
+      ],
+      "type": "card",
+      "start": 13.467,
+      "end": 16.0
+    },
+    {
+      "shot": 6,
+      "lines": [
+        6
+      ],
+      "type": "card",
+      "start": 16.0,
+      "end": 21.1
+    },
+    {
+      "shot": 7,
+      "lines": [
+        7
+      ],
+      "type": "card",
+      "start": 21.1,
+      "end": 23.7
+    }
+  ],
+  "master_md5": "c1cfbb539a02dcbce13661dbcf196f5d",
+  "master_mb": 8.69,
+  "drive_copy": {
+    "bytes": 6206582,
+    "note": "two-pass x264 re-encode of the reviewed master to fit the Drive connector (about 7 MB), as for batch 1; rebuilt Dec 26 from the Dec 25 patch",
+    "ssim_vs_master_avg": 0.996,
+    "ssim_vs_master_min": 0.9936
+  }
+}

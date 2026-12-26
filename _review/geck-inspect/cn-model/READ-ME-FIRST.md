@@ -57,3 +57,29 @@ Videos, covers, sheets and the creators' source clips are kept out of Git (the r
 - Tag the creators named in the caption. `rules/truth-rules.md` recommends a short message to each creator before or when it posts; that is the owner's or Codex's call. If a creator asks, the reel comes down the same day.
 - gi-cn-hothead asks for a comment ("hothead or pancake?"). Whether anyone replies follows the current publishing gate, which allows no comments today.
 - No reel offers, prices or shows availability of any animal.
+
+## Batch 2: built December 25, rebuilt and in Drive December 26
+
+The weekly cloud task on December 25 built and reviewed these six but had no Google Drive tools and no push access, so its files were lost. A Claude session rebuilt them on December 26 from that run's saved commit: same scripts, shot lists, captions, credits and voices, footage downloaded again from the credited posts, a new voice take, every sheet read again. **All six videos and covers are in My Drive / Geck Inspect reels, uploaded December 26.** Drive's byte counts match the files below. Check the md5 on the Mac before claiming.
+
+| Reel | Voice | Seconds | Tag in caption | Video bytes | Video md5 | Cover bytes | Cover md5 |
+|---|---|---|---|---|---|---|---|
+| gi-cn-avocado | atlas | 16.67 | @mi_and_geckos (TikTok) | 6,312,312 | 84722bffd00e03f53e9752564691b319 | 1,769,576 | 410a3a34fdb63325bb2bcaaa134e8fd9 |
+| gi-cn-one-cricket | atlas | 17.63 | @mi_and_geckos (TikTok) | 6,366,928 | 40e2157a311ec43548e07968e7771a88 | 1,215,553 | 1caf0a044635fdc847ac44ff1a89f30f |
+| gi-cn-upside-down | eve | 17.93 | @mi_and_geckos (TikTok) | 6,258,315 | 4dc781af57889fa4636a9e168afbff96 | 1,752,650 | 065f312ba3a54b541b6848a2b94b07c4 |
+| gi-cn-bark-nap | eve | 15.7 | @diodio0918 (TikTok) | 6,242,046 | 7fa32db1f9ab1f6dd3772e69f9b10cd7 | 1,834,762 | e3eea3f5fa312a1d94db886db1e92273 |
+| gi-cn-little-lilly | atlas | 17.3 | @diodio0918 (TikTok) | 6,302,149 | f79ff7012c3e3796866811e4d87c44c5 | 1,399,334 | d0b7547b7567a371f3a70180ffcb527c |
+| gi-cn-pick-one | atlas | 23.7 | @evollove_c, breeder @jack_gecko1994 (Instagram) | 6,206,582 | a06932833b736cd5c482b300f7ecefc7 | 1,848,194 | 84f4811bac9429316ba86a5a66b83fbb |
+
+Each video is a two-pass H.264 re-encode of its reviewed master, as for batch 1, so the Drive connector takes it: SSIM 0.993 to 0.997 average and 0.987 lowest against the masters, -16.0 to -16.1 LUFS, frame 0 still the cover. Master md5s are in each `.report.json`. The md5s the December 25 session wrote describe files nobody holds; this table replaces them.
+
+What changed from December 25:
+- Cover stills: that session did not record which frames it used, except pick-one. These are frames at 3.7 s (avocado), 12.7 s (one-cricket), 11.8 s (upside-down), 19.9 s (bark-nap) and 46.1 s (little-lilly) of the source clips. The pick-one cover is the 69.0 s frame and came out byte for byte the same as December 25's.
+- gi-cn-pick-one stills: frames at 24.0, 63.5, 80.0, 99.0 and 105.5 seconds of the source reel. The creator's subtitles are blurred through a soft-edged mask instead of a hard box. The 24.0 s still (line 2, "how it holds its tail") is cropped below the subtitle, so it shows the tail and hand and no blur.
+- Facts re-read December 26: the ReptiFiles lines and the five TikTok captions and dates are unchanged. Views were not re-read.
+
+Checked on December 26: every line read against its frames on the contact sheets; the cricket is eaten on "So it eats the one", no countdown in upside-down, the gecko faces the lens on "looks straight at the camera", every clip carries its "Video: @handle · Not our gecko" credit. Claude cannot hear audio.
+
+Known limits, unchanged from December 25: on gi-cn-pick-one the credit under each still is small (the photo card prints it low and light), and no person's face is shown. On gi-cn-little-lilly and gi-cn-bark-nap the cover words sit over most of the gecko. The proposed dates (January 3 to 8, 9:07 AM) are not claims, and the open slot question in the ledger still stands.
+
+Voice test: the six take slots 11 to 16 and match the alternation. gi-extinct-1994 (atlas, in `../narrated/`) now sits at slot 17, an eve turn. To keep the 20-post test at 10 and 10, post it after the next two eve reels.

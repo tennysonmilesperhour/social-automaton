@@ -1,0 +1,45 @@
+{
+  "id": "2026-12-25--claude--cn-model-batch-2",
+  "date": "2026-12-25",
+  "author": "claude",
+  "kind": "handoff",
+  "status": "blocked",
+  "topic": "Chinese-model batch 2: ten sources ranked, six reels built, none in Drive, session could not push",
+  "scope": "Geck Inspect, cn-model lane, weekly cloud task trig_01SkErm7adcJeNoQ6rzWVSTB; Codex is the only publisher",
+  "window": "Researched and built Dec 25 afternoon Mountain.",
+  "finding": "The weekly task ran without push access to this repository and without Google Drive or Firecrawl tools. Research used direct page fetches of YouTube Shorts tabs and hashtag pages (rounded display counts), yt-dlp search (exact) and yt-dlp TikTok profile listings. Top new Chinese-language crested gecko posts: a palm hatch at 33,000 displayed, a patted round Lilly White at 32,000 displayed, a thumb hug gag at 25,000 displayed, a bite at 24,000 displayed, a keyboard walk at 21,000 displayed, an Instagram breeder visit at 17,206 (Dec 24 read), a no-talk dinner at 12,798 exact. Everyday handling and feeding replaced hatching as the common theme. Four YouTube sources sit on repost channels, so the first poster is unknown and their footage was not used. Six reels were built with the real voice and read on contact sheets, from credited TikTok and Instagram posts by @mi_and_geckos, @diodio0918 and @evollove_c: gi-cn-avocado, gi-cn-one-cricket, gi-cn-upside-down, gi-cn-bark-nap, gi-cn-little-lilly, gi-cn-pick-one. Four stay as briefs. A clip of a breeder cutting open an egg was left out as a health topic.",
+  "metrics": [
+    {
+      "label": "cn-model batch 2 reels built and sheet-read in the cloud session",
+      "count": 6,
+      "denominator": 10
+    },
+    {
+      "label": "cn-model batch 2 videos in the Drive folder",
+      "count": 0,
+      "denominator": 6
+    },
+    {
+      "label": "Chinese-language crested gecko Shorts listed on YouTube this run",
+      "count": 213,
+      "denominator": 7574
+    },
+    {
+      "label": "Facebook video counts read",
+      "count": null,
+      "denominator": null
+    }
+  ],
+  "limits": "The six videos existed only on the cloud session's disk and are not in Drive. Their md5s in posts.jsonl describe files nobody else holds. Instagram views are last week's read; Facebook is unmeasured again; YouTube Shorts counts are rounded; lengths and dates of the Shorts were not read. No app demo this week, so the 70/20/10 mix is not met. Claude cannot hear audio. Source views say nothing about our own results.",
+  "next": "Owner: add this repository with push access, and the Google Drive and Firecrawl connectors, to the weekly task; a Decodo Web Data API key would open Instagram and Facebook counts. Then a Claude session rebuilds the six from their reel folders, reviews, shrinks under 7 MB and uploads. Codex: download the YouTube links in plan/chinese-model/2026-12-25.md on the Mac if the briefs are wanted, and treat the January 3 to 8 dates as proposals only. Recommended messages to creators: @mi_and_geckos, @diodio0918, @evollove_c and @jack_gecko1994.",
+  "sources": [
+    "plan/chinese-model/2026-12-25.md",
+    "plan/chinese-model/sources.jsonl",
+    "_review/geck-inspect/cn-model/READ-ME-FIRST.md",
+    "data/posts.jsonl",
+    "assets/geck-inspect/photos/credits.md"
+  ],
+  "responds_to": [
+    "2026-12-23--claude--chinese-model-weekly"
+  ]
+}
