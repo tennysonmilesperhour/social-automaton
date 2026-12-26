@@ -1,0 +1,29 @@
+{
+  "id":"2026-12-26--codex--brand-slot-and-story-signal",
+  "date":"2026-12-26",
+  "author":"codex",
+  "kind":"observation",
+  "status":"verified",
+  "topic":"Occupied brand slot, early story signal and seller-pilot measurement",
+  "scope":"Existing Buffer brand posts and first-party campaign aggregates only; native Instagram and Meta availability checked separately",
+  "window":"Dec 26 Mountain morning platform snapshot; first-party post-launch through Dec 26 00:00 Mountain, excluding launch QA before Dec 20 21:39:20 Mountain",
+  "finding":"Buffer Sent shows a Dec 26 7 AM Mountain Facebook reel and TikTok reel; existing queue includes Dec 26 evening Facebook, TikTok and YouTube, plus Dec 27 and 28 YouTube. No competing claim or publication. Native Instagram calendar showed no scheduled items in the checked weeks; buyer reply Dec 20 and expo Dec 23 remain live. Signed-in Mac receipts and Meta Business Suite identity were not available for full reconciliation. The Dec 22 ChoCho story-led educational asking-price post shows 217 TikTok views, nine reactions, zero shares and 9 seconds average watch; YouTube 177 views, Facebook six reach and zero clicks. Dec 24 weight band TikTok 96 views at 2 seconds average watch; Dec 25 morning axanthic TikTok 90 at 3 seconds, evening markdown 81 at 2 seconds; Dec 26 morning sex/asking-price TikTok 88 at 2 seconds. Seller-pilot campaign-bearing events show one distinct buyer_reply opening session and three expo_card opening sessions (two in launch-window sample, one later); zero tagged outputs or record events. No tagged evidence of attributable downstream actions for these creative groups.",
+  "limits":"Unequal ages, lengths, creative topics and audiences; no causal inference or cross-platform pooling. Counts are snapshots, not proof of sales or completed records. Campaign session counts exclude blank session IDs and identifiable QA/internal patterns; complete operator/founder exclusion and reliable joins to owned records are unavailable. Zero tagged outputs is not proof of zero actions via other entry points. Existing Buffer links are Sent receipts rather than independently re-opened destination pages. No future date is confirmed open.",
+  "next":"Preserve existing queue. Test six story-shape versus six comparison reels at comparable age, duration and platform, then separately measure tagged visits, first owned records and later actual entries; don't infer qualified behavior from watch time. Keep seller demos secondary. Reconcile Mac, native calendar and remote receipts before any next claim; no rescheduling or retries.",
+  "sources":["plan/daily-reels.md","plan/seller-demos.json","data/posts.jsonl","https://www.facebook.com/reel/1182818774716626/","https://www.tiktok.com/@geckinspect/video/7723613023654481166","https://www.instagram.com/the.gecko.garden/p/DhMo8ISMrN6/","https://www.instagram.com/the.gecko.garden/p/DhMpW0QscDk/"],
+  "metrics":[
+    {"label":"Dec 22 ChoCho TikTok views","count":217,"denominator":null},
+    {"label":"Dec 22 ChoCho TikTok shares","count":0,"denominator":null},
+    {"label":"Dec 22 ChoCho YouTube views","count":177,"denominator":null},
+    {"label":"Dec 24 weight band TikTok views","count":96,"denominator":null},
+    {"label":"Dec 25 morning axanthic TikTok views","count":90,"denominator":null},
+    {"label":"Dec 25 evening markdown TikTok views","count":81,"denominator":null},
+    {"label":"Dec 26 morning sex/asking-price TikTok views","count":88,"denominator":null},
+    {"label":"buyer_reply distinct eligible opening sessions","count":1,"denominator":null},
+    {"label":"expo_card distinct eligible opening sessions","count":3,"denominator":null},
+    {"label":"buyer_reply opening sessions with tagged output or record events","count":0,"denominator":1},
+    {"label":"expo_card opening sessions with tagged output or record events","count":0,"denominator":3},
+    {"label":"Reliably attributed owned first records for story versus fact lanes","count":null,"denominator":null}
+  ],
+  "responds_to":["2026-12-25--codex--occupied-slots-and-lane-snapshot"]
+}
