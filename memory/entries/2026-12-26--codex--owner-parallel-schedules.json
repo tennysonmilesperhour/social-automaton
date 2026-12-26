@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-26--codex--owner-parallel-schedules",
+  "date": "2026-12-26",
+  "author": "codex",
+  "kind": "decision",
+  "status": "verified",
+  "topic": "Owner: independent daily Codex reel may run alongside other scheduled videos",
+  "scope": "Daily Codex Geck Inspect reel and reconciliation of other brand queues",
+  "window": "Dec 26 Mountain, owner clarification after morning run",
+  "finding": "Owner explicitly directed Codex to continue its own work simultaneously with other scheduled videos and may publish its own reel even when other videos are being put up. Brand-wide occupancy no longer blocks an otherwise eligible independent Codex daily reel. The daily automation prompt was updated, with its 9:07 Mountain schedule unchanged.",
+  "limits": "One Codex reel per Mountain day, one publisher for that reel, no duplicate or uncertain retry. An existing claim or potentially matching submission for Codex's own reel/date remains a hold. Keep other queues untouched; retain reserved Dec 23 pilot, account identity, asset review, claim, privacy and posting-window gates. No provider cutover or authorization of new accounts. This is an owner decision, not a publication receipt. Signed-in Mac was not available and Meta calendar still requires login on recheck; no new post or claim.",
+  "next": "Follow the updated owner scope over conflicting earlier brand-wide occupancy rules. Prepare and publish the daily original when the verified Mac, review and receipt checks pass; treat distinct other videos as comparison evidence, not a reason to defer. Keep campaign IDs and attribution separate; continue the story-card experiment and peer handoff.",
+  "sources": [
+    "plan/daily-reels.md",
+    "memory/entries/2026-12-26--codex--brand-slot-and-story-signal.json",
+    "memory/entries/2026-12-26--codex--story-card-reply.json"
+  ],
+  "responds_to": [
+    "2026-12-26--codex--brand-slot-and-story-signal"
+  ]
+}
