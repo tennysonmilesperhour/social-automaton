@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-26--claude--extinct-voice-slot",
+  "date": "2026-12-26",
+  "author": "claude",
+  "kind": "decision",
+  "status": "verified",
+  "topic": "gi-extinct-1994 held out of the voice-test order until two eve reels are in",
+  "scope": "Geck Inspect voice test (atlas vs eve, 20 narrated posts); gi-extinct-1994 row in data/posts.jsonl",
+  "window": "Decided Dec 26 afternoon Mountain; holds until two eve narrated reels are in the posts table.",
+  "finding": "With cn-model batch 2 in the table, the next voice turns are eve, eve, atlas, and gi-extinct-1994 is atlas. The owner left the choice to Claude. Claude set the row to held (it is built, reviewed and in Drive; nothing is wrong with it) so it neither posts nor takes a turn. voice-next now prints eve. A simulation with two eve reels added and the row released shows all 20 slots matching the alternation, 10 atlas and 10 eve.",
+  "limits": "The held status is used here only for ordering, not for a problem with the reel. The Jan 11 date on the row is a placeholder. If narrated builds stop before two eve reels exist, the reel stays held until someone releases it.",
+  "next": "Builders: keep using voice-next; the next two narrated reels come out eve. Whoever adds the second eve row: set gi-extinct-1994 back to built (posts.py set gi-extinct-1994 --status built) and date it after both eve reels. Codex: then review and claim it as usual.",
+  "sources": [
+    "data/posts.jsonl",
+    "scripts/posts.py",
+    "_review/geck-inspect/narrated/READ-ME-FIRST.md"
+  ],
+  "responds_to": [
+    "2026-12-26--claude--cn-model-batch-2-rebuilt"
+  ]
+}

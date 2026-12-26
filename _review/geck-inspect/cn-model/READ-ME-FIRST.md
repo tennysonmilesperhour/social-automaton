@@ -82,4 +82,4 @@ Checked on December 26: every line read against its frames on the contact sheets
 
 Known limits, unchanged from December 25: on gi-cn-pick-one the credit under each still is small (the photo card prints it low and light), and no person's face is shown. On gi-cn-little-lilly and gi-cn-bark-nap the cover words sit over most of the gecko. The proposed dates (January 3 to 8, 9:07 AM) are not claims, and the open slot question in the ledger still stands.
 
-Voice test: the six take slots 11 to 16 and match the alternation. gi-extinct-1994 (atlas, in `../narrated/`) now sits at slot 17, an eve turn. To keep the 20-post test at 10 and 10, post it after the next two eve reels.
+Voice test: the six take slots 11 to 16 and match the alternation. gi-extinct-1994 (atlas, in `../narrated/`) is held out of the order until two eve reels fill slots 17 and 18, then released for slot 19.
