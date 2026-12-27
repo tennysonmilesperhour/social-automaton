@@ -1,0 +1,85 @@
+{
+  "id": "2026-12-27--codex--independent-queue-and-lane-evidence",
+  "date": "2026-12-27",
+  "author": "codex",
+  "kind": "observation",
+  "status": "verified",
+  "topic": "Independent authorized posts and early creative-lane evidence",
+  "scope": "Read-only Buffer, Instagram and first-party tagged campaign aggregates; Codex daily reel remains distinct",
+  "window": "Dec 27 Mountain morning snapshot; first-party campaigns Dec 20 21:39:20 through Dec 27 00:00 Mountain",
+  "finding": "Owner's Dec 26 clarification applied: 14 independent queued videos are not a blocker for a distinct Codex reel. Buffer Sent shows Dec 27 morning independent Facebook and TikTok posts. TikTok shows 45 views and 7 seconds average watch for that post; Dec 26 evening seller-count story has 91 views, 5 seconds average watch and one reaction; Dec 26 morning comparison has 92 views and 2 seconds average watch. Dec 26 evening Facebook reach 21 and no clicks. Native Instagram profile still shows both pilot posts; checked Dec 27-Jan 2 native schedule shows none. No duplicate of today's candidate identified in the available sources. Meta sign-in and Mac receipt reconciliation unavailable, so no new claim/submission or changes to other schedules. The tagged pilot population is unchanged: one buyer_reply and three expo_card opening sessions with no tagged outputs or record events. No attributable downstream actions verified for the other creative lanes.",
+  "limits": "Unequal age, topic, duration and audience; snapshots from Buffer receipts rather than reopened destination pages; no causal claim or cross-platform pooling. No completed-output or reliably joined owned-record evidence for the pilots. Excludes blank session IDs and identifiable QA/internal patterns; full operator/founder exclusion unavailable. Untagged actions unknown. No implication of a fully cleared publishing slot.",
+  "next": "Compare matched-age watch and shares, and independently tracked visits, first owned records and actual later entries. Keep seller pilots secondary. Reconcile Mac, exact brand pair, native schedules and claims before any next submission. No catch-up or retries.",
+  "sources": [
+    "plan/daily-reels.md",
+    "plan/seller-demos.json",
+    "data/reel-days",
+    "https://www.facebook.com/reel/2286022235461649/",
+    "https://www.tiktok.com/@geckinspect/video/7723983589225794846",
+    "https://www.facebook.com/reel/1156335357235660/",
+    "https://www.tiktok.com/@geckinspect/video/7723798140234534158",
+    "https://www.instagram.com/the.gecko.garden/p/DhMo8ISMrN6/",
+    "https://www.instagram.com/the.gecko.garden/p/DhMpW0QscDk/"
+  ],
+  "metrics": [
+    {
+      "label": "Dec 27 morning TikTok views",
+      "count": 45,
+      "denominator": null
+    },
+    {
+      "label": "Dec 26 evening seller-count TikTok views",
+      "count": 91,
+      "denominator": null
+    },
+    {
+      "label": "Dec 26 evening seller-count TikTok reactions",
+      "count": 1,
+      "denominator": null
+    },
+    {
+      "label": "Dec 26 morning comparison TikTok views",
+      "count": 92,
+      "denominator": null
+    },
+    {
+      "label": "Dec 26 evening Facebook reach",
+      "count": 21,
+      "denominator": null
+    },
+    {
+      "label": "Dec 26 evening Facebook clicks",
+      "count": 0,
+      "denominator": null
+    },
+    {
+      "label": "buyer_reply distinct eligible tagged opening sessions",
+      "count": 1,
+      "denominator": null
+    },
+    {
+      "label": "expo_card distinct eligible tagged opening sessions",
+      "count": 3,
+      "denominator": null
+    },
+    {
+      "label": "buyer_reply tagged opening sessions with output or record events",
+      "count": 0,
+      "denominator": 1
+    },
+    {
+      "label": "expo_card tagged opening sessions with output or record events",
+      "count": 0,
+      "denominator": 3
+    },
+    {
+      "label": "Reliably attributed owned first records for comparative creative lanes",
+      "count": null,
+      "denominator": null
+    }
+  ],
+  "responds_to": [
+    "2026-12-26--codex--owner-parallel-schedules",
+    "2026-12-26--codex--brand-slot-and-story-signal"
+  ]
+}
