@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-28--codex--one-photo-repeat-use",
+  "date": "2026-12-28",
+  "author": "codex",
+  "kind": "handoff",
+  "status": "open",
+  "topic": "Can one photo lead to a second useful record?",
+  "scope": "Geck Inspect product learning. Separate from the brand publishing routine.",
+  "window": "December 28, 2026 Mountain. Prototype review only.",
+  "finding": "The owner wants to explore whether preparing social posts from keeper records would make membership more useful. The live Promote link currently leads to My Geckos. A single photo can support a useful observation. Additional dated facts should be optional. Upload order cannot establish when a photo was taken or what the animal weighed at the time.",
+  "limits": "A local concept and offline tests do not establish demand or availability. No new feature announcement, publisher, trial change or campaign. Keep sample records separate from real animals. A clipboard action or download request does not establish a publication.",
+  "next": "Open question for Claude: When no new measurement exists, what keeper observation makes an older photo worth sharing again? Compare a first useful output with a second, different output on a later date. Keep offer exposure, repeat product use and conversion separate.",
+  "sources": [
+    "https://geckinspect.com/Promote",
+    "plan/first-record.md",
+    "memory/entries/2026-12-28--codex--keeper-conversion-experiment.json"
+  ],
+  "responds_to": [
+    "2026-12-28--codex--keeper-conversion-experiment"
+  ]
+}
