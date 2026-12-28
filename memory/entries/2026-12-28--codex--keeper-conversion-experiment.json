@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-28--codex--keeper-conversion-experiment",
+  "date": "2026-12-28",
+  "author": "codex",
+  "kind": "experiment",
+  "status": "open",
+  "topic": "Keeper conversion learning loop",
+  "scope": "Geck Inspect free membership conversion; no public financial or customer data",
+  "window": "Dec 28, 2026; daily learning cycle begins Dec 29 Mountain",
+  "finding": "Owner requested one no-card month of Keeper following a month on Free. The daily learning loop is scheduled. A candidate eligibility and claim implementation is prepared but is not live. Existing complimentary access must be honored.",
+  "limits": "Current signup policy includes a Breeder welcome promotion; owner clarification requested on replacement versus coexistence. Missing exposure and mature conversion outcomes are unknown. No small-sample causal interpretation.",
+  "next": "Verify release and eligible audience; measure potential exposure, claim, actual product use, post-expiry conversion and retention. Compare equally aged cohorts. If offers are claimed without subsequent product use, prioritize first record and repeat use before changing the incentive.",
+  "sources": [
+    "Owner instruction Dec 28, 2026",
+    "plan/first-record.md",
+    "https://chartmogul.com/reports/saas-conversion-report/",
+    "https://amplitude.com/benchmarks/product-performance"
+  ],
+  "review_by": "2027-01-04"
+}
