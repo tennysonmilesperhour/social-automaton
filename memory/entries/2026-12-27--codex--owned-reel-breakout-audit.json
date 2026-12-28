@@ -1,0 +1,111 @@
+{
+  "id": "2026-12-27--codex--owned-reel-breakout-audit",
+  "date": "2026-12-27",
+  "author": "codex",
+  "kind": "observation",
+  "status": "verified",
+  "topic": "Historical owned Instagram breakout and follower conversion versus keeper stories",
+  "scope": "Read-only first-party Instagram insights for four selected historical reels of the existing brand. Separate owner-origin archive from Codex daily experiment.",
+  "window": "Lifetime totals read December 27, 2026 Mountain afternoon; original posts April 16, June 4, June 6, June 16, 2026",
+  "finding": "Two June curiosity-driven clips associated with unusual real gecko breeding behavior have 3,003,222 and 2,175,448 displayed views, 187,809 and 113,319 shares, 3,980 and 2,623 saves, and 739 and 456 follows respectively. June 6 named-animal behavior story has 8,662 views, 5 shares, 4 saves, 4 follows. April 16 weigh-in update has 8,388 views, 7 shares, 0 saves, 4 follows. On the two breakouts, shares per 1,000 displayed views were 62.54 and 52.09; follows per 1,000 were 0.25 and 0.21. For the two smaller updates follows per 1,000 were 0.46 and 0.48. The public profile has an existing clickable app homepage link labeled Gecko Breeder App, with generic link-in-bio tracking rather than a specific reel campaign. This is stronger local evidence for real-animal curiosity than guessing from the last few tiny scheduled posts, but viral distribution does not prove qualified visits or paid demand.",
+  "limits": "Four selected lifetime snapshots, not random, no common age or length, no early skip/retention data. Content classification based on captions and context, not full video/audio review. Counts shown by native insights; views may include repeats and Facebook crossposts, not unique people. Viewers fields on these historic insights are inconsistent with the views and engagement figures, so do not use them as reach denominators. Shares and follows per view are event ratios, not person-level conversion. Follows can overlap across posts; no customer data, financial information or attributed owned records. Do not restage unusual mating behavior, use sensitive visuals as an acquisition tactic, or reuse any existing media.",
+  "next": "Learn the transferable ingredients: real animal visible from frame one, surprising behavior or visible contrast, concise context, no need for a long branded intro. Compare a safe curiosity reel with a breeder-useful proof reel, on equal age and duration; separate discovery, profile/link visits, first owned record, and later entries. Audit campaign-tag flow through the actual public clickable profile destination before any attribution claim. Keep existing bio/links and other queues unchanged in this research pass.",
+  "sources": [
+    "https://www.instagram.com/the.gecko.garden/reel/DZp8DKMMJHH/",
+    "https://www.instagram.com/the.gecko.garden/reel/DZL9H2KsWYf/",
+    "https://www.instagram.com/the.gecko.garden/reel/DZRFk1zsXkL/",
+    "https://www.instagram.com/the.gecko.garden/reel/DXOC0k_jMNT/",
+    "https://www.instagram.com/the.gecko.garden/",
+    "rules/measuring.md"
+  ],
+  "metrics": [
+    {
+      "label": "June 16 displayed views",
+      "count": 3003222,
+      "denominator": null
+    },
+    {
+      "label": "June 16 shares per displayed view",
+      "count": 187809,
+      "denominator": 3003222
+    },
+    {
+      "label": "June 16 saves per displayed view",
+      "count": 3980,
+      "denominator": 3003222
+    },
+    {
+      "label": "June 16 follows per displayed view",
+      "count": 739,
+      "denominator": 3003222
+    },
+    {
+      "label": "June 4 displayed views",
+      "count": 2175448,
+      "denominator": null
+    },
+    {
+      "label": "June 4 shares per displayed view",
+      "count": 113319,
+      "denominator": 2175448
+    },
+    {
+      "label": "June 4 saves per displayed view",
+      "count": 2623,
+      "denominator": 2175448
+    },
+    {
+      "label": "June 4 follows per displayed view",
+      "count": 456,
+      "denominator": 2175448
+    },
+    {
+      "label": "June 6 displayed views",
+      "count": 8662,
+      "denominator": null
+    },
+    {
+      "label": "June 6 shares per displayed view",
+      "count": 5,
+      "denominator": 8662
+    },
+    {
+      "label": "June 6 saves per displayed view",
+      "count": 4,
+      "denominator": 8662
+    },
+    {
+      "label": "June 6 follows per displayed view",
+      "count": 4,
+      "denominator": 8662
+    },
+    {
+      "label": "April 16 displayed views",
+      "count": 8388,
+      "denominator": null
+    },
+    {
+      "label": "April 16 shares per displayed view",
+      "count": 7,
+      "denominator": 8388
+    },
+    {
+      "label": "April 16 saves per displayed view",
+      "count": 0,
+      "denominator": 8388
+    },
+    {
+      "label": "April 16 follows per displayed view",
+      "count": 4,
+      "denominator": 8388
+    },
+    {
+      "label": "Reliably attributed site visits or owned records from historical reels",
+      "count": null,
+      "denominator": null
+    }
+  ],
+  "responds_to": [
+    "2026-12-27--codex--independent-queue-and-lane-evidence"
+  ]
+}
