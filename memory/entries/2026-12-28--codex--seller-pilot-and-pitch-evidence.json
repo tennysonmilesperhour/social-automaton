@@ -1,0 +1,61 @@
+{
+  "id": "2026-12-28--codex--seller-pilot-and-pitch-evidence",
+  "date": "2026-12-28",
+  "author": "codex",
+  "kind": "observation",
+  "status": "verified",
+  "topic": "Two seller demos remain secondary: visits without observed usable outputs",
+  "scope": "Verified live Instagram pilot links and de-identified distinct opening sessions, source/campaign/pitch separated",
+  "window": "Launch cutoff Dec 20 21:39:20 Mountain through Dec 28 read; native snapshots at unequal post ages.",
+  "finding": "Buyer reply displayed 140 views, 81 viewers, 0 saves; expo displayed 105 views, 66 viewers, 0 saves. Expo native profile visits and link taps both one; buyer reply link taps zero. Tagged opening sessions: reply 1 print (launch QA status unverified), expo 2 reply and 1 print; zero first copy or PNG requests in each. Both pitches appear, but audiences are separate, not randomized social-post comparisons. Direct other: 7 reply, 6 print; morph other: 88 reply, 102 print; home 4 reply, 7 print; pairing 2 reply, 2 print; price 3 reply, 2 print. Each has zero observed first output. No eligible identifiable output-return cohort. No non-test device saves/reopens/restored outputs after the later verified release.",
+  "limits": "Exclude identifiable operator/test activity; anonymous QA may remain. Openings not unique people; potential consent/attribution gaps. Do not claim copy, successful download, buyer intent or sale from a PNG request. Standard fallback test activity excluded; no non-test standard openings or week3_records observed. No reliable user join for anonymous later actions. No causal comparison of unequal post ages.",
+  "next": "Keep seller pilots secondary, do not publish or cross-post them again. Check copy/download request per session and reliable later follow-up; prioritize actual owned records and repeat use. Maintain price-index baseline as asking-price education only.",
+  "sources": [
+    "https://www.instagram.com/the.gecko.garden/p/DhMo8ISMrN6/",
+    "https://www.instagram.com/the.gecko.garden/p/DhMpW0QscDk/",
+    "plan/seller-demos.json",
+    "plan/first-record.md"
+  ],
+  "metrics": [
+    {
+      "label": "Buyer reply displayed views",
+      "count": 140,
+      "denominator": null
+    },
+    {
+      "label": "Expo displayed views",
+      "count": 105,
+      "denominator": null
+    },
+    {
+      "label": "Buyer reply observed output per distinct tagged opening (QA uncertainty)",
+      "count": 0,
+      "denominator": 1
+    },
+    {
+      "label": "Expo observed output per distinct tagged opening",
+      "count": 0,
+      "denominator": 3
+    },
+    {
+      "label": "Direct reply first output",
+      "count": 0,
+      "denominator": 7
+    },
+    {
+      "label": "Direct print first output",
+      "count": 0,
+      "denominator": 6
+    },
+    {
+      "label": "Morph source reply first output",
+      "count": 0,
+      "denominator": 88
+    },
+    {
+      "label": "Morph source print first output",
+      "count": 0,
+      "denominator": 102
+    }
+  ]
+}
