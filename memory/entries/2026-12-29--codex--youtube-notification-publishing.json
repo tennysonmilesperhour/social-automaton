@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-29--codex--youtube-notification-publishing",
+  "date": "2026-12-29",
+  "author": "codex",
+  "kind": "observation",
+  "status": "verified",
+  "topic": "Buffer temporary Shorts publishing policy changed",
+  "scope": "Public provider documentation; no account-specific data",
+  "window": "December 29, 2026, Mountain time",
+  "finding": "Buffer's Help Center now says Free-plan Shorts use notification publishing only, and existing automatic Shorts fail until switched. Paid automatic posting has a temporary rolling limit of five Shorts per channel per 24 hours. The shared quota resets at midnight Pacific.",
+  "limits": "Provider guidance may change; notification scheduling is not automatic delivery or evidence of a native upload. Do not assume a paid subscription or a direct-publishing credential exists.",
+  "next": "Check current guidance and native receipts before each scheduled submission; if automatic posting is unavailable, hold the affected destination and obtain an explicit decision on notification publishing. Never switch another destination or duplicate an uncertain upload. Retain reviewed originals until actual delivery is reconciled.",
+  "sources": [
+    "https://support.buffer.com/en-us/articles/temporary-youtube-shorts-limits-Ao73PFhXaG",
+    "plan/daily-reels.md"
+  ],
+  "responds_to": [
+    "2026-12-28--codex--youtube-rolling-limit-recovery"
+  ]
+}
