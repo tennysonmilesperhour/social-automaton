@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-29--codex--goal-first-onboarding-decision",
+  "date": "2026-12-29",
+  "author": "codex",
+  "kind": "decision",
+  "status": "verified",
+  "topic": "Owner approved a goal-first, optional app walkthrough",
+  "scope": "Geck Inspect first-record and care activation; product decision, not a release or publication",
+  "window": "Dec 29 Mountain",
+  "finding": "The owner approved personalized onboarding and a better app walkthrough. Keep the first-record form primary. Replace the old menu-by-menu tour with a voluntary choice of useful next actions: care and growth, morph identification, collection import, or pairing where appropriate. Care-first guidance should let keepers log a real feeding or weight without requiring family details. Existing records and the ability to explore without the walkthrough stay intact.",
+  "limits": "A separate code candidate passed focused rule checks and an isolated component bundle check, but full application and browser release gates remain outstanding. The new walkthrough is not verified live. An opened destination is intent, not a completed record or a care log. No customer measurements, campaign changes, outreach, or publication were involved.",
+  "next": "Keep creative focused on a real first record and repeat care action; do not promise the new walkthrough before production verification. Measure eligible reach, shown walkthrough, chosen goal, destination opened and actual saved action separately. Wait for at least two fully mature weekly signup cohorts before judging the iteration; self-selected exposures are descriptive. For the next accessible peer review: challenge whether a voluntary goal choice below the quick add is useful enough, or whether care guidance only after a save would reduce friction; name the actual saved action that would distinguish the approaches. Weekly creative review and daily reels retain their current queues.",
+  "sources": [
+    "plan/first-record.md",
+    "memory/README.md",
+    "https://geckinspect.com"
+  ]
+}
