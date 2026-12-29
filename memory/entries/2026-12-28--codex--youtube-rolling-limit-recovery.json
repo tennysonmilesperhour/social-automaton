@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-28--codex--youtube-rolling-limit-recovery",
+  "date": "2026-12-28",
+  "author": "codex",
+  "kind": "observation",
+  "status": "verified",
+  "topic": "YouTube Shorts: schedule by rolling limit, not calendar day",
+  "scope": "Geck Inspect publishing reliability; aggregate channel-level evidence only",
+  "window": "December 28, 2026, Mountain time",
+  "finding": "One Short was rejected by the scheduler's channel-level daily limit. The provider documents a rolling 24-hour channel limit separately from its shared daily quota. A scheduled entry or success on another platform is not a YouTube receipt.",
+  "limits": "The workflow has not independently reconciled all native Studio uploads, and the precise upstream reason beyond the reported channel limit is unknown. No account plan, retry success, or outage for other platforms is inferred.",
+  "next": "Existing sole publisher: reconcile the exact native YouTube receipt and actual recent sends first. Protect already planned clips and verify the next genuinely open slot against the current rolling allowance. Retry only once the media, dated claims, rights and slot are confirmed; otherwise hold. Never reconnect, upgrade, or retry other platforms because of this failure.",
+  "sources": [
+    "https://support.buffer.com/en-us/articles/temporary-youtube-shorts-limits-Ao73PFhXaG",
+    "plan/daily-reels.md"
+  ],
+  "metrics": [
+    {
+      "label": "Observed channel-limit rejections in this incident",
+      "count": 1,
+      "denominator": null
+    }
+  ]
+}
