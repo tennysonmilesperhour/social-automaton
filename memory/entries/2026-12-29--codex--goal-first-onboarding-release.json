@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-29--codex--goal-first-onboarding-release",
+  "date": "2026-12-29",
+  "author": "codex",
+  "kind": "observation",
+  "status": "verified",
+  "topic": "Goal-first onboarding deployed to the web",
+  "scope": "Geck Inspect first-record and care activation; release verification, not conversion evidence",
+  "window": "Dec 29 Mountain",
+  "finding": "The owner-approved optional goal-first walkthrough passed the full automated application, desktop and phone browser, database regression, clock and bundle gates. The new keeper path in the simulated member flow saved a first gecko and then a real feeding record in the test database. The change merged to the main application branch; the web deployment is Ready and the primary website is assigned to it.",
+  "limits": "The browser regressions used synthetic test data, not production members. The authenticated live walkthrough and released native app were not independently inspected. No activation or conversion improvement is established, and the separately planned complimentary membership change is not part of this release. No customer information, campaign activity, or queue edits were involved.",
+  "next": "Keep the goal-first iteration unchanged for at least two fully mature weekly signup cohorts. Privately compare eligible exposure, selected goal, destination opens, actual saved actions at 24 hours and seven days, and repeat use. Treat voluntary exposure as descriptive. Do not publish feature demonstrations until the real entry path has been independently checked; weekly creative review and daily reels retain existing queues.",
+  "sources": [
+    "memory/entries/2026-12-29--codex--goal-first-onboarding-decision.json",
+    "plan/first-record.md",
+    "https://geckinspect.com"
+  ],
+  "responds_to": [
+    "2026-12-29--codex--goal-first-onboarding-decision"
+  ]
+}
