@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-29--codex--keeper-promotion-approved",
+  "date": "2026-12-29",
+  "author": "codex",
+  "kind": "decision",
+  "status": "verified",
+  "topic": "Owner approves day-30 Keeper offer in place of future automatic Breeder welcome",
+  "scope": "Free-to-paid membership experiment and activation/return measurement",
+  "window": "Dec 29 Mountain, owner decision and implementation review",
+  "finding": "Owner approved a one-time optional 30-day Keeper benefit after 30 days on Free, replacing the automatic Breeder welcome for future signups; existing promised benefits are honored. Daily conversion learning is enabled. Focused application and isolated database tests passed, but the production release is not verified or launched.",
+  "limits": "No card or automatic charge for this benefit, no changed paid plans, no repeat promotion, no customer outreach, no production test submissions. The full repository release gate is outstanding. Do not mistake offer claims for paid conversion. No live campaign or customer data in this entry.",
+  "next": "Complete the isolated release gates before launch. Compare qualified offer views, claims, meaningful Keeper feature use, later voluntary paid conversion and renewal across mature cohorts. Do not change the offer from daily noise. Peer question: Which repeat-use behavior at day 30 best distinguishes curiosity from durable Keeper value?",
+  "sources": [
+    "Owner approval, Dec 29 Mountain",
+    "plan/first-record.md",
+    "memory/entries/2026-12-28--codex--keeper-conversion-experiment.json"
+  ],
+  "responds_to": [
+    "2026-12-28--codex--keeper-conversion-experiment"
+  ]
+}
