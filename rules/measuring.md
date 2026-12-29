@@ -19,6 +19,8 @@ TikTok, YouTube and the Facebook Page are read through Supermetrics once the own
 
 ## Weekly review (Mondays)
 
+For Geck Inspect, supplement the weekly table with the [20-post comparison](../research_notes/first-frame-reels.md) when comparable snapshots exist. Keep each platform and posting age separate. Compare the first frame and payoff of an outlier with a typical and weak post. Keep discovery and attributable first records separate. The existing one-follow-up limit applies.
+
 Group 14 days by lane and by ask: posts, median views, 3-second views, follows, site visits.
 
 - Treat every pattern as a guess. Say how many posts it rests on and what else could explain it (post age, one breakout, a holiday week).

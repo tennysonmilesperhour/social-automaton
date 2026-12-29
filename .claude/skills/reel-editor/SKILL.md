@@ -5,6 +5,8 @@ description: Build a finished faceless 9:16 reel from a script. AI voice with wo
 
 # reel-editor
 
+For Geck Inspect, run the [muted first-second check](../../../research_notes/first-frame-reels.md) on the actual rendered opening and cover. Record what a viewer can see, the time the answer becomes clear and whether the review was independent or self-review. Reframe if overlays hide the clue.
+
 **Shared memory (mandatory for Geck Inspect):** Before starting, read [memory/README.md](../../../memory/README.md) and run `python3 scripts/memory.py digest` on fresh main. At the end, record any new owner decision, critique, experiment or blocker as a new validated entry in `memory/entries/` and verify it is on main, or say plainly why it could not sync.
 
 Turns a reel folder into `<id>.mp4`, `<id>-cover.png` and contact sheets. No talking head: footage and cards replace it. Written for this project from the description of an adapted `famous-reel-editor`; it is our own code.

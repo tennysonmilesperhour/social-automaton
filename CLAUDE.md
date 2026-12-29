@@ -1,5 +1,7 @@
 # Social automaton
 
+**Geck Inspect creative review for Claude, Claude Duet and Codex.** Use the [one-second visual test](research_notes/first-frame-reels.md) on new briefs. Start with the strongest real gecko detail, review it muted and show the answer before the app. Record an independent critique in shared memory when available.
+
 **Shared learning memory (required for every Geck Inspect task):** Read [memory/README.md](memory/README.md) and run `python3 scripts/memory.py digest` on fresh main before acting. Record consequential evidence, owner feedback, decisions, experiments and Claude replies/blocked handoffs as new validated entries on main. Never share financial, contact or customer data with Claude. Current source briefs, native receipts, the one-publisher gate and owner directives still govern.
 
 **Shared publishing access, December 21, 2026:** [current access and staging plan](plan/publishing-access.md). Buffer's three channels were verified: Facebook Geck Inspect, TikTok and YouTube; Claude is connected in Buffer, ChatGPT's connector is not verified. Instagram remains native Meta. Existing Dec 22 and 23 slots are occupied. Both agents prepare and review; only Codex's current Meta routine may publish. No second publisher, comments, retries or catch-up posting. Connection does not authorize cutover. Archived instructions below do not override the current gate.

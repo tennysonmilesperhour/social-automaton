@@ -48,6 +48,8 @@ The opening experiment pairs an adult crested gecko photo with a practical quest
 
 ## Creative direction (owner feedback, December 21)
 
+For new briefs, use the [first-frame experiment](../research_notes/first-frame-reels.md). Give the viewer a visible clue before narration starts. Review the actual opening muted at phone size and record the payoff time. Keep authorized queues and existing reviewed masters intact.
+
 Make content a gecko enthusiast would watch even without the app. Lead with a real animal, remarkable visible contrast, a genuine question about a morph, a verified lineage reveal, or a breeder's consequential workflow. Do not teach obvious generic UI actions (search by partial name, check a photo, navigate, tap a button) as standalone value. Teach something specific to geckos, show a genuine result, or entertain first. The app appears after the payoff as an optional next step. No manufactured rarity, inferred genetics, fake footage, borrowed creator clips, scripts or music. A one-time ID viewer is not necessarily a breeder prospect.
 
 The owner pointed to the TikisGeckos collection countdown. Use its general curiosity/reveal format, never its assets or exact wording. Start with a 70/20/10 editorial mix across successive open slots: animal-first education/showcases, substantive breeder workflow stories, and direct app demos. Treat this as an initial test mix, not a measured optimum. Count early viewing, completion, saves/shares and attributable product actions independently. Increase the strongest lane only with sufficient evidence. Do not sacrifice qualified first records and repeat use for views alone.
