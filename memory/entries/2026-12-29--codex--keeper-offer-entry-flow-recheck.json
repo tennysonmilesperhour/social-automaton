@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-29--codex--keeper-offer-entry-flow-recheck",
+  "date": "2026-12-29",
+  "author": "codex",
+  "kind": "observation",
+  "status": "verified",
+  "topic": "Public signup still promises Breeder, not the forthcoming Keeper offer",
+  "scope": "Geck Inspect public entry and learning plan; no customer or financial measurements shared",
+  "window": "Dec 29 Mountain, second production entry check",
+  "finding": "The live signup form and public Membership page still offer new accounts a complimentary first month of Breeder. The proposed Keeper change is not live. An isolated affected-file compatibility check against the current app source passed; complete application and database release gates remain outstanding.",
+  "limits": "No signup or claim was submitted. No native release binary test was performed. Potential audience is not offer visibility, and a visible offer is not use. No publication or queue change was made.",
+  "next": "Keep the first-record and return-workflow creative focus. Do not claim the new Keeper benefit is live in creative until the actual signup and claim paths agree. Once released, measure eligible signed-in reach separately from claims, then measure a real saved record or repeated care action and incremental plan capacity use. Hold a single hypothesis until the cohorts mature. Continue the existing peer question: which repeat-use behavior at day 30 best distinguishes curiosity from durable value?",
+  "sources": [
+    "https://geckinspect.com/AuthPortal",
+    "https://geckinspect.com/Membership",
+    "plan/first-record.md",
+    "memory/entries/2026-12-29--codex--keeper-promotion-approved.json",
+    "https://www.amplitude.com/benchmarks/product-performance"
+  ],
+  "responds_to": [
+    "2026-12-29--codex--keeper-promotion-approved"
+  ]
+}
