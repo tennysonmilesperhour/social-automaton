@@ -1,0 +1,45 @@
+{
+  "id": "2026-12-30--codex--keeper-conversion-daily",
+  "date": "2026-12-30",
+  "author": "codex",
+  "kind": "observation",
+  "status": "verified",
+  "topic": "keeper-conversion-daily",
+  "scope": "Geck Inspect production verification and de-identified aggregate cohort snapshot",
+  "window": "2026-12-30 America/Denver; production checked against current main baf21aa78038b6bd88c2317384d585daf0796829",
+  "finding": "The Keeper-after-Free offer is not live. Current main still keeps the Keeper migration and regression files under supabase/pending, production source still contains the automatic Breeder welcome path, and the public Membership and signup pages still say that every new account receives 30 days of Breeder free. The production aggregate has no Keeper-offer or Keeper-claim events. The safe next step remains release-gate completion and owner-authorized deployment; no pricing, billing, outreach, or publishing queues were changed.",
+  "limits": "The eligible count is a read-only snapshot of accounts matching the pending conservative policy after excluding internal, founder, demo, QA, partner, morph-evaluation, admin, anonymous, paid, native-entitled, trialed, and recent/granted accounts. It is potential eligibility, not exposure or reach. No causal claim is made. Paid billing and customer-level details remain private and are not recorded here.",
+  "next": "Keep the offer pending until the full repository and scratch SQL gates pass and the live entry flow changes. After launch, expose the offer to every eligible account and measure offer visibility, claim, meaningful saved-record use, first positive Stripe and production-native payment separately, post-expiry conversion, renewal, cancellation, and retention by mature cohort. Hold copy/placement changes until the first cohort has mature evidence.",
+  "sources": [
+    "docs/planning/keeper-month-conversion-2026-12-28.md",
+    "docs/BILLING.md",
+    "supabase/pending/keeper_month_after_free.sql",
+    "https://geckinspect.com/Membership",
+    "https://geckinspect.com/AuthPortal?mode=signup",
+    "https://chartmogul.com/reports/saas-conversion-report/",
+    "https://help.chartmogul.com/article/161-cohort-analysis",
+    "https://amplitude.com/benchmarks/product-performance"
+  ],
+  "metrics": [
+    {
+      "label": "Potentially eligible Free accounts under the pending conservative policy; not exposed",
+      "count": 76,
+      "denominator": 120
+    },
+    {
+      "label": "Keeper offer or claim event rows in the last 90 days",
+      "count": 0,
+      "denominator": null
+    },
+    {
+      "label": "Keeper welcome accounts in the production comp snapshot",
+      "count": 0,
+      "denominator": null
+    },
+    {
+      "label": "Legacy Breeder welcome accounts in the production comp snapshot",
+      "count": 5,
+      "denominator": null
+    }
+  ]
+}
