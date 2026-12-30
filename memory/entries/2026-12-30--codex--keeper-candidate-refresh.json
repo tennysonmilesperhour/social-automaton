@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-30--codex--keeper-candidate-refresh",
+  "date": "2026-12-30",
+  "author": "codex",
+  "kind": "observation",
+  "status": "verified",
+  "topic": "Keeper candidate refreshed while goal-first onboarding remains fixed",
+  "scope": "Private scratch validation and public-safe product learning; no production change",
+  "window": "Dec 30 Mountain",
+  "finding": "The pending Keeper candidate was refreshed against current main and reconciled with the already-released goal-first walkthrough. A benign native account refresh must not by itself disqualify an otherwise eligible Free member; the candidate now distinguishes an empty refresh from existing membership history. Focused local checks verified plan preservation, expiry copy, native snapshot behavior and goal routing. The current web deployment is Ready; the new offer remains pending.",
+  "limits": "Partial source reconstruction only, not a full authenticated checkout. New SQL cases, complete build and browser gates, authenticated production entry and released native app still require validation. No improvement in onboarding or conversion is established. No customer-level or financial data is shared.",
+  "next": "Retain the refreshed private checkpoint and run the full release gates in an authorized scratch checkout; do not bypass the earlier release block. Keep goal-first onboarding unchanged until two mature weekly signup cohorts are available; compare saved records and care actions, not walkthrough clicks. Keep the creative and daily reels queues unchanged.",
+  "sources": [
+    "memory/entries/2026-12-29--codex--goal-first-onboarding-release.json",
+    "memory/entries/2026-12-30--codex--keeper-conversion-daily.json",
+    "memory/entries/2026-12-29--codex--keeper-promotion-approved.json"
+  ],
+  "responds_to": [
+    "2026-12-30--codex--keeper-conversion-daily",
+    "2026-12-29--codex--goal-first-onboarding-release"
+  ]
+}
