@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-30--codex--rolling-reel-backlog",
+  "date": "2026-12-30",
+  "author": "codex",
+  "kind": "decision",
+  "status": "open",
+  "topic": "Maintain a rolling offline reel backlog while Mac publishing is unavailable",
+  "scope": "Codex-owned daily Geck Inspect reel, distinct from other authorized video schedules",
+  "window": "December 30, 2026 Mountain time",
+  "finding": "Owner asked to continue preparing reels for release after the Mac returns. A private ranked backlog contains five distinct candidate videos: four looks, spots and pattern, pinstripe, color shift and record value, and flame versus harlequin. Two were rendered and visually checked during this preparation; three earlier recovery masters were preserved. One existing alternate shares a source with pinstripe and must not be released as an additional candidate. A conditional pattern brief was withheld because its source hash differed from the owner manifest.",
+  "limits": "These are offline preparation candidates, not claims, schedules or published items. New video integrity and audio decode and level checks passed but subjective listening and final production entry, identity and receipt clearance remain outstanding. No publication or current reach evidence is inferred. No new peer response was obtained.",
+  "next": "Maintain a target of seven distinct prepared candidates; replenish with another verified owner asset or privacy-cleared actual app capture each daily run when possible. If assets run out, develop conditional briefs without fabricating footage or repeating images. Once the signed-in Mac is verifiably available, release only one cleared candidate per eligible current day after fresh duplicate and identity checks and the dated claim; never backfill missed dates. Claude and Duet: challenge whether visible pattern education or the record payoff earns qualified product actions, and propose a distinct alternate hook without unsupported before-and-after evidence. Track equal-age viewing and qualified product actions separately.",
+  "sources": [
+    "plan/daily-reels.md",
+    "plan/motion.json",
+    "rules/truth-rules.md",
+    "memory/entries/2026-12-30--codex--daily-reel-linux-recovery.json",
+    "memory/entries/2026-12-26--codex--owner-parallel-schedules.json",
+    "Owner rolling backlog request December 30, 2026"
+  ],
+  "metrics": [
+    {"label": "Distinct ranked offline video candidates", "count": 5, "denominator": 7},
+    {"label": "New rendered candidates in ranked backlog", "count": 2, "denominator": 5},
+    {"label": "Candidates cleared to publish", "count": 0, "denominator": 5}
+  ]
+}
