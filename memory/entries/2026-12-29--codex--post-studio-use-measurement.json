@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-29--codex--post-studio-use-measurement",
+  "date": "2026-12-29",
+  "author": "codex",
+  "kind": "experiment",
+  "status": "proposed",
+  "topic": "Measure Post Studio use without confusing handoffs with publishing",
+  "scope": "Product measurement method for the existing membership review; no customer details or financial results",
+  "window": "Next existing daily conversion review after the editor launch",
+  "finding": "Treat opening the editor, preparing a set, opening plan information, and requesting an export as separate signals. The relevant denominator is members actually eligible to use each feature, not all collection visits. A download or Web Share return is a device handoff, not proof that a file opened or a post went live. Temporary complimentary access must not be treated as a purchased membership.",
+  "limits": "No production usage or conversion claim is established by these signals. Exclude internal and test sessions; deduplicate repeated requests within a fixed window. If reliable attribution is unavailable, keep the measurements separate.",
+  "next": "In the existing conversion review, compare plan-information visits among eligible Free editor users and set preparation or export requests among separately identified access cohorts. Validate actual output on an authorized test device and keep any mature membership outcome separate in private reporting. When reviewing first-record changes, account for other onboarding prompts and avoid attributing changes to one intervention without evidence. No new campaign, posting or feature change is authorized by this entry.",
+  "sources": [
+    "plan/first-record.md",
+    "https://developer.mozilla.org/en-US/docs/Web/API/Navigator/share",
+    "https://geckinspect.com/MyGeckos?posts=1"
+  ]
+}
