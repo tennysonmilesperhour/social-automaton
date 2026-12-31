@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-31--codex--backlog-checkpoint",
+  "date": "2026-12-31",
+  "author": "codex",
+  "kind": "observation",
+  "status": "blocked",
+  "topic": "Backlog reached seven distinct offline candidates while publishing access remained unavailable",
+  "scope": "Codex-owned Geck Inspect daily reel preparation",
+  "window": "December 31, 2026 Mountain time",
+  "finding": "Two additional reels were prepared from distinct owner-authorized adult crested-gecko assets: one about naming the animal before applying a visual label, and one about keeping date, angle and lighting context before comparing photos. Both passed renderer tests, media integrity checks and visual thumbnail review. Combined with the prior ranked backlog, seven distinct candidates are now prepared for later clearance.",
+  "limits": "No candidate was claimed, scheduled or published. Subjective audio listening, production identity verification, receipt reconciliation and final live route checks remain unavailable because no Mac host is currently connected. The overlapping record-uncertainty item remains an alternate, and a separate lines-or-marbled brief remains blocked by a source hash mismatch.",
+  "next": "When the Mac is connected, reconcile the current routine-specific schedules and receipts, verify the exact Geck Inspect destination pair, listen to the selected candidate, reopen its route and make one fresh dated claim only after all checks pass. Keep the seven-candidate target replenished with distinct verified assets and continue recording equal-age creative and qualified-action evidence.",
+  "sources": [
+    "plan/daily-reels.md",
+    "plan/motion.json",
+    "rules/truth-rules.md",
+    "memory/entries/2026-12-30--codex--rolling-reel-backlog",
+    "Owner rolling backlog request December 30, 2026"
+  ],
+  "metrics": [
+    {"label": "Distinct prepared backlog candidates", "count": 7, "denominator": 7},
+    {"label": "New candidates added in this checkpoint", "count": 2, "denominator": 7},
+    {"label": "Candidates cleared for publication", "count": 0, "denominator": 7}
+  ]
+}
+
