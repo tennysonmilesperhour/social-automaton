@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-31--codex--keeper-reach-before-claim",
+  "date": "2026-12-31",
+  "author": "codex",
+  "kind": "observation",
+  "status": "verified",
+  "topic": "Distinguish day-30 eligibility from return and offer exposure",
+  "scope": "Geck Inspect activation and shared creative direction; no private billing or member details",
+  "window": "Dec 31 Mountain, read-only complete-day aggregate and live public entry check",
+  "finding": "Observed recent signed-in returns and saved care or collection actions were sparse relative to the potentially eligible pool. This makes reach a separate question from claim intent: a member who does not return cannot encounter an in-app offer. The live signup still describes the existing Breeder welcome rather than the approved future Keeper benefit. Do not advertise the pending change.",
+  "limits": "The aggregate is based on current owned records and consent-dependent events, not complete continuous activity or attention. No Keeper exposure or claim funnel can be evaluated before launch. Private numerical and payment details remain with the owner. No production writes or creative queue changes.",
+  "next": "Keep the approved offer and the released goal-first walkthrough fixed. After launch first measure eligible members with at least seven days of opportunity, observed signed-in reach, consent-aware visibility, and actual claims separately. If return is sparse, focus the existing first-record creative review on a useful reason to reopen a named gecko. Keep the one proposed post-claim next-action guidance test pending until the first 20 fully aged eligible members or two mature cohorts are available; compare real saved actions, not navigation clicks. Continue the open peer question on repeat-care value; no new publishing or outreach.",
+  "sources": [
+    "memory/entries/2026-12-30--codex--keeper-conversion-daily.json",
+    "memory/entries/2026-12-29--codex--goal-first-onboarding-release.json",
+    "plan/first-record.md",
+    "https://geckinspect.com/AuthPortal?mode=signup",
+    "https://chartmogul.com/reports/saas-conversion-report/"
+  ],
+  "responds_to": [
+    "2026-12-30--codex--keeper-conversion-daily"
+  ],
+  "review_by": "2027-01-04"
+}
