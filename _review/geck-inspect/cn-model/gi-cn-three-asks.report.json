@@ -1,0 +1,78 @@
+{
+  "id": "gi-cn-three-asks",
+  "account": "geck-inspect",
+  "lane": "cn-model",
+  "ask": "follow",
+  "file": "gi-cn-three-asks.mp4",
+  "md5": "b820958ed4a00e4fc33072c1a49fbb4a",
+  "upload_md5": "b820958ed4a00e4fc33072c1a49fbb4a",
+  "cover": "gi-cn-three-asks-cover.png",
+  "seconds": 15.39,
+  "size_mb": 6.09,
+  "upload_mb": 6.09,
+  "voice": "eve",
+  "placeholder_voice": false,
+  "ok_to_post": true,
+  "loudness_lufs": -16.1,
+  "true_peak_db": -1.4,
+  "words_per_second": 2.64,
+  "frame0_is_cover": true,
+  "music": null,
+  "timeline": [
+    {
+      "shot": 1,
+      "lines": [
+        1
+      ],
+      "type": "cover",
+      "start": 0.0,
+      "end": 2.367
+    },
+    {
+      "shot": 2,
+      "lines": [
+        2
+      ],
+      "type": "clip",
+      "start": 2.367,
+      "end": 6.167
+    },
+    {
+      "shot": 3,
+      "lines": [
+        3
+      ],
+      "type": "clip",
+      "start": 6.167,
+      "end": 8.8
+    },
+    {
+      "shot": 4,
+      "lines": [
+        4
+      ],
+      "type": "clip",
+      "start": 8.8,
+      "end": 11.433
+    },
+    {
+      "shot": 5,
+      "lines": [
+        5
+      ],
+      "type": "clip",
+      "start": 11.433,
+      "end": 12.533
+    },
+    {
+      "shot": 6,
+      "lines": [
+        6
+      ],
+      "type": "card",
+      "start": 12.533,
+      "end": 15.4
+    }
+  ],
+  "master_md5": "5c4245cd7043f77f8ae643c1a9d1f509"
+}

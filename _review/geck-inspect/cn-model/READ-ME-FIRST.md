@@ -83,3 +83,59 @@ Checked on December 26: every line read against its frames on the contact sheets
 Known limits, unchanged from December 25: on gi-cn-pick-one the credit under each still is small (the photo card prints it low and light), and no person's face is shown. On gi-cn-little-lilly and gi-cn-bark-nap the cover words sit over most of the gecko. The proposed dates (January 3 to 8, 9:07 AM) are not claims, and the open slot question in the ledger still stands.
 
 Voice test: the six take slots 11 to 16 and match the alternation. gi-extinct-1994 (atlas, in `../narrated/`) is held out of the order until two eve reels fill slots 17 and 18, then released for slot 19.
+
+## Batch 3: built January 1, in Drive
+
+Nine new reels from the week of January 1 ([plan](../../../plan/chinese-model/2027-01-01.md)). The tenth, gi-cn-tail-sound, is a brief only: the first poster of its source is unknown. Nothing here is claimed or posted. Codex is the only publisher.
+
+### Proposed slots (Mountain time)
+
+| Date | Time | Reel | Voice | Seconds | Ask | Tag in caption |
+|---|---|---|---|---|---|---|
+| Sat Jan 9 | 9:07 AM | gi-cn-never-blinked | eve | 16.67 | follow | @yangeckoo (Instagram) |
+| Sun Jan 10 | 9:07 AM | gi-cn-egg-tap | eve | 19.87 | follow | @yangeckoo (Facebook) |
+| Tue Jan 12 | 9:07 AM | gi-cn-both-genes | eve | 19.53 | site:/calculator | @yangeckoo (Instagram) |
+| Wed Jan 13 | 9:07 AM | gi-cn-trust-this-face | eve | 13.79 | follow | @diodio0918 (TikTok) |
+| Thu Jan 14 | 9:07 AM | gi-cn-ember | eve | 19.53 | follow | @yangeckoo (Instagram) |
+| Fri Jan 15 | 9:07 AM | gi-cn-monday-faces | eve | 15.07 | follow | @alice_ko_depp (Instagram) |
+| Sat Jan 16 | 9:07 AM | gi-cn-sable-before-after | eve | 17.63 | follow | @yangeckoo (Instagram) |
+| Sun Jan 17 | 9:07 AM | gi-cn-three-asks | eve | 15.39 | follow | @mi_and_geckos (TikTok) |
+| Mon Jan 18 | 9:07 AM | gi-cn-all-white | eve | 17.3 | follow | @yangeckoo (Instagram) |
+
+January 11 stays with gi-extinct-1994. If earlier slots slipped, move the whole run back in the same order. The dates are proposals.
+
+### Files
+
+All eighteen files are in **My Drive / Geck Inspect reels**, uploaded January 1, and Drive's byte counts match these. Check the md5 on the Mac before claiming. A mismatch is a different file: hold it.
+
+| Reel | Video bytes | Video md5 | Cover bytes | Cover md5 |
+|---|---|---|---|---|
+| gi-cn-never-blinked | 6,415,110 | 9592728109764c8ed32ba6c6176390a5 | 1,102,077 | 32d5804afd3c4969d04170c92d4f6d68 |
+| gi-cn-egg-tap | 6,427,239 | e2b8786227b59021f5db1a1b2ccdce0a | 1,485,935 | d16eaed0a3a8b9e2a33fb944a07858ac |
+| gi-cn-both-genes | 4,259,921 | c463e352efed59d08b38f0dae5ec0774 | 1,185,089 | 897b406e892e7ae24668b1733ec69e44 |
+| gi-cn-trust-this-face | 6,363,006 | f785c489c669123fe8162ab3f345891e | 2,021,748 | 7e417ca20037ce39878e21438c266a43 |
+| gi-cn-ember | 6,304,684 | 9d137d12d9d7bd6cd9dc2fb2785d588c | 1,688,809 | 29f686972886631de8eb451f6d7a04fe |
+| gi-cn-monday-faces | 6,249,274 | 9e65127c6b0e433dbdf512d6452966a0 | 1,406,898 | 7689e82a6db5dcb27410b6c222a12a28 |
+| gi-cn-sable-before-after | 6,377,420 | 142a1dfafbd894ae58f2835f405ca4e9 | 1,514,557 | 4e310f64f1f63b0c489f3193b8f0b525 |
+| gi-cn-three-asks | 6,387,114 | b820958ed4a00e4fc33072c1a49fbb4a | 1,629,849 | 6511876fd19d0a744f31b693ca6482b2 |
+| gi-cn-all-white | 6,425,224 | 148b8c238d65044d11df4e102374370b | 1,543,911 | 69c38359138608772ac0ebb780c59a32 |
+
+Eight are two-pass H.264 re-encodes of the reviewed masters so the Drive connector takes them: same length to 0.02 s, frame 0 still the cover, about -16 LUFS, SSIM 0.994 to 0.998 average and 0.990 lowest against the masters. gi-cn-both-genes is small enough to be the master itself. Master md5s are in each `.report.json`.
+
+### What was checked
+
+- Every line was read against its frames on the contact sheets. Every clip and cover carries "Video: @handle · Not our gecko".
+- First-frame check, by Claude, muted: the first draft covers were dark and the words sat on the gecko's face. They were remade with the words low and the upper half bright (new `"scrim": "low"` cover option). On all nine the gecko now reads first. This is a self-review: Codex has not critiqued them.
+- Scripts scored 91 to 96 and passed. The plan check gave 0 errors on all nine.
+- gi-cn-both-genes: the calculator recording is the public page, signed out. It shows 50% for each gene. The 1 in 4 is half times half, worked out in `facts.md`.
+- Claude cannot hear audio. Listen once before claiming.
+
+### Known limits
+
+- gi-cn-three-asks is the softest picture: the source clip is 576 px wide and dark, and was brightened.
+- gi-cn-never-blinked slows the tongue shot to 2.5 times its length. gi-cn-sable-before-after slows the Before picture, which barely moves, to 1.8 times.
+- gi-cn-sable-before-after: the creator's own "Before" label shows above our credit.
+- gi-cn-egg-tap shows a breeder tapping an egg. The reel repeats the breeder's words that it isn't needed. If that feels like advice, hold it.
+- Six of the nine use clips by @yangeckoo. Message that breeder before the first one posts.
+
+Voice test: gi-cn-never-blinked and gi-cn-egg-tap take slots 17 and 18 (eve), then gi-extinct-1994 takes slot 19 (atlas) and gi-cn-both-genes takes slot 20 (eve). That completes the 20. The rest use eve, the brand default, and are outside the test.

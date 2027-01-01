@@ -84,6 +84,8 @@ body { font-family: "Body", sans-serif; color: var(--fg); }
 @keyframes panu { from { transform: scale(1.12) translateY(4%); } to { transform: scale(1.12) translateY(-4%); } }
 .scrim { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.55) 0%, rgba(0,0,0,.05) 30%, rgba(0,0,0,.05) 55%, rgba(0,0,0,.72) 100%); }
 .scrim.heavy { background: linear-gradient(180deg, rgba(5,8,12,.78) 0%, rgba(5,8,12,.42) 40%, rgba(5,8,12,.6) 70%, rgba(5,8,12,.88) 100%); }
+/* cover "scrim":"low" keeps the upper half bright when the cover words sit low */
+.scrim.low { background: linear-gradient(180deg, rgba(5,8,12,.4) 0%, rgba(5,8,12,.08) 22%, rgba(5,8,12,.08) 44%, rgba(5,8,12,.66) 64%, rgba(5,8,12,.86) 100%); }
 .label { position: absolute; left: 70px; right: 70px; top: 330px; text-align: center; }
 .label .t { display: inline-block; font: 900 70px/1.08 "Head"; padding: 20px 34px; border-radius: 24px; background: rgba(5,8,12,.78); text-wrap: balance; }
 .credit { position: absolute; left: 70px; bottom: 300px; font: 600 26px "Body"; color: rgba(255,255,255,.8); text-shadow: 0 2px 6px #000; }
@@ -163,7 +165,7 @@ if (T === "hook" || T === "text") {
     ${D.credit ? `<div class="credit">${esc(D.credit)}</div>` : ""}`;
 } else if (T === "cover") {
   const f = D.focus || [50, 50];
-  html = `${D.bg ? `<div class="photo ${C.motion ? "drift" : ""}" style="background-image:url('${url(D.bg)}');background-position:${f[0]}% ${f[1]}%;${D.blur ? `filter:blur(${+D.blur}px);inset:-40px;` : ""}"></div><div class="scrim heavy"></div>` : `<div class="glow"></div>`}
+  html = `${D.bg ? `<div class="photo ${C.motion ? "drift" : ""}" style="background-image:url('${url(D.bg)}');background-position:${f[0]}% ${f[1]}%;${D.blur ? `filter:blur(${+D.blur}px);inset:-40px;` : ""}"></div><div class="scrim ${D.scrim === "low" ? "low" : "heavy"}"></div>` : `<div class="glow"></div>`}
     <div id="content" style="top:${D.top || 330}px;bottom:${1920 - (D.bottom || 1590)}px;justify-content:${D.align || "center"}">
     ${kicker}<div class="h fit shadow" id="coverwords" data-max="${D.size || 230}" data-min="120" data-box="940" data-check="words">${rich(D.words)}</div>
     ${D.sub ? `<div class="sub shadow" style="color:#fff" data-check="sub">${rich(D.sub)}</div>` : ""}</div>

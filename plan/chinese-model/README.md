@@ -20,7 +20,7 @@ The ten keep the owner's 70/20/10 trial: about 7 animal-first, 2 breeder workflo
 
 ## Weekly steps
 
-Runs as the Claude cloud task `trig_01SkErm7adcJeNoQ6rzWVSTB`, Fridays 1:43 PM Mountain, fresh session each time. It needs the Firecrawl and Google Drive connectors added on its page.
+Runs as the Claude cloud task `trig_01JTrPHLYKoRsSa8GkD48eHN`, Fridays 1:43 PM Mountain, in one continuing session (owner, December 26). It checks repository and Drive access before building, and leaves its pull request as a draft for the owner to merge. The earlier task `trig_01SkErm7adcJeNoQ6rzWVSTB` is paused, not deleted. It needs the Firecrawl and Google Drive connectors.
 
 1. **Research.** Never stop because a tool ran out (CLAUDE.md rule 11): if Firecrawl is out of credits, use WebSearch and WebFetch, Decodo, yt-dlp, the Supermetrics Instagram profile lookup, or direct page fetches. Search TikTok and YouTube for 睫角守宮 and 睫角守宫 (Traditional and Simplified), plus the accounts in `accounts.json`. Rank crested gecko posts by views. Read exact counts where a tool gives them; mark displayed counts as displayed. Instagram and Facebook: try Instagram hashtag search for the same tags; if no tool can read counts, say so in the batch file. Never log in or use the owner's accounts to research.
 2. **Pick ten.** Crested geckos only, short form (under 90 seconds) first. Skip any source already used in the last four weeks (`sources.jsonl`). If an event can't be filmed for real this week, keep the source in the table and swap in the next-ranked one.

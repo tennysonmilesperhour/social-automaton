@@ -44,3 +44,12 @@ Credited reposts (owner, December 24, 2026; `rules/truth-rules.md`). Each clip s
 | gi-cn-bark-nap | @diodio0918 | TikTok | https://www.tiktok.com/@diodio0918/video/7555227332705783052 | rebuilt 2026-12-26, in Drive, not queued |
 | gi-cn-little-lilly | @diodio0918 | TikTok | https://www.tiktok.com/@diodio0918/video/7650927389261942036 | rebuilt 2026-12-26, in Drive, not queued |
 | gi-cn-pick-one | @evollove_c (stills; breeder @jack_gecko1994) | Instagram | https://www.instagram.com/reel/Dbp36fUpHw4/ | rebuilt 2026-12-26, in Drive, not queued |
+| gi-cn-never-blinked | @yangeckoo | Instagram | https://www.instagram.com/reel/C4-MbbWSe-r/ | built 2027-01-01, in Drive, not queued |
+| gi-cn-egg-tap | @yangeckoo | Facebook | https://www.facebook.com/reel/1132026189010619 | built 2027-01-01, in Drive, not queued |
+| gi-cn-both-genes | @yangeckoo | Instagram | https://www.instagram.com/reel/DYwnH7Zxvs2/ | built 2027-01-01, in Drive, not queued |
+| gi-cn-trust-this-face | @diodio0918 | TikTok | https://www.tiktok.com/@diodio0918/video/7469834476982422789 | built 2027-01-01, in Drive, not queued |
+| gi-cn-ember | @yangeckoo | Instagram | https://www.instagram.com/reel/DgAI0CSxs_N/ | built 2027-01-01, in Drive, not queued |
+| gi-cn-monday-faces | @alice_ko_depp | Instagram | https://www.instagram.com/reel/C7lmjHrvxjO/ | built 2027-01-01, in Drive, not queued |
+| gi-cn-sable-before-after | @yangeckoo | Instagram | https://www.instagram.com/reel/DbjH7WrznTZ/ | built 2027-01-01, in Drive, not queued |
+| gi-cn-three-asks | @mi_and_geckos | TikTok | https://www.tiktok.com/@mi_and_geckos/video/7575960036460039442 | built 2027-01-01, in Drive, not queued |
+| gi-cn-all-white | @yangeckoo | Instagram | https://www.instagram.com/reel/DbF4de-xD2R/ | built 2027-01-01, in Drive, not queued |

@@ -1,0 +1,78 @@
+{
+  "id": "gi-cn-monday-faces",
+  "account": "geck-inspect",
+  "lane": "cn-model",
+  "ask": "follow",
+  "file": "gi-cn-monday-faces.mp4",
+  "md5": "9e65127c6b0e433dbdf512d6452966a0",
+  "upload_md5": "9e65127c6b0e433dbdf512d6452966a0",
+  "cover": "gi-cn-monday-faces-cover.png",
+  "seconds": 15.07,
+  "size_mb": 5.96,
+  "upload_mb": 5.96,
+  "voice": "eve",
+  "placeholder_voice": false,
+  "ok_to_post": true,
+  "loudness_lufs": -15.8,
+  "true_peak_db": -2.0,
+  "words_per_second": 3.27,
+  "frame0_is_cover": true,
+  "music": null,
+  "timeline": [
+    {
+      "shot": 1,
+      "lines": [
+        1
+      ],
+      "type": "cover",
+      "start": 0.0,
+      "end": 2.333
+    },
+    {
+      "shot": 2,
+      "lines": [
+        2
+      ],
+      "type": "clip",
+      "start": 2.333,
+      "end": 4.133
+    },
+    {
+      "shot": 3,
+      "lines": [
+        3
+      ],
+      "type": "clip",
+      "start": 4.133,
+      "end": 6.2
+    },
+    {
+      "shot": 4,
+      "lines": [
+        4
+      ],
+      "type": "clip",
+      "start": 6.2,
+      "end": 8.067
+    },
+    {
+      "shot": 5,
+      "lines": [
+        5
+      ],
+      "type": "clip",
+      "start": 8.067,
+      "end": 12.233
+    },
+    {
+      "shot": 6,
+      "lines": [
+        6
+      ],
+      "type": "card",
+      "start": 12.233,
+      "end": 15.067
+    }
+  ],
+  "master_md5": "83f74744f95c478e0087813029d907fd"
+}

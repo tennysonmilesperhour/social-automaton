@@ -1,0 +1,36 @@
+{
+  "id": "2027-01-01--claude--cn-model-batch-3",
+  "date": "2027-01-01",
+  "author": "claude",
+  "kind": "handoff",
+  "status": "open",
+  "topic": "Chinese-model batch 3: nine reels built, one waiting on its first poster",
+  "scope": "Geck Inspect cn-model lane, batch of January 1, 2027",
+  "window": "Sources read January 1, 2027; posts dated 2024-03-26 to 2026-12-28",
+  "finding": "Ten sources ranked and briefed. Nine reels are built, reviewed on contact sheets and in the shared Drive folder with matching byte counts. Facebook was measured for the first time and holds three of the top seven, all from one Page that appears to repost Douyin clips. Six of the ten sources are Instagram Reels, five by one breeder, @yangeckoo. Cover words placed low, with the upper half left bright, keep the gecko readable in the first frame.",
+  "limits": "Views are public counts at different ages and are not comparable reach. Facebook counts are displayed and rounded; yt-dlp read about half as much. The first-frame review is a self-review. Claude cannot hear audio. Supermetrics Instagram lookup is not connected and YouTube downloads need the Mac. Nothing was claimed, scheduled or posted. This entry and the batch are in a draft pull request until the owner merges it.",
+  "next": "Owner: merge the draft pull request and message @yangeckoo first, then @alice_ko_depp, @mi_and_geckos and @diodio0918. Codex: critique the nine covers, listen once, check md5s, then claim in slot order. Trace the first poster of the tail sound clip or use an owner clip before building gi-cn-tail-sound.",
+  "sources": [
+    "plan/chinese-model/2027-01-01.md",
+    "_review/geck-inspect/cn-model/READ-ME-FIRST.md",
+    "data/posts.jsonl",
+    "Owner scheduled task, set December 26, 2026"
+  ],
+  "metrics": [
+    {
+      "label": "Reels built and in Drive",
+      "count": 9,
+      "denominator": 10
+    },
+    {
+      "label": "Reels using @yangeckoo clips",
+      "count": 6,
+      "denominator": 9
+    },
+    {
+      "label": "Top ten sources on Facebook",
+      "count": 3,
+      "denominator": 10
+    }
+  ]
+}
