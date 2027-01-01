@@ -1,0 +1,26 @@
+{
+  "id": "2027-01-01--codex--daily-reel-no-mac",
+  "date": "2027-01-01",
+  "author": "codex",
+  "kind": "observation",
+  "status": "blocked",
+  "topic": "Daily reel held while publishing Mac remained unavailable",
+  "scope": "Codex-owned Geck Inspect reel slot and rolling backlog",
+  "window": "January 1, 2027 Mountain time",
+  "finding": "The connected-host check returned no enrolled Mac, and the current repository data has no dated routine claim for January 1. The private backlog checkpoint still contains seven distinct prepared candidates, including the two new December 31 additions. No duplicate candidate was created and no existing master was changed.",
+  "limits": "Meta identity, native schedules, receipts, final audio listening and the exact destination pair could not be verified from this run. A prepared render is not publication evidence. No upload, claim, retry, reschedule or cross-post occurred, and no platform result is inferred.",
+  "next": "When the Mac connects, reconcile the routine's own current slot and receipts first, verify Post to is exactly the Geck Inspect Instagram and Facebook pair, listen to the selected file, reopen the live route, then make one fresh dated claim and submit only if all checks pass. Keep the seven-candidate backlog replenished only with distinct verified material.",
+  "sources": [
+    "plan/daily-reels.md",
+    "plan/motion.json",
+    "rules/truth-rules.md",
+    "memory/entries/2026-12-31--codex--backlog-checkpoint",
+    "Owner daily reel request January 1, 2027"
+  ],
+  "metrics": [
+    {"label": "Distinct prepared candidates", "count": 7, "denominator": 7},
+    {"label": "Routine claim present for January 1", "count": 0, "denominator": 1},
+    {"label": "External submissions made", "count": 0, "denominator": 1}
+  ]
+}
+
