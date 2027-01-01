@@ -1,0 +1,107 @@
+{
+ "id": "gi-cn-egg-tap",
+ "account": "geck-inspect",
+ "lane": "cn-model",
+ "ask": "follow",
+ "voice": "eve",
+ "tail": 1.0,
+ "cover": {
+  "words": "KNOCK *KNOCK*",
+  "kicker": "Crested gecko",
+  "bg": "assets/cover.jpg",
+  "focus": [
+   50,
+   45
+  ],
+  "blur": 0,
+  "scrim": "low",
+  "top": 1060,
+  "bottom": 1610,
+  "size": 170,
+  "credit": "Video: @yangeckoo · Not our gecko"
+ },
+ "shots": [
+  {
+   "lines": [
+    1
+   ],
+   "type": "cover"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "type": "clip",
+   "src": "assets/yangs_1132026189010619.mp4",
+   "start": 0.0,
+   "credit": "Video: @yangeckoo · Not our gecko",
+   "credit_y": 250,
+   "crop": [
+    0.05,
+    0.2,
+    0.75,
+    0.75
+   ]
+  },
+  {
+   "lines": [
+    3
+   ],
+   "type": "clip",
+   "src": "assets/yangs_1132026189010619.mp4",
+   "start": 5.6,
+   "credit": "Video: @yangeckoo · Not our gecko",
+   "credit_y": 250,
+   "crop": [
+    0.05,
+    0.2,
+    0.75,
+    0.75
+   ]
+  },
+  {
+   "lines": [
+    4
+   ],
+   "type": "clip",
+   "src": "assets/yangs_1132026189010619.mp4",
+   "start": 10.4,
+   "credit": "Video: @yangeckoo · Not our gecko",
+   "credit_y": 250,
+   "crop": [
+    0.0,
+    0.22,
+    0.72,
+    0.72
+   ]
+  },
+  {
+   "lines": [
+    5
+   ],
+   "type": "clip",
+   "src": "assets/yangs_1132026189010619.mp4",
+   "start": 20.0,
+   "credit": "Video: @yangeckoo · Not our gecko",
+   "credit_y": 250,
+   "crop": [
+    0.0,
+    0.22,
+    0.72,
+    0.72
+   ]
+  },
+  {
+   "lines": [
+    6
+   ],
+   "type": "card",
+   "template": "end",
+   "captions": false,
+   "data": {
+    "ask": "Follow for more hatch days",
+    "address": "geckinspect.com"
+   }
+  }
+ ]
+}

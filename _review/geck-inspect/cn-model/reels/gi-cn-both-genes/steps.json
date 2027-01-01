@@ -1,0 +1,7 @@
+{"url":"https://geckinspect.com/calculator","viewport":[360,640],"steps":[
+{"do":"hold","s":0.3},
+{"do":"scroll","to":"input[aria-label=\"Type a pairing in breeder shorthand\"]","s":0.5,"offset":-220},
+{"do":"type","selector":"input[aria-label=\"Type a pairing in breeder shorthand\"]","text":"Lilly White x Sable","s":1.2},
+{"do":"tap","selector":"text=Fill parents","s":0.6},
+{"do":"wait","ms":1200},
+{"do":"hold","s":7}]}

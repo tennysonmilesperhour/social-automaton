@@ -1,0 +1,78 @@
+{
+  "id": "gi-cn-egg-tap",
+  "account": "geck-inspect",
+  "lane": "cn-model",
+  "ask": "follow",
+  "file": "gi-cn-egg-tap.mp4",
+  "md5": "e2b8786227b59021f5db1a1b2ccdce0a",
+  "upload_md5": "e2b8786227b59021f5db1a1b2ccdce0a",
+  "cover": "gi-cn-egg-tap-cover.png",
+  "seconds": 19.87,
+  "size_mb": 6.13,
+  "upload_mb": 6.13,
+  "voice": "eve",
+  "placeholder_voice": false,
+  "ok_to_post": true,
+  "loudness_lufs": -16.0,
+  "true_peak_db": -1.6,
+  "words_per_second": 2.81,
+  "frame0_is_cover": true,
+  "music": null,
+  "timeline": [
+    {
+      "shot": 1,
+      "lines": [
+        1
+      ],
+      "type": "cover",
+      "start": 0.0,
+      "end": 2.5
+    },
+    {
+      "shot": 2,
+      "lines": [
+        2
+      ],
+      "type": "clip",
+      "start": 2.5,
+      "end": 5.7
+    },
+    {
+      "shot": 3,
+      "lines": [
+        3
+      ],
+      "type": "clip",
+      "start": 5.7,
+      "end": 9.767
+    },
+    {
+      "shot": 4,
+      "lines": [
+        4
+      ],
+      "type": "clip",
+      "start": 9.767,
+      "end": 12.933
+    },
+    {
+      "shot": 5,
+      "lines": [
+        5
+      ],
+      "type": "clip",
+      "start": 12.933,
+      "end": 17.3
+    },
+    {
+      "shot": 6,
+      "lines": [
+        6
+      ],
+      "type": "card",
+      "start": 17.3,
+      "end": 19.867
+    }
+  ],
+  "master_md5": "cb54df83d68cd5257e1b64e43a4749b1"
+}

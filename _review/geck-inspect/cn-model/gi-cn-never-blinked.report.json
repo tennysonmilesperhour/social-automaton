@@ -1,0 +1,78 @@
+{
+  "id": "gi-cn-never-blinked",
+  "account": "geck-inspect",
+  "lane": "cn-model",
+  "ask": "follow",
+  "file": "gi-cn-never-blinked.mp4",
+  "md5": "9592728109764c8ed32ba6c6176390a5",
+  "upload_md5": "9592728109764c8ed32ba6c6176390a5",
+  "cover": "gi-cn-never-blinked-cover.png",
+  "seconds": 16.67,
+  "size_mb": 6.12,
+  "upload_mb": 6.12,
+  "voice": "eve",
+  "placeholder_voice": false,
+  "ok_to_post": true,
+  "loudness_lufs": -16.0,
+  "true_peak_db": -1.5,
+  "words_per_second": 2.62,
+  "frame0_is_cover": true,
+  "music": null,
+  "timeline": [
+    {
+      "shot": 1,
+      "lines": [
+        1
+      ],
+      "type": "cover",
+      "start": 0.0,
+      "end": 3.2
+    },
+    {
+      "shot": 2,
+      "lines": [
+        2
+      ],
+      "type": "clip",
+      "start": 3.2,
+      "end": 7.733
+    },
+    {
+      "shot": 3,
+      "lines": [
+        3
+      ],
+      "type": "clip",
+      "start": 7.733,
+      "end": 11.033
+    },
+    {
+      "shot": 4,
+      "lines": [
+        4
+      ],
+      "type": "clip",
+      "start": 11.033,
+      "end": 12.033
+    },
+    {
+      "shot": 5,
+      "lines": [
+        5
+      ],
+      "type": "clip",
+      "start": 12.033,
+      "end": 13.933
+    },
+    {
+      "shot": 6,
+      "lines": [
+        6
+      ],
+      "type": "card",
+      "start": 13.933,
+      "end": 16.667
+    }
+  ],
+  "master_md5": "15b5c97eabcb33778d47aa779569cbd1"
+}

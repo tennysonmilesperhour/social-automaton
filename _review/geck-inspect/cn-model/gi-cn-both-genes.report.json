@@ -1,0 +1,78 @@
+{
+  "id": "gi-cn-both-genes",
+  "account": "geck-inspect",
+  "lane": "cn-model",
+  "ask": "site:/calculator",
+  "file": "gi-cn-both-genes.mp4",
+  "md5": "c463e352efed59d08b38f0dae5ec0774",
+  "upload_md5": "c463e352efed59d08b38f0dae5ec0774",
+  "cover": "gi-cn-both-genes-cover.png",
+  "seconds": 19.53,
+  "size_mb": 4.06,
+  "upload_mb": 4.06,
+  "voice": "eve",
+  "placeholder_voice": false,
+  "ok_to_post": true,
+  "loudness_lufs": -16.0,
+  "true_peak_db": -1.5,
+  "words_per_second": 2.96,
+  "frame0_is_cover": true,
+  "music": null,
+  "timeline": [
+    {
+      "shot": 1,
+      "lines": [
+        1
+      ],
+      "type": "cover",
+      "start": 0.0,
+      "end": 2.7
+    },
+    {
+      "shot": 2,
+      "lines": [
+        2
+      ],
+      "type": "clip",
+      "start": 2.7,
+      "end": 7.1
+    },
+    {
+      "shot": 3,
+      "lines": [
+        3
+      ],
+      "type": "clip",
+      "start": 7.1,
+      "end": 9.333
+    },
+    {
+      "shot": 4,
+      "lines": [
+        4
+      ],
+      "type": "clip",
+      "start": 9.333,
+      "end": 12.233
+    },
+    {
+      "shot": 5,
+      "lines": [
+        5
+      ],
+      "type": "card",
+      "start": 12.233,
+      "end": 14.8
+    },
+    {
+      "shot": 6,
+      "lines": [
+        6
+      ],
+      "type": "card",
+      "start": 14.8,
+      "end": 19.533
+    }
+  ],
+  "master_md5": "c463e352efed59d08b38f0dae5ec0774"
+}

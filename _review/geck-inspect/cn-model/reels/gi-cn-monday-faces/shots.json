@@ -1,0 +1,107 @@
+{
+ "id": "gi-cn-monday-faces",
+ "account": "geck-inspect",
+ "lane": "cn-model",
+ "ask": "follow",
+ "voice": "eve",
+ "tail": 1.0,
+ "cover": {
+  "words": "WHICH ONE IS *YOU?*",
+  "kicker": "Crested gecko",
+  "bg": "assets/cover.jpg",
+  "focus": [
+   50,
+   45
+  ],
+  "blur": 0,
+  "scrim": "low",
+  "top": 1060,
+  "bottom": 1610,
+  "size": 170,
+  "credit": "Video: @alice_ko_depp · Not our gecko"
+ },
+ "shots": [
+  {
+   "lines": [
+    1
+   ],
+   "type": "cover"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "type": "clip",
+   "src": "assets/alice_C7lmjHrvxjO.mp4",
+   "start": 17.95,
+   "credit": "Video: @alice_ko_depp · Not our gecko",
+   "credit_y": 250,
+   "crop": [
+    0.08,
+    0.2,
+    0.75,
+    0.75
+   ]
+  },
+  {
+   "lines": [
+    3
+   ],
+   "type": "clip",
+   "src": "assets/alice_C7lmjHrvxjO.mp4",
+   "start": 10.9,
+   "credit": "Video: @alice_ko_depp · Not our gecko",
+   "credit_y": 250,
+   "crop": [
+    0.1,
+    0.12,
+    0.75,
+    0.75
+   ]
+  },
+  {
+   "lines": [
+    4
+   ],
+   "type": "clip",
+   "src": "assets/alice_C7lmjHrvxjO.mp4",
+   "start": 21.95,
+   "credit": "Video: @alice_ko_depp · Not our gecko",
+   "credit_y": 250,
+   "crop": [
+    0.1,
+    0.15,
+    0.75,
+    0.75
+   ]
+  },
+  {
+   "lines": [
+    5
+   ],
+   "type": "clip",
+   "src": "assets/alice_C7lmjHrvxjO.mp4",
+   "start": 13.5,
+   "credit": "Video: @alice_ko_depp · Not our gecko",
+   "credit_y": 250,
+   "crop": [
+    0.1,
+    0.17,
+    0.72,
+    0.72
+   ]
+  },
+  {
+   "lines": [
+    6
+   ],
+   "type": "card",
+   "template": "end",
+   "captions": false,
+   "data": {
+    "ask": "Follow for more crestie life",
+    "address": "geckinspect.com"
+   }
+  }
+ ]
+}
